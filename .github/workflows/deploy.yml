@@ -30,6 +30,8 @@ jobs:
         env:
           # le site est servi sous https://<utilisateur>.github.io/<nom-du-repo>/
           VITE_BASE: /${{ github.event.repository.name }}/
+          # identifiant client Google (public, pas un secret) : Settings > Secrets and variables > Actions > Variables
+          VITE_GOOGLE_CLIENT_ID: ${{ vars.GOOGLE_CLIENT_ID }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
