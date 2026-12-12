@@ -1,0 +1,30 @@
+{
+  "packId": "es.vocab.cuisine",
+  "langue": "es",
+  "titre": "Cuisine et repas",
+  "theme": "cuisine",
+  "niveau": "A2",
+  "version": 1,
+  "vocabulaire": [
+    { "id": "es.vocab.cuisine.0001", "cible": "la cocina", "fr": "la cuisine", "exemple": { "cible": "Mi madre está en la cocina.", "fr": "Ma mère est dans la cuisine." } },
+    { "id": "es.vocab.cuisine.0002", "cible": "cocinar", "fr": "cuisiner", "exemple": { "cible": "Me gusta cocinar los domingos.", "fr": "J'aime cuisiner le dimanche." } },
+    { "id": "es.vocab.cuisine.0003", "cible": "el desayuno", "fr": "le petit-déjeuner", "exemple": { "cible": "El desayuno es a las ocho.", "fr": "Le petit-déjeuner est à huit heures." } },
+    { "id": "es.vocab.cuisine.0004", "cible": "el almuerzo", "fr": "le déjeuner", "exemple": { "cible": "El almuerzo es la comida principal.", "fr": "Le déjeuner est le repas principal." } },
+    { "id": "es.vocab.cuisine.0005", "cible": "la cena", "fr": "le dîner", "exemple": { "cible": "¿Qué hay para la cena?", "fr": "Qu'est-ce qu'il y a pour le dîner ?" } },
+    { "id": "es.vocab.cuisine.0006", "cible": "el cuchillo", "fr": "le couteau" },
+    { "id": "es.vocab.cuisine.0007", "cible": "el tenedor", "fr": "la fourchette" },
+    { "id": "es.vocab.cuisine.0008", "cible": "la cuchara", "fr": "la cuillère" },
+    { "id": "es.vocab.cuisine.0009", "cible": "el plato", "fr": "l'assiette ; le plat" },
+    { "id": "es.vocab.cuisine.0010", "cible": "el vaso", "fr": "le verre" },
+    { "id": "es.vocab.cuisine.0011", "cible": "la sartén", "fr": "la poêle", "note": "Féminin : la sartén." },
+    { "id": "es.vocab.cuisine.0012", "cible": "la olla", "fr": "la casserole ; la marmite" },
+    { "id": "es.vocab.cuisine.0013", "cible": "el horno", "fr": "le four" },
+    { "id": "es.vocab.cuisine.0014", "cible": "la nevera", "fr": "le réfrigérateur" },
+    { "id": "es.vocab.cuisine.0015", "cible": "hervir", "fr": "faire bouillir", "exemple": { "cible": "Hierve el agua antes de añadir la pasta.", "fr": "Fais bouillir l'eau avant d'ajouter les pâtes." } },
+    { "id": "es.vocab.cuisine.0016", "cible": "freír", "fr": "frire" },
+    { "id": "es.vocab.cuisine.0017", "cible": "cortar", "fr": "couper" },
+    { "id": "es.vocab.cuisine.0018", "cible": "la receta", "fr": "la recette" },
+    { "id": "es.vocab.cuisine.0019", "cible": "el ingrediente", "fr": "l'ingrédient" },
+    { "id": "es.vocab.cuisine.0020", "cible": "sabroso", "fr": "savoureux", "exemple": { "cible": "Esta sopa está muy sabrosa.", "fr": "Cette soupe est très savoureuse." } }
+  ]
+}
