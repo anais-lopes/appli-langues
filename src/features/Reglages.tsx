@@ -1,13 +1,26 @@
 import { useState } from 'react';
 import { db } from '../db/db';
 import { exportBackup, importBackup, parseBackup } from '../db/backup';
+import { derniereSynchro, driveConfigure, synchroniser } from '../sync/googleDrive';
 
-/**
- * Sauvegarde manuelle PROVISOIRE (fichier JSON), en attendant la synchro Google Drive.
- * Elle sert de filet de sécurité pendant le développement et pour restaurer ses données.
- */
 export function Reglages() {
   const [message, setMessage] = useState<string | null>(null);
+  const [enCours, setEnCours] = useState(false);
+  const [derniere, setDerniere] = useState<number | null>(derniereSynchro());
+
+  const sync = async () => {
+    setEnCours(true);
+    setMessage(null);
+    try {
+      const r = await synchroniser(db);
+      setDerniere(derniereSynchro());
+      setMessage(`Synchronisation terminée : ${r.ajoutes} ajouté(s), ${r.misAJour} mis à jour depuis le Drive.`);
+    } catch (e) {
+      setMessage(e instanceof Error ? e.message : String(e));
+    } finally {
+      setEnCours(false);
+    }
+  };
 
   const exporter = async () => {
     const backup = await exportBackup(db);
@@ -38,20 +51,42 @@ export function Reglages() {
   };
 
   return (
-    <section className="carte-ui">
+    <>
       <h2>Données</h2>
-      <p className="muted">
-        La synchronisation Google Drive arrive à l'étape suivante. En attendant, tu peux exporter
-        et importer un fichier de sauvegarde.
-      </p>
-      <div className="rangee">
-        <button onClick={exporter}>Exporter</button>
-        <label className="bouton">
-          Importer
-          <input type="file" accept="application/json" hidden onChange={(e) => importer(e.target.files?.[0])} />
-        </label>
-      </div>
-      {message && <p>{message}</p>}
-    </section>
+
+      <section className="carte-ui">
+        <strong>Google Drive</strong>
+        {driveConfigure() ? (
+          <>
+            <p className="muted">
+              Fusionne tes données avec celles de ton Drive, puis les y enregistre. À faire sur chaque
+              appareil. {derniere ? `Dernière synchronisation : ${new Date(derniere).toLocaleString('fr-FR')}.` : 'Jamais synchronisé.'}
+            </p>
+            <button className="primaire large" onClick={sync} disabled={enCours}>
+              {enCours ? 'Synchronisation…' : 'Synchroniser maintenant'}
+            </button>
+          </>
+        ) : (
+          <p className="muted">
+            Google Drive n'est pas encore configuré : il manque l'identifiant client Google
+            (voir le README, section « Synchronisation Google Drive »).
+          </p>
+        )}
+      </section>
+
+      <section className="carte-ui" style={{ marginTop: 12 }}>
+        <strong>Sauvegarde manuelle</strong>
+        <p className="muted">Un fichier JSON, utile comme filet de sécurité en plus du Drive.</p>
+        <div className="rangee">
+          <button onClick={exporter}>Exporter</button>
+          <label className="bouton">
+            Importer
+            <input type="file" accept="application/json" hidden onChange={(e) => importer(e.target.files?.[0])} />
+          </label>
+        </div>
+      </section>
+
+      {message && <p style={{ marginTop: 12 }}>{message}</p>}
+    </>
   );
 }
