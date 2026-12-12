@@ -13,6 +13,7 @@ interface Props {
 
 export function Revision({ langue, packs, onFini, onSegment }: Props) {
   const [file, setFile] = useState<Card[] | null>(null);
+  const [total, setTotal] = useState(0);
   const [retourne, setRetourne] = useState(false);
   const debut = useRef(Date.now());
 
@@ -23,7 +24,9 @@ export function Revision({ langue, packs, onFini, onSegment }: Props) {
     void (async () => {
       await onSegment('revision');
       await creerCartesManquantes(db, langue, [...items.keys()]);
-      setFile(await cartesDues(db, langue));
+      const dues = await cartesDues(db, langue);
+      setTotal(dues.length);
+      setFile(dues);
       debut.current = Date.now();
     })();
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -33,8 +36,8 @@ export function Revision({ langue, packs, onFini, onSegment }: Props) {
   if (file.length === 0) {
     return (
       <section className="carte-ui">
-        <p>Rien à réviser pour l'instant.</p>
-        <button onClick={onFini}>Retour</button>
+        <p>Rien à réviser pour l'instant. Reviens plus tard.</p>
+        <button className="primaire" onClick={onFini}>Retour</button>
       </section>
     );
   }
@@ -42,13 +45,13 @@ export function Revision({ langue, packs, onFini, onSegment }: Props) {
   const carte = file[0];
   const item = carte.itemId ? items.get(carte.itemId) : undefined;
   if (!item) {
-    // contenu supprimé : on ignore la carte
     setFile(file.slice(1));
     return null;
   }
 
   const recto = carte.sens === 'cible-fr' ? item.cible : item.fr;
   const verso = carte.sens === 'cible-fr' ? item.fr : item.cible;
+  const fait = total - file.length;
 
   const noter = async (note: Note) => {
     await noterCarte(db, carte, note, Date.now() - debut.current);
@@ -59,7 +62,10 @@ export function Revision({ langue, packs, onFini, onSegment }: Props) {
 
   return (
     <section className="carte-ui flash">
-      <div className="muted">{file.length} carte(s) restante(s)</div>
+      <div className="progression">
+        <div className="muted">{fait + 1} / {total}</div>
+        <div className="barre"><span style={{ width: `${(fait / total) * 100}%` }} /></div>
+      </div>
       <div className="recto">{recto}</div>
       {retourne ? (
         <>
@@ -72,15 +78,15 @@ export function Revision({ langue, packs, onFini, onSegment }: Props) {
               {item.exemple.fr}
             </div>
           )}
-          <div className="rangee">
-            <button onClick={() => noter(1)}>Encore</button>
-            <button onClick={() => noter(2)}>Difficile</button>
-            <button className="primaire" onClick={() => noter(3)}>Bien</button>
-            <button onClick={() => noter(4)}>Facile</button>
+          <div className="notes">
+            <button className="n1" onClick={() => noter(1)}>Encore</button>
+            <button className="n2" onClick={() => noter(2)}>Difficile</button>
+            <button className="n3" onClick={() => noter(3)}>Bien</button>
+            <button className="n4" onClick={() => noter(4)}>Facile</button>
           </div>
         </>
       ) : (
-        <button className="primaire" onClick={() => setRetourne(true)}>Afficher la réponse</button>
+        <button className="primaire large" onClick={() => setRetourne(true)}>Voir la réponse</button>
       )}
     </section>
   );
