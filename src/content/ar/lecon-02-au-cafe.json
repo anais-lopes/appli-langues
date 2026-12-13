@@ -1,0 +1,196 @@
+{
+  "type": "lecon",
+  "leconId": "ar.lecon.02",
+  "langue": "ar",
+  "numero": 2,
+  "titre": "Au café",
+  "resume": "Commander une boisson, demander le prix, remercier.",
+  "niveau": "A0",
+  "version": 1,
+  "emoji": "☕",
+  "situation": {
+    "contexte": "Sara entre dans un café à Abou Dhabi. Elle commande un café arabe et de l'eau fraîche, demande le prix et paie.",
+    "objectif": "Savoir commander poliment, demander « c'est combien ? » et utiliser les formules de politesse."
+  },
+  "personnages": [
+    { "id": "salem", "nom": "Salem (serveur)", "emoji": "👨" },
+    { "id": "sara", "nom": "Sara", "emoji": "👩" }
+  ],
+  "dialogue": [
+    { "id": "d01", "personnage": "salem", "cible": "ya hala, tfaddali", "ecriture": "يا هلا، تفضلي", "fr": "Bienvenue, je t'en prie (installe-toi)." },
+    { "id": "d02", "personnage": "sara", "cible": "marhaba. abi gahwa, law sama7t", "ecriture": "مرحبا. ابي قهوة، لو سمحت", "fr": "Bonjour. Je voudrais un café, s'il vous plaît." },
+    { "id": "d03", "personnage": "salem", "cible": "gahwa 3arabiyya wala nescafe?", "ecriture": "قهوة عربية ولا نسكافيه؟", "fr": "Café arabe ou nescafé ?" },
+    { "id": "d04", "personnage": "sara", "cible": "gahwa 3arabiyya, w maay baarid law sama7t", "ecriture": "قهوة عربية، وماي بارد لو سمحت", "fr": "Un café arabe, et de l'eau fraîche s'il vous plaît." },
+    { "id": "d05", "personnage": "salem", "cible": "fi shay thaani?", "ecriture": "في شي ثاني؟", "fr": "Autre chose ?" },
+    { "id": "d06", "personnage": "sara", "cible": "la, shukran. bikam?", "ecriture": "لا، شكراً. بكم؟", "fr": "Non, merci. C'est combien ?" },
+    { "id": "d07", "personnage": "salem", "cible": "3ishreen dirham", "ecriture": "عشرين درهم", "fr": "Vingt dirhams." },
+    { "id": "d08", "personnage": "sara", "cible": "tfaddal. shukran", "ecriture": "تفضل. شكراً", "fr": "Voilà. Merci." },
+    { "id": "d09", "personnage": "salem", "cible": "il-3afw. ma3 as-salaama", "ecriture": "العفو. مع السلامة", "fr": "De rien. Au revoir." }
+  ],
+  "expressions": [
+    { "id": "ar.vocab.cafe.0001", "cible": "abi ...", "ecriture": "ابي ...", "fr": "je veux ... / je voudrais ...", "note": "Autre forme courante : abgha (أبغى), surtout en Arabie saoudite.", "exemple": { "cible": "abi gahwa", "ecriture": "ابي قهوة", "fr": "Je voudrais un café." } },
+    { "id": "ar.vocab.cafe.0002", "cible": "gahwa", "ecriture": "قهوة", "fr": "café", "note": "Dans le Golfe, la lettre ق se prononce « g »." },
+    { "id": "ar.vocab.cafe.0003", "cible": "gahwa 3arabiyya", "ecriture": "قهوة عربية", "fr": "café arabe (aux épices, souvent cardamome)" },
+    { "id": "ar.vocab.cafe.0004", "cible": "shaay", "ecriture": "شاي", "fr": "thé" },
+    { "id": "ar.vocab.cafe.0005", "cible": "maay", "ecriture": "ماي", "fr": "eau", "note": "Dans le Golfe on dit « maay » ; en arabe standard : « maa' » (ماء)." },
+    { "id": "ar.vocab.cafe.0006", "cible": "baarid", "ecriture": "بارد", "fr": "froid, frais" },
+    { "id": "ar.vocab.cafe.0007", "cible": "law sama7t", "ecriture": "لو سمحت", "fr": "s'il vous plaît ; excusez-moi (à un homme)", "note": "À une femme : law sama7ti (لو سمحتي)." },
+    { "id": "ar.vocab.cafe.0008", "cible": "tfaddal / tfaddali", "ecriture": "تفضل / تفضلي", "fr": "je t'en prie ; voilà ; installe-toi (homme / femme)" },
+    { "id": "ar.vocab.cafe.0009", "cible": "shukran", "ecriture": "شكراً", "fr": "merci" },
+    { "id": "ar.vocab.cafe.0010", "cible": "il-3afw", "ecriture": "العفو", "fr": "de rien" },
+    { "id": "ar.vocab.cafe.0011", "cible": "bikam?", "ecriture": "بكم؟", "fr": "c'est combien ?" },
+    { "id": "ar.vocab.cafe.0012", "cible": "dirham", "ecriture": "درهم", "fr": "dirham (monnaie des Émirats)" },
+    { "id": "ar.vocab.cafe.0013", "cible": "3ishreen", "ecriture": "عشرين", "fr": "vingt" },
+    { "id": "ar.vocab.cafe.0014", "cible": "la", "ecriture": "لا", "fr": "non" },
+    { "id": "ar.vocab.cafe.0015", "cible": "na3am", "ecriture": "نعم", "fr": "oui" },
+    { "id": "ar.vocab.cafe.0016", "cible": "fi shay thaani?", "ecriture": "في شي ثاني؟", "fr": "autre chose ?" },
+    { "id": "ar.vocab.cafe.0017", "cible": "wala", "ecriture": "ولا", "fr": "ou (dans une question)", "exemple": { "cible": "gahwa wala shaay?", "ecriture": "قهوة ولا شاي؟", "fr": "Du café ou du thé ?" } },
+    { "id": "ar.vocab.cafe.0018", "cible": "marhaba", "ecriture": "مرحبا", "fr": "bonjour, salut" }
+  ],
+  "comprehension": [
+    {
+      "id": "ar02.q1", "type": "qcm",
+      "ecoute": { "cible": "abi gahwa, law sama7t", "ecriture": "ابي قهوة، لو سمحت" },
+      "question": "Que veut Sara ?",
+      "options": ["Un café", "Un thé", "De l'eau"],
+      "reponse": 0
+    },
+    {
+      "id": "ar02.q2", "type": "qcm",
+      "question": "Que signifie « maay baarid » ?",
+      "options": ["De l'eau fraîche", "Un thé chaud", "Un café froid"],
+      "reponse": 0,
+      "explication": "« maay » = eau (dans le Golfe) et « baarid » = frais, froid."
+    },
+    {
+      "id": "ar02.q3", "type": "qcm",
+      "ecoute": { "cible": "bikam?", "ecriture": "بكم؟" },
+      "question": "Que demande Sara ?",
+      "options": ["Le prix", "L'heure", "Le nom du café"],
+      "reponse": 0
+    },
+    {
+      "id": "ar02.q4", "type": "qcm",
+      "question": "Combien Sara doit-elle payer ?",
+      "options": ["20 dirhams", "10 dirhams", "30 dirhams"],
+      "reponse": 0,
+      "explication": "Salem dit « 3ishreen dirham » : vingt dirhams."
+    },
+    {
+      "id": "ar02.q5", "type": "qcm",
+      "question": "Quelle formule ajoute-t-on pour être poli quand on commande ?",
+      "options": [
+        { "cible": "law sama7t", "ecriture": "لو سمحت" },
+        { "cible": "la", "ecriture": "لا" },
+        { "cible": "bikam?", "ecriture": "بكم؟" }
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "ar02.q6", "type": "ordre",
+      "fr": "Je voudrais un café, s'il vous plaît.",
+      "phrase": { "cible": "abi gahwa law sama7t", "ecriture": "ابي قهوة لو سمحت" }
+    },
+    {
+      "id": "ar02.q7", "type": "association",
+      "paires": [
+        { "gauche": { "cible": "gahwa", "ecriture": "قهوة" }, "droite": "Café" },
+        { "gauche": { "cible": "maay", "ecriture": "ماي" }, "droite": "Eau" },
+        { "gauche": { "cible": "shaay", "ecriture": "شاي" }, "droite": "Thé" },
+        { "gauche": { "cible": "shukran", "ecriture": "شكراً" }, "droite": "Merci" },
+        { "gauche": { "cible": "bikam?", "ecriture": "بكم؟" }, "droite": "C'est combien ?" }
+      ]
+    }
+  ],
+  "repetition": [
+    "ar.vocab.cafe.0001",
+    "ar.vocab.cafe.0003",
+    "ar.vocab.cafe.0007",
+    "ar.vocab.cafe.0009",
+    "ar.vocab.cafe.0011",
+    "ar.vocab.cafe.0016"
+  ],
+  "grammaire": [
+    {
+      "titre": "« abi » + nom : je voudrais",
+      "explication": "Pour demander quelque chose, on dit « abi » (je veux) suivi directement du nom. Pas besoin de verbe en plus ni de « un ».",
+      "exemples": [
+        { "cible": "abi gahwa", "ecriture": "ابي قهوة", "fr": "Je voudrais un café." },
+        { "cible": "abi shaay", "ecriture": "ابي شاي", "fr": "Je voudrais un thé." },
+        { "cible": "abi maay", "ecriture": "ابي ماي", "fr": "Je voudrais de l'eau." }
+      ]
+    },
+    {
+      "titre": "Pas de « un » ; « il- » = « le / la »",
+      "explication": "L'arabe n'a pas d'article « un ». « gahwa » veut dire « un café » ou « du café ». Pour dire « le café », on ajoute « il- » devant.",
+      "exemples": [
+        { "cible": "gahwa", "ecriture": "قهوة", "fr": "(un) café" },
+        { "cible": "il-gahwa", "ecriture": "القهوة", "fr": "le café" }
+      ]
+    },
+    {
+      "titre": "Homme ou femme : tfaddal / tfaddali",
+      "explication": "Comme dans la leçon 1, la formule change selon la personne à qui l'on parle : on ajoute « -i » quand c'est une femme.",
+      "exemples": [
+        { "cible": "tfaddal", "ecriture": "تفضل", "fr": "Je t'en prie (à un homme)." },
+        { "cible": "tfaddali", "ecriture": "تفضلي", "fr": "Je t'en prie (à une femme)." },
+        { "cible": "law sama7ti", "ecriture": "لو سمحتي", "fr": "S'il vous plaît (à une femme)." }
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "Tu es au café à Abou Dhabi. Le serveur te parle : choisis à chaque fois la bonne réponse, sans aide.",
+    "etapes": [
+      {
+        "id": "ar02.m1", "type": "qcm",
+        "ecoute": { "cible": "ya hala, tfaddali", "ecriture": "يا هلا، تفضلي" },
+        "question": "Le serveur t'accueille. Tu veux un café : que dis-tu ?",
+        "options": [
+          { "cible": "abi gahwa, law sama7t", "ecriture": "ابي قهوة، لو سمحت" },
+          { "cible": "bikam?", "ecriture": "بكم؟" },
+          { "cible": "ma3 as-salaama", "ecriture": "مع السلامة" }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "ar02.m2", "type": "qcm",
+        "ecoute": { "cible": "gahwa 3arabiyya wala nescafe?", "ecriture": "قهوة عربية ولا نسكافيه؟" },
+        "question": "Tu choisis le café arabe. Que dis-tu ?",
+        "options": [
+          { "cible": "gahwa 3arabiyya", "ecriture": "قهوة عربية" },
+          { "cible": "la, shukran", "ecriture": "لا، شكراً" },
+          { "cible": "3ishreen dirham", "ecriture": "عشرين درهم" }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "ar02.m3", "type": "qcm",
+        "ecoute": { "cible": "fi shay thaani?", "ecriture": "في شي ثاني؟" },
+        "question": "Tu veux aussi de l'eau fraîche. Que dis-tu ?",
+        "options": [
+          { "cible": "na3am, abi maay baarid", "ecriture": "نعم، ابي ماي بارد" },
+          { "cible": "la, shukran", "ecriture": "لا، شكراً" },
+          { "cible": "il-3afw", "ecriture": "العفو" }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "ar02.m4", "type": "qcm",
+        "ecoute": { "cible": "3ishreen dirham", "ecriture": "عشرين درهم" },
+        "question": "Combien dois-tu payer ?",
+        "options": ["20 dirhams", "2 dirhams", "200 dirhams"],
+        "reponse": 0
+      },
+      {
+        "id": "ar02.m5", "type": "qcm",
+        "question": "Tu as payé et le serveur te remet ta commande. Que dis-tu ?",
+        "options": [
+          { "cible": "shukran", "ecriture": "شكراً" },
+          { "cible": "bikam?", "ecriture": "بكم؟" },
+          { "cible": "abi gahwa", "ecriture": "ابي قهوة" }
+        ],
+        "reponse": 0
+      }
+    ]
+  }
+}
