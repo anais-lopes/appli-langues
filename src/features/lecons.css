@@ -1,0 +1,101 @@
+/* Leçons, exercices, audio, arabe : complète styles.css (même palette). */
+
+/* arabe */
+.ar { font-family: 'Noto Naskh Arabic', 'Geeza Pro', 'Segoe UI', Arial, serif; font-size: 1.35rem; line-height: 1.6; font-weight: 600; text-align: left; }
+.mot-aff { display: inline-flex; flex-direction: column; line-height: 1.3; }
+.mot-aff .translit { color: var(--muted); font-size: 0.85rem; font-weight: 600; }
+.mot-aff.grand .ar { font-size: 2.4rem; }
+.mot-aff.grand .translit, .mot-aff.grand .latin { font-size: 1rem; }
+.flash .mot-aff { align-items: center; }
+.flash .mot-aff .ar { text-align: center; }
+.translit-ligne { color: var(--muted); font-size: 0.85rem; font-weight: 600; }
+
+/* boutons secondaires */
+.lien { background: none; color: var(--violet); padding: 6px 0; border-radius: 8px; }
+.audio-btn {
+  width: 36px; height: 36px; border-radius: 50%; padding: 0; flex: none;
+  display: inline-grid; place-items: center; background: #fff; color: var(--violet); border: 1px solid var(--line);
+}
+.audio-btn.grand { width: 64px; height: 64px; background: var(--lavande); border: 0; }
+.audio-btn.lecture { background: var(--violet); color: #fff; }
+
+/* filtres / bascules */
+.filtres { display: flex; gap: 8px; overflow-x: auto; margin: 12px 0; }
+.filtres button { padding: 8px 14px; font-size: 14px; background: #f6f3fd; color: var(--muted); white-space: nowrap; }
+.filtres button.actif { background: var(--violet); color: #fff; }
+
+/* puces */
+.puce.orange { background: #fff1dc; color: #b8700a; }
+
+/* cartes cliquables (leçons, activités, reprendre) */
+button.lecon, button.activite, button.reprendre { width: 100%; text-align: left; color: var(--text); }
+.lecon .pastille { font-size: 1.4rem; }
+.activite, .reprendre { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; padding: 12px; }
+.reprendre { margin-top: 10px; background: linear-gradient(135deg, #f6f1ff, #fff); }
+.activite .corps, .reprendre .corps { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.activite .titre, .reprendre .titre { font-weight: 800; }
+.ic { width: 44px; height: 44px; border-radius: 14px; display: grid; place-items: center; font-size: 1.3rem; flex: none; }
+.ic-violet { background: var(--lavande); }
+.ic-bleu { background: #e5f0ff; }
+.ic-orange { background: #fff1dc; }
+.ic-vert { background: #dcf8ee; }
+.ic-rose { background: #ffe6ef; }
+
+/* page d'une leçon */
+.banniere-emoji { font-size: 3rem; line-height: 1; margin-bottom: 4px; }
+.banniere .etiquette { margin: 0; font-weight: 800; opacity: 0.9; text-transform: uppercase; font-size: 12px; letter-spacing: 0.5px; }
+.objectif { margin-top: 12px; }
+.objectif p { margin: 4px 0 12px; }
+.objectif p:last-child { margin-bottom: 0; }
+.entete-activite { padding: 4px 0 10px; }
+.barre.fine { height: 6px; background: var(--lavande); margin: 4px 0 10px; }
+.barre.fine > span { background: var(--violet); }
+
+/* dialogue */
+.lecteur { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+.dialogue { display: flex; flex-direction: column; gap: 12px; margin: 8px 0 16px; }
+.ligne { display: flex; gap: 10px; align-items: flex-end; }
+.ligne.droite { flex-direction: row-reverse; }
+.avatar { width: 42px; height: 42px; border-radius: 50%; background: var(--lavande); display: grid; place-items: center; font-size: 1.4rem; flex: none; }
+.bulle { background: #f6f3fd; border-radius: 18px; padding: 10px 14px; max-width: 80%; display: flex; gap: 8px; align-items: flex-start; }
+.ligne.droite .bulle { background: var(--lavande); }
+.bulle.active { outline: 2px solid var(--violet); }
+.nom-perso { font-size: 12px; color: var(--muted); font-weight: 700; }
+.bulle .fr { color: var(--violet); font-weight: 600; font-size: 0.9rem; margin-top: 2px; }
+
+/* vocabulaire / grammaire */
+.expr { margin-bottom: 10px; }
+.expr-tete { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.fr-ligne { color: var(--violet); font-weight: 700; margin-top: 2px; }
+.exemple { margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--line); }
+.mot { gap: 6px; }
+
+/* exercices */
+.question { margin: 12px 0 6px; font-size: 18px; }
+.fr-consigne { margin: 0 0 8px; color: var(--violet); font-weight: 700; }
+.ecoute-bloc { display: flex; flex-direction: column; align-items: center; gap: 6px; margin: 12px 0; }
+.options { display: grid; gap: 10px; margin: 12px 0; }
+.option, .cellule {
+  text-align: left; background: #fff; border: 1.5px solid var(--line); color: var(--text);
+  padding: 14px 16px; border-radius: 16px; font-weight: 700;
+}
+.option:disabled, .cellule:disabled { cursor: default; }
+.option.juste, .cellule.trouve { background: #dcf8ee; border-color: var(--vert); color: #0b7a55; }
+.option.faux { background: #ffe6ef; border-color: var(--rose); color: #b3235a; }
+.option.neutre { opacity: 0.55; }
+.explication { background: #f6f3fd; border-radius: 14px; padding: 10px 14px; margin: 10px 0; }
+.explication.ok { background: #dcf8ee; }
+.explication.ko { background: #ffe6ef; }
+
+.zone-reponse { min-height: 56px; border-bottom: 2px dashed var(--line); display: flex; flex-wrap: wrap; gap: 8px; padding: 8px 0; margin: 10px 0; }
+.zone-mots { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+.jeton { background: var(--lavande); color: var(--violet); padding: 10px 16px; border-radius: 12px; }
+
+.assoc { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 12px 0; }
+.assoc .colonne { display: flex; flex-direction: column; gap: 8px; }
+.cellule.selection { border-color: var(--violet); background: var(--lavande); }
+.cellule.secoue { border-color: var(--rose); animation: secoue 0.4s; }
+@keyframes secoue { 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
+
+.resultat { text-align: center; margin-top: 12px; }
+.score { font-size: 3rem; font-weight: 800; color: var(--violet); }
