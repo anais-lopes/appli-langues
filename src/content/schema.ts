@@ -5,20 +5,23 @@ import { z } from 'zod';
 // car les données personnelles pointent vers l'id et non vers le texte.
 //
 // Convention d'id : <langue>.<type>.<thème>.<numéro>   ex. es.vocab.cuisine.0012
+//
+// Convention pour l'arabe : `ecriture` = écriture arabe (affichée en grand),
+// `cible` = translittération latine (3 = ع, 7 = ح, kh = خ, gh = غ, aa/ee/oo = voyelle longue).
 
 export const langueSchema = z.enum(['es', 'kab', 'ar']);
 
 export const vocabItemSchema = z.object({
   id: z.string().regex(/^(es|kab|ar)\.vocab\.[a-z0-9-]+\.\d{4}$/, 'id invalide'),
-  /** Mot ou expression dans la langue apprise (espagnol / kabyle en latin / arabe en translittération). */
+  /** Mot ou expression dans la langue apprise (arabe : translittération latine). */
   cible: z.string().min(1),
-  /** Arabe : écriture arabe indicative. Kabyle : écriture arabe indicative (facultatif). */
+  /** Écriture arabe (affichage principal pour l'arabe). */
   ecriture: z.string().optional(),
-  /** Arabe : translittération latine (affichage principal). */
+  /** Translittération supplémentaire (kabyle, etc.). */
   translit: z.string().optional(),
   fr: z.string().min(1),
   /** Exemple de phrase dans la langue apprise + sa traduction. */
-  exemple: z.object({ cible: z.string(), fr: z.string() }).optional(),
+  exemple: z.object({ cible: z.string(), ecriture: z.string().optional(), fr: z.string() }).optional(),
   /** Chemin d'un enregistrement audio dans /public/audio (facultatif). */
   audio: z.string().optional(),
   note: z.string().optional(),
