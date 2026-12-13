@@ -44,10 +44,18 @@ export interface Progress extends Base {
   /** `${langue}:${uniteId}` */
   id: string;
   langue: Langue;
+  /** Pour une leçon : son leconId (ex. "ar.lecon.01"). */
   uniteId: string;
   statut: 'nouveau' | 'en-cours' | 'termine';
+  /** Moyenne (0-100) des activités notées, dernière réalisation. */
   score?: number | null;
   derniereActivite: number;
+  /** Activités terminées d'une leçon (dialogue, expressions, comprehension, ...). */
+  activites?: string[];
+  /** Score (0-100) de la dernière réalisation de chaque activité notée. */
+  scores?: Record<string, number>;
+  /** Nombre de fois où la leçon a été terminée. */
+  fois?: number;
 }
 
 /** État FSRS d'une carte (sérialisable : les dates sont en ms epoch). */
