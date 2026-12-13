@@ -1,9 +1,14 @@
-import { useMemo, useState } from 'react';
-import { chargerPacks } from './content/loader';
-import type { Langue } from './db/schema';
+import { useEffect, useMemo, useState } from 'react';
+import { chargerContenu } from './content/loader';
+import type { Lecon as LeconT } from './content/lecon';
+import type { Pack } from './content/schema';
+import type { Langue, Progress } from './db/schema';
+import { db } from './db/db';
+import { etatLecon, lireProgressions } from './progression';
 import { useTracker } from './tracking/useTracker';
 import { Reglages } from './features/Reglages';
 import { RevisionHub } from './features/RevisionHub';
+import { Lecon } from './features/lecons/Lecon';
 import { LANGUES, infoLangue } from './langues';
 
 function formatDuree(ms: number): string {
@@ -40,22 +45,45 @@ const IconeReglages = () => (
 
 export function App() {
   const tracker = useTracker();
-  const { packs, erreurs } = useMemo(() => chargerPacks(), []);
+  const { packs, lecons, erreurs } = useMemo(() => chargerContenu(), []);
+  // Les expressions des leçons deviennent des "packs" pour que les flashcards les retrouvent.
+  const packsRevision = useMemo<Pack[]>(
+    () => [
+      ...packs,
+      ...lecons.map((l) => ({
+        packId: l.leconId,
+        langue: l.langue,
+        titre: l.titre,
+        theme: 'lecon',
+        niveau: l.niveau,
+        version: l.version,
+        vocabulaire: l.expressions,
+      })),
+    ],
+    [packs, lecons],
+  );
+
   const [onglet, setOnglet] = useState<Onglet>('cours');
   const [langue, setLangue] = useState<Langue | null>(null);
+  const [lecon, setLecon] = useState<LeconT | null>(null);
+  const [progs, setProgs] = useState<Map<string, Progress>>(new Map());
   const [reglages, setReglages] = useState(false);
+
+  useEffect(() => {
+    if (langue) void lireProgressions(db, langue).then(setProgs);
+  }, [langue, lecon]);
 
   const session = tracker.sessionCourante;
   const actif = tracker.statut === 'actif';
   const nbMots = (l: Langue) =>
-    packs.filter((p) => p.langue === l).reduce((n, p) => n + p.vocabulaire.length, 0);
+    packsRevision.filter((p) => p.langue === l).reduce((n, p) => n + p.vocabulaire.length, 0);
 
   const demarrer = async () => {
     await tracker.demarrer();
     await tracker.commencerSegment(langue ?? 'es', 'vocabulaire');
   };
 
-  const retour = reglages || (onglet === 'cours' && langue);
+  const retour = reglages || (onglet === 'cours' && (langue || lecon));
 
   const contenuCours = () => {
     if (!langue) {
@@ -99,20 +127,50 @@ export function App() {
         </>
       );
     }
+
+    if (lecon) {
+      return (
+        <Lecon
+          lecon={lecon}
+          onSegment={(c) => tracker.commencerSegment(lecon.langue, c)}
+          segmentId={() => tracker.segmentCourant?.id ?? null}
+        />
+      );
+    }
+
     const info = infoLangue(langue);
     const liste = packs.filter((p) => p.langue === langue);
+    const lesLecons = lecons.filter((l) => l.langue === langue);
     return (
       <>
         <div className="banniere" style={{ ['--couleur' as string]: info.couleur }}>
           <h2>{info.nom}</h2>
-          <p>{nbMots(langue)} mots dans {liste.length} thème(s)</p>
+          <p>{nbMots(langue)} mots · {lesLecons.length} leçon(s)</p>
           <div className="barre"><span style={{ width: '0%' }} /></div>
         </div>
         <h3>Les leçons</h3>
-        {liste.length === 0 && <p className="muted">Pas encore de contenu pour cette langue.</p>}
-        {liste.map((p, i) => (
+        {lesLecons.length === 0 && <p className="muted">Pas encore de leçon pour cette langue.</p>}
+        {lesLecons.map((l) => {
+          const etat = etatLecon(progs.get(l.leconId), l);
+          return (
+            <button key={l.leconId} type="button" className="carte-ui lecon" onClick={() => setLecon(l)}>
+              <span className="pastille">{l.emoji}</span>
+              <span className="corps">
+                <span className="titre">{l.numero}. {l.titre}</span>
+                <span className="puces">
+                  <span className="puce">{l.niveau}</span>
+                  <span className={`puce ${etat === 'terminee' ? 'vert' : 'orange'}`}>
+                    {etat === 'terminee' ? 'Terminée' : etat === 'en-cours' ? 'En cours' : 'À faire'}
+                  </span>
+                </span>
+              </span>
+              <Fleche />
+            </button>
+          );
+        })}
+        {liste.length > 0 && <h3>Vocabulaire par thème</h3>}
+        {liste.map((p) => (
           <div key={p.packId} className="carte-ui lecon">
-            <span className="pastille">{i + 1}</span>
             <span className="corps">
               <span className="titre">{p.titre}</span>
               <span className="puces">
@@ -134,7 +192,7 @@ export function App() {
           <button
             className="retour"
             aria-label="Retour"
-            onClick={() => (reglages ? setReglages(false) : setLangue(null))}
+            onClick={() => (reglages ? setReglages(false) : lecon ? setLecon(null) : setLangue(null))}
           >
             <Fleche sens="gauche" />
           </button>
@@ -164,7 +222,7 @@ export function App() {
           contenuCours()
         ) : (
           <RevisionHub
-            packs={packs}
+            packs={packsRevision}
             initiale={langue}
             onSegment={(l, c) => tracker.commencerSegment(l, c)}
           />
