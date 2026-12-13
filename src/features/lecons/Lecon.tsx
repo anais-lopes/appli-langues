@@ -44,15 +44,25 @@ export function Lecon({ lecon, onSegment, segmentId }: Props) {
         {cle === 'repetition' && <Repetition lecon={lecon} onTermine={() => fin()} />}
         {cle === 'grammaire' && <Grammaire lecon={lecon} onTermine={() => fin()} />}
         {cle === 'comprehension' && (
-          <Exercices exercices={lecon.comprehension} langue={lecon.langue} competence={act.competence}
-            segmentId={segmentId} onTermine={fin} />
+          <Exercices
+            exercices={lecon.comprehension}
+            langue={lecon.langue}
+            competence={act.competence}
+            segmentId={segmentId}
+            onTermine={fin}
+          />
         )}
         {cle === 'situation' && lecon.miseEnSituation && (
           <>
             <h2>Mise en situation</h2>
             <p className="muted">{lecon.miseEnSituation.contexte}</p>
-            <Exercices exercices={lecon.miseEnSituation.etapes} langue={lecon.langue} competence={act.competence}
-              segmentId={segmentId} onTermine={fin} />
+            <Exercices
+              exercices={lecon.miseEnSituation.etapes}
+              langue={lecon.langue}
+              competence={act.competence}
+              segmentId={segmentId}
+              onTermine={fin}
+            />
           </>
         )}
       </>
@@ -76,7 +86,12 @@ export function Lecon({ lecon, onSegment, segmentId }: Props) {
       </div>
       <h3>Les activités</h3>
       {activites.map((a) => (
-        <button key={a.cle} type="button" className="carte-ui activite" onClick={() => void ouvrir(a.cle, a.competence)}>
+        <button
+          key={a.cle}
+          type="button"
+          className="carte-ui activite"
+          onClick={() => void ouvrir(a.cle, a.competence)}
+        >
           <span className={`ic ic-${a.couleur}`}>{a.icone}</span>
           <span className="corps">
             <span className="titre">{a.titre}</span>
