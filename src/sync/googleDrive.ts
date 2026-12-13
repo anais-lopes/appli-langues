@@ -1,26 +1,53 @@
 import type { LanguesDB } from '../db/db';
 import { exportBackup, importBackup, parseBackup, type MergeReport } from '../db/backup';
+import { chiffrer, dechiffrer, estEnveloppe } from './chiffrement';
 
 /**
- * Synchronisation manuelle avec Google Drive, sans serveur.
+ * Synchronisation manuelle chiffrée avec Google Drive, sans serveur.
  *  - Connexion : Google Identity Services (jeton d'accès valable ~1 h, aucun secret dans l'appli).
- *  - Stockage : un seul fichier JSON dans le dossier caché « appDataFolder » de ton Drive
- *    (scope drive.appdata : l'appli ne voit rien d'autre dans ton Drive).
- *  - Fusion : on télécharge le fichier, on le FUSIONNE dans la base locale (le plus récent gagne,
- *    jamais de suppression), puis on renvoie la base fusionnée. Les deux appareils convergent.
+ *  - Stockage : un seul fichier dans le dossier caché « appDataFolder » (scope drive.appdata).
+ *    Il n'apparaît pas dans « Mon Drive » et son contenu est CHIFFRÉ avec ton mot de passe.
+ *  - Fusion : on télécharge, on déchiffre, on FUSIONNE dans la base locale (le plus récent gagne,
+ *    jamais de suppression), puis on rechiffre et on renvoie la base fusionnée.
  */
 
 const CLIENT_ID = import.meta.env.VITE_GOOGLE_CLIENT_ID as string | undefined;
 const SCOPE = 'https://www.googleapis.com/auth/drive.appdata';
 const NOM_FICHIER = 'appli-langues-sync.json';
-const CLE_SYNCHRO = 'appli-langues:derniereSynchro';
+const CLE_ETAT = 'appli-langues:synchro';
+
+/* ---------- état affiché dans les Réglages ---------- */
+export interface EtatSynchro {
+  date: number;
+  ajoutes: number;
+  misAJour: number;
+}
+
+export function etatSynchro(): EtatSynchro | null {
+  try {
+    const v = localStorage.getItem(CLE_ETAT);
+    return v ? (JSON.parse(v) as EtatSynchro) : null;
+  } catch {
+    return null;
+  }
+}
+
+function memoriser(rapport: MergeReport): void {
+  try {
+    const etat: EtatSynchro = { date: Date.now(), ...rapport };
+    localStorage.setItem(CLE_ETAT, JSON.stringify(etat));
+  } catch {
+    /* stockage indisponible : sans conséquence */
+  }
+}
+
+export const driveConfigure = (): boolean => Boolean(CLIENT_ID);
 
 /* ---------- types minimaux de Google Identity Services ---------- */
 interface ReponseJeton {
   access_token?: string;
   expires_in?: number;
   error?: string;
-  error_description?: string;
 }
 interface ClientJeton {
   requestAccessToken(options?: { prompt?: string }): void;
@@ -38,17 +65,6 @@ interface GoogleGis {
   };
 }
 const gis = (): GoogleGis | undefined => (window as unknown as { google?: GoogleGis }).google;
-
-export const driveConfigure = (): boolean => Boolean(CLIENT_ID);
-
-export function derniereSynchro(): number | null {
-  try {
-    const v = localStorage.getItem(CLE_SYNCHRO);
-    return v ? Number(v) : null;
-  } catch {
-    return null;
-  }
-}
 
 /* ---------- connexion ---------- */
 let scriptPromesse: Promise<void> | null = null;
@@ -86,8 +102,7 @@ async function obtenirJeton(): Promise<string> {
           reject(new Error(`Connexion Google refusée${r.error ? ` (${r.error})` : ''}.`));
         }
       },
-      error_callback: () =>
-        reject(new Error('Connexion Google annulée ou fenêtre bloquée. Réessaie.')),
+      error_callback: () => reject(new Error('Connexion Google annulée ou fenêtre bloquée. Réessaie.')),
     });
     client.requestAccessToken({ prompt: '' });
   });
@@ -101,7 +116,9 @@ async function appel(url: string, jeton: string, init: RequestInit = {}): Promis
   });
   if (!res.ok) {
     if (res.status === 401) jetonCache = null;
-    throw new Error(`Erreur Google Drive (${res.status}). ${res.status === 401 || res.status === 403 ? 'Reconnecte-toi et réessaie.' : ''}`.trim());
+    throw new Error(
+      `Erreur Google Drive (${res.status}). ${res.status === 401 || res.status === 403 ? 'Reconnecte-toi et réessaie.' : ''}`.trim(),
+    );
   }
   return res;
 }
@@ -143,21 +160,27 @@ async function envoyer(jeton: string, id: string | null, contenu: string): Promi
 }
 
 /* ---------- synchronisation ---------- */
-/** Télécharge, fusionne dans la base locale, puis renvoie la base fusionnée sur le Drive. */
-export async function synchroniser(db: LanguesDB): Promise<MergeReport> {
+/**
+ * Télécharge + déchiffre + fusionne dans la base locale, puis rechiffre et renvoie sur le Drive.
+ * Si le mot de passe est faux, on s'arrête AVANT d'écrire quoi que ce soit.
+ */
+export async function synchroniser(db: LanguesDB, motDePasse: string): Promise<MergeReport> {
   const jeton = await obtenirJeton();
   const fichier = await trouverFichier(jeton);
   let rapport: MergeReport = { ajoutes: 0, misAJour: 0 };
+
   if (fichier) {
     const texte = await telecharger(jeton, fichier.id);
-    // fichier distant illisible : on s'arrête AVANT de l'écraser
-    if (texte.trim()) rapport = await importBackup(db, parseBackup(JSON.parse(texte)));
+    if (texte.trim()) {
+      const brut: unknown = JSON.parse(texte);
+      // ancien fichier non chiffré (première version) : accepté une fois, puis rechiffré
+      const clair: unknown = estEnveloppe(brut) ? JSON.parse(await dechiffrer(brut, motDePasse)) : brut;
+      rapport = await importBackup(db, parseBackup(clair));
+    }
   }
-  await envoyer(jeton, fichier?.id ?? null, JSON.stringify(await exportBackup(db)));
-  try {
-    localStorage.setItem(CLE_SYNCHRO, String(Date.now()));
-  } catch {
-    /* stockage indisponible : sans conséquence */
-  }
+
+  const contenu = await chiffrer(JSON.stringify(await exportBackup(db)), motDePasse);
+  await envoyer(jeton, fichier?.id ?? null, contenu);
+  memoriser(rapport);
   return rapport;
 }
