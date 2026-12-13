@@ -3,6 +3,7 @@ import { db } from '../db/db';
 import type { Card, Competence, Langue } from '../db/schema';
 import type { Pack, VocabItem } from '../content/schema';
 import { cartesDues, creerCartesManquantes, noterCarte, type Note } from '../srs/fsrs';
+import { Mot } from '../ui/Mot';
 
 interface Props {
   langue: Langue;
@@ -49,8 +50,10 @@ export function Revision({ langue, packs, onFini, onSegment }: Props) {
     return null;
   }
 
-  const recto = carte.sens === 'cible-fr' ? item.cible : item.fr;
-  const verso = carte.sens === 'cible-fr' ? item.fr : item.cible;
+  // Pour l'arabe, le mot s'affiche avec son écriture arabe + sa translittération.
+  const cibleNode = <Mot m={item} grand />;
+  const recto = carte.sens === 'cible-fr' ? cibleNode : item.fr;
+  const verso = carte.sens === 'cible-fr' ? item.fr : cibleNode;
   const fait = total - file.length;
 
   const noter = async (note: Note) => {
@@ -71,9 +74,10 @@ export function Revision({ langue, packs, onFini, onSegment }: Props) {
         <>
           <div className="verso">{verso}</div>
           {item.translit && <div className="muted">{item.translit}</div>}
+          {item.note && <div className="muted">{item.note}</div>}
           {item.exemple && (
             <div className="muted">
-              {item.exemple.cible}
+              <Mot m={item.exemple} />
               <br />
               {item.exemple.fr}
             </div>
