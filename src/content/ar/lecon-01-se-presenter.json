@@ -1,0 +1,198 @@
+{
+  "type": "lecon",
+  "leconId": "ar.lecon.01",
+  "langue": "ar",
+  "numero": 1,
+  "titre": "Se présenter",
+  "resume": "Saluer, dire son nom et d'où l'on vient.",
+  "niveau": "A0",
+  "version": 1,
+  "emoji": "👋",
+  "situation": {
+    "contexte": "Tu rencontres quelqu'un pour la première fois à Abou Dhabi. Khalid et Maryam se saluent, se présentent et se disent d'où ils viennent.",
+    "objectif": "Savoir saluer, demander et dire son nom, dire d'où tu viens, et prendre congé poliment."
+  },
+  "personnages": [
+    { "id": "khalid", "nom": "Khalid", "emoji": "👨" },
+    { "id": "maryam", "nom": "Maryam", "emoji": "👩" }
+  ],
+  "dialogue": [
+    { "id": "d01", "personnage": "khalid", "cible": "as-salaamu 3alaykum", "ecriture": "السلام عليكم", "fr": "Bonjour (que la paix soit sur vous)." },
+    { "id": "d02", "personnage": "maryam", "cible": "wa 3alaykum as-salaam, ya hala", "ecriture": "وعليكم السلام، يا هلا", "fr": "Bonjour (réponse) ! Bienvenue." },
+    { "id": "d03", "personnage": "khalid", "cible": "shlonich?", "ecriture": "شلونج؟", "fr": "Comment vas-tu ? (à une femme)" },
+    { "id": "d04", "personnage": "maryam", "cible": "il-7amdulillah, bikhair. w inta?", "ecriture": "الحمد لله، بخير. وانت؟", "fr": "Dieu merci, je vais bien. Et toi ?" },
+    { "id": "d05", "personnage": "khalid", "cible": "bikhair. shu ismich?", "ecriture": "بخير. شو اسمج؟", "fr": "Bien. Comment tu t'appelles ? (à une femme)" },
+    { "id": "d06", "personnage": "maryam", "cible": "ismi Maryam. w inta?", "ecriture": "اسمي مريم. وانت؟", "fr": "Je m'appelle Maryam. Et toi ?" },
+    { "id": "d07", "personnage": "khalid", "cible": "ismi Khaalid. tsharrafna", "ecriture": "اسمي خالد. تشرفنا", "fr": "Je m'appelle Khalid. Enchanté." },
+    { "id": "d08", "personnage": "maryam", "cible": "tsharrafna. min wein inta?", "ecriture": "تشرفنا. من وين انت؟", "fr": "Enchantée. Tu viens d'où ?" },
+    { "id": "d09", "personnage": "khalid", "cible": "ana min abu dhabi. w inti?", "ecriture": "انا من أبوظبي. وانتي؟", "fr": "Je viens d'Abou Dhabi. Et toi ?" },
+    { "id": "d10", "personnage": "maryam", "cible": "ana min dubai. ma3 as-salaama", "ecriture": "انا من دبي. مع السلامة", "fr": "Je viens de Dubaï. Au revoir." },
+    { "id": "d11", "personnage": "khalid", "cible": "fi amaan illah", "ecriture": "في أمان الله", "fr": "Au revoir (que Dieu te protège)." }
+  ],
+  "expressions": [
+    { "id": "ar.vocab.presenter.0001", "cible": "as-salaamu 3alaykum", "ecriture": "السلام عليكم", "fr": "bonjour (que la paix soit sur vous)", "note": "Transcription : 3 = ع, 7 = ح, kh = خ, gh = غ, aa = voyelle longue." },
+    { "id": "ar.vocab.presenter.0002", "cible": "wa 3alaykum as-salaam", "ecriture": "وعليكم السلام", "fr": "bonjour (réponse à as-salaamu 3alaykum)" },
+    { "id": "ar.vocab.presenter.0003", "cible": "ya hala", "ecriture": "يا هلا", "fr": "bienvenue ; salut !", "note": "Très courant dans le Golfe, pour accueillir quelqu'un." },
+    { "id": "ar.vocab.presenter.0004", "cible": "shlonak?", "ecriture": "شلونك؟", "fr": "comment vas-tu ? (à un homme)", "note": "Variante : shakhbaarak (شخبارك)." },
+    { "id": "ar.vocab.presenter.0005", "cible": "shlonich?", "ecriture": "شلونج؟", "fr": "comment vas-tu ? (à une femme)", "note": "Dans le Golfe, le « k » féminin se prononce souvent « ch »." },
+    { "id": "ar.vocab.presenter.0006", "cible": "il-7amdulillah", "ecriture": "الحمد لله", "fr": "Dieu merci (je vais bien)" },
+    { "id": "ar.vocab.presenter.0007", "cible": "bikhair", "ecriture": "بخير", "fr": "bien (en bonne santé)" },
+    { "id": "ar.vocab.presenter.0008", "cible": "w inta? / w inti?", "ecriture": "وانت؟ / وانتي؟", "fr": "et toi ? (homme / femme)" },
+    { "id": "ar.vocab.presenter.0009", "cible": "shu ismak?", "ecriture": "شو اسمك؟", "fr": "comment tu t'appelles ? (à un homme)", "note": "À une femme : shu ismich ? Au Koweït ou à Bahreïn on entend plutôt « shinu » (شنو) à la place de « shu »." },
+    { "id": "ar.vocab.presenter.0010", "cible": "ismi ...", "ecriture": "اسمي ...", "fr": "je m'appelle ...", "exemple": { "cible": "ismi Maryam", "ecriture": "اسمي مريم", "fr": "Je m'appelle Maryam." } },
+    { "id": "ar.vocab.presenter.0011", "cible": "tsharrafna", "ecriture": "تشرفنا", "fr": "enchanté(e)" },
+    { "id": "ar.vocab.presenter.0012", "cible": "min wein inta?", "ecriture": "من وين انت؟", "fr": "tu viens d'où ? (à un homme)", "note": "À une femme : min wein inti ?" },
+    { "id": "ar.vocab.presenter.0013", "cible": "ana min ...", "ecriture": "انا من ...", "fr": "je viens de ...", "exemple": { "cible": "ana min faransa", "ecriture": "انا من فرنسا", "fr": "Je viens de France." } },
+    { "id": "ar.vocab.presenter.0014", "cible": "ma3 as-salaama", "ecriture": "مع السلامة", "fr": "au revoir" },
+    { "id": "ar.vocab.presenter.0015", "cible": "fi amaan illah", "ecriture": "في أمان الله", "fr": "au revoir (réponse : que Dieu te protège)" }
+  ],
+  "comprehension": [
+    {
+      "id": "ar01.q1", "type": "qcm",
+      "question": "Que répond-on à « as-salaamu 3alaykum » ?",
+      "options": [
+        { "cible": "wa 3alaykum as-salaam", "ecriture": "وعليكم السلام" },
+        { "cible": "shukran", "ecriture": "شكراً" },
+        { "cible": "ma3 as-salaama", "ecriture": "مع السلامة" }
+      ],
+      "reponse": 0,
+      "explication": "On répond en renversant la formule : « wa 3alaykum as-salaam » (et sur vous la paix)."
+    },
+    {
+      "id": "ar01.q2", "type": "qcm",
+      "ecoute": { "cible": "shlonich?", "ecriture": "شلونج؟" },
+      "question": "Que demande Khalid ?",
+      "options": ["Comment vas-tu ?", "Comment tu t'appelles ?", "Tu viens d'où ?"],
+      "reponse": 0
+    },
+    {
+      "id": "ar01.q3", "type": "qcm",
+      "question": "Comment s'appelle la femme du dialogue ?",
+      "options": ["Maryam", "Khalid", "Fatima"],
+      "reponse": 0
+    },
+    {
+      "id": "ar01.q4", "type": "qcm",
+      "ecoute": { "cible": "min wein inta?", "ecriture": "من وين انت؟" },
+      "question": "Que signifie cette question ?",
+      "options": ["Tu viens d'où ?", "Comment tu t'appelles ?", "Comment vas-tu ?"],
+      "reponse": 0
+    },
+    {
+      "id": "ar01.q5", "type": "qcm",
+      "question": "D'où vient Maryam ?",
+      "options": ["De Dubaï", "D'Abou Dhabi", "De France"],
+      "reponse": 0,
+      "explication": "Elle dit « ana min dubai » : je viens de Dubaï."
+    },
+    {
+      "id": "ar01.q6", "type": "ordre",
+      "fr": "Je viens d'Abou Dhabi.",
+      "phrase": { "cible": "ana min abu dhabi", "ecriture": "انا من أبوظبي" }
+    },
+    {
+      "id": "ar01.q7", "type": "association",
+      "paires": [
+        { "gauche": { "cible": "as-salaamu 3alaykum", "ecriture": "السلام عليكم" }, "droite": "Bonjour" },
+        { "gauche": { "cible": "ma3 as-salaama", "ecriture": "مع السلامة" }, "droite": "Au revoir" },
+        { "gauche": { "cible": "tsharrafna", "ecriture": "تشرفنا" }, "droite": "Enchanté(e)" },
+        { "gauche": { "cible": "bikhair", "ecriture": "بخير" }, "droite": "Bien (en bonne santé)" }
+      ]
+    }
+  ],
+  "repetition": [
+    "ar.vocab.presenter.0001",
+    "ar.vocab.presenter.0002",
+    "ar.vocab.presenter.0004",
+    "ar.vocab.presenter.0009",
+    "ar.vocab.presenter.0011",
+    "ar.vocab.presenter.0012",
+    "ar.vocab.presenter.0014"
+  ],
+  "grammaire": [
+    {
+      "titre": "Parler à un homme ou à une femme",
+      "explication": "En arabe, on adapte la phrase à la personne à qui l'on parle. Pour une femme, la fin du mot change : « -ak » devient « -ich » dans le Golfe, et « inta » devient « inti ».",
+      "exemples": [
+        { "cible": "shlonak?", "ecriture": "شلونك؟", "fr": "Comment vas-tu ? (homme)" },
+        { "cible": "shlonich?", "ecriture": "شلونج؟", "fr": "Comment vas-tu ? (femme)" },
+        { "cible": "w inta? / w inti?", "ecriture": "وانت؟ / وانتي؟", "fr": "Et toi ? (homme / femme)" }
+      ]
+    },
+    {
+      "titre": "Pas de verbe « être » au présent",
+      "explication": "Pour dire « je suis de Dubaï », on dit simplement « moi de Dubaï ». Il n'y a pas de verbe « être » au présent.",
+      "exemples": [
+        { "cible": "ana min dubai", "ecriture": "انا من دبي", "fr": "Je (suis) de Dubaï." },
+        { "cible": "ana min faransa", "ecriture": "انا من فرنسا", "fr": "Je (suis) de France." }
+      ]
+    },
+    {
+      "titre": "La finale « -i » = « mon / ma »",
+      "explication": "Ajouter « -i » à la fin d'un nom veut dire « mon / ma ». « ism » = nom, donc « ismi » = mon nom. Et « ismak / ismich » = ton nom.",
+      "exemples": [
+        { "cible": "ismi Khaalid", "ecriture": "اسمي خالد", "fr": "Mon nom (est) Khalid." },
+        { "cible": "shu ismak?", "ecriture": "شو اسمك؟", "fr": "Quel (est) ton nom ?" }
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "Tu rencontres Maryam à Abou Dhabi. Réponds sans aide : choisis à chaque fois la bonne réplique.",
+    "etapes": [
+      {
+        "id": "ar01.m1", "type": "qcm",
+        "ecoute": { "cible": "as-salaamu 3alaykum", "ecriture": "السلام عليكم" },
+        "question": "Maryam te salue. Que réponds-tu ?",
+        "options": [
+          { "cible": "wa 3alaykum as-salaam", "ecriture": "وعليكم السلام" },
+          { "cible": "ma3 as-salaama", "ecriture": "مع السلامة" },
+          { "cible": "bikhair", "ecriture": "بخير" }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "ar01.m2", "type": "qcm",
+        "ecoute": { "cible": "shlonak?", "ecriture": "شلونك؟" },
+        "question": "Elle te demande comment tu vas. Tu vas bien : que réponds-tu ?",
+        "options": [
+          { "cible": "il-7amdulillah, bikhair", "ecriture": "الحمد لله، بخير" },
+          { "cible": "shu ismak?", "ecriture": "شو اسمك؟" },
+          { "cible": "ma3 as-salaama", "ecriture": "مع السلامة" }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "ar01.m3", "type": "qcm",
+        "ecoute": { "cible": "shu ismak?", "ecriture": "شو اسمك؟" },
+        "question": "Elle te demande ton nom. Que réponds-tu ?",
+        "options": [
+          { "cible": "ismi ...", "ecriture": "اسمي ..." },
+          { "cible": "ana min ...", "ecriture": "انا من ..." },
+          { "cible": "tsharrafna", "ecriture": "تشرفنا" }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "ar01.m4", "type": "qcm",
+        "ecoute": { "cible": "min wein inta?", "ecriture": "من وين انت؟" },
+        "question": "Elle te demande d'où tu viens. Tu viens de France : que réponds-tu ?",
+        "options": [
+          { "cible": "ana min faransa", "ecriture": "انا من فرنسا" },
+          { "cible": "ismi faransa", "ecriture": "اسمي فرنسا" },
+          { "cible": "shlonak?", "ecriture": "شلونك؟" }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "ar01.m5", "type": "qcm",
+        "question": "Tu dois partir. Que dis-tu pour prendre congé ?",
+        "options": [
+          { "cible": "ma3 as-salaama", "ecriture": "مع السلامة" },
+          { "cible": "ya hala", "ecriture": "يا هلا" },
+          { "cible": "tsharrafna", "ecriture": "تشرفنا" }
+        ],
+        "reponse": 0
+      }
+    ]
+  }
+}
