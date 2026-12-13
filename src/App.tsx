@@ -11,15 +11,6 @@ import { RevisionHub } from './features/RevisionHub';
 import { Lecon } from './features/lecons/Lecon';
 import { LANGUES, infoLangue } from './langues';
 
-function formatDuree(ms: number): string {
-  const s = Math.floor(ms / 1000);
-  const h = Math.floor(s / 3600);
-  const m = Math.floor((s % 3600) / 60);
-  const sec = s % 60;
-  const p = (n: number) => String(n).padStart(2, '0');
-  return h > 0 ? `${h}:${p(m)}:${p(sec)}` : `${p(m)}:${p(sec)}`;
-}
-
 type Onglet = 'cours' | 'revision';
 
 const Fleche = ({ sens = 'droite' }: { sens?: 'droite' | 'gauche' }) => (
@@ -73,15 +64,8 @@ export function App() {
     if (langue) void lireProgressions(db, langue).then(setProgs);
   }, [langue, lecon]);
 
-  const session = tracker.sessionCourante;
-  const actif = tracker.statut === 'actif';
   const nbMots = (l: Langue) =>
     packsRevision.filter((p) => p.langue === l).reduce((n, p) => n + p.vocabulaire.length, 0);
-
-  const demarrer = async () => {
-    await tracker.demarrer();
-    await tracker.commencerSegment(langue ?? 'es', 'vocabulaire');
-  };
 
   const retour = reglages || (onglet === 'cours' && (langue || lecon));
 
@@ -110,19 +94,6 @@ export function App() {
                 <span className="fleche"><Fleche /></span>
               </button>
             ))}
-          </div>
-          <div className="carte-ui session">
-            <strong>{session ? 'Session en cours' : 'Prêt à pratiquer ?'}</strong>
-            {session ? (
-              <div className="rangee">
-                <button onClick={() => (actif ? tracker.pause() : tracker.reprendre())}>
-                  {actif ? 'Pause' : 'Reprendre'}
-                </button>
-                <button onClick={() => void tracker.terminer()}>Terminer</button>
-              </div>
-            ) : (
-              <button className="primaire large" onClick={demarrer}>Démarrer une session</button>
-            )}
           </div>
         </>
       );
@@ -200,11 +171,6 @@ export function App() {
           <h1>Appli langues</h1>
         )}
         <span className="espace" />
-        {session && (
-          <span className={`chrono ${actif ? '' : 'pause'}`}>
-            {formatDuree(session.dureeActiveMs)}{actif ? '' : ' · pause'}
-          </span>
-        )}
         <button className="icone-btn" aria-label="Réglages" onClick={() => setReglages(true)}>
           <IconeReglages />
         </button>
