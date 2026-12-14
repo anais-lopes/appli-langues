@@ -2,8 +2,12 @@ import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { registerSW } from 'virtual:pwa-register';
 import { App } from './App';
+import { initialiserTheme } from './theme';
 import './styles.css';
 import './features/lecons/lecons.css';
+import './theme.css';
+
+initialiserTheme();
 
 // Met à jour l'appli en arrière-plan ; tes données (IndexedDB) ne sont jamais touchées.
 registerSW({ immediate: true });
