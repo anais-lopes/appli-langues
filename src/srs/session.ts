@@ -4,14 +4,24 @@ import type { Card, Progress } from '../db/schema';
 export const TAILLE_SESSION = 20;
 
 /**
- * Deux façons de réviser :
- *  - 'derniere' : les mots de la dernière leçon travaillée (qu'ils soient « dus » ou non) ;
- *  - 'tout'     : tout ce qui a déjà été vu et que l'algorithme demande de revoir maintenant.
+ * Quatre façons de réviser :
+ *  - 'tout'     : tout ce qui a déjà été vu et que l'algorithme demande de revoir maintenant ;
+ *  - 'faibles'  : les mots oubliés ou jugés difficiles (qu'ils soient « dus » ou non) ;
+ *  - 'derniere' : les mots de la dernière leçon travaillée ;
+ *  - 'lecon'    : les mots d'une leçon choisie.
  */
-export type ModeRevision = 'derniere' | 'tout';
+export type ModeRevision = 'tout' | 'faibles' | 'derniere' | 'lecon';
 
 const active = (c: Card): boolean => !c.suspendue && !c.deletedAt;
 const estDue = (c: Card, now: number): boolean => c.fsrs.due <= now;
+
+/**
+ * Carte « difficile » : déjà révisée, pas encore bien ancrée (stabilité < 21 jours),
+ * et oubliée au moins une fois ou jugée difficile.
+ */
+export function estFaible(c: Card): boolean {
+  return c.fsrs.reps > 0 && c.fsrs.stability < 21 && (c.fsrs.lapses > 0 || c.fsrs.difficulty >= 6);
+}
 
 /** Mélange de Fisher-Yates (le générateur est injectable pour les tests). */
 export function melanger<T>(liste: readonly T[], hasard: () => number = Math.random): T[] {
@@ -37,7 +47,8 @@ export function espacerMemeMot(cartes: readonly Card[]): Card[] {
 /**
  * Choisit les cartes d'une session (au plus `taille`).
  *  - 'tout'     : cartes dues, les plus en retard d'abord ;
- *  - 'derniere' : cartes des mots de `itemIds`, les plus anciennes échéances d'abord.
+ *  - 'faibles'  : cartes difficiles (voir estFaible) ;
+ *  - 'derniere' et 'lecon' : cartes des mots de `itemIds`, les plus anciennes échéances d'abord.
  */
 export function choisirCartes(
   cartes: readonly Card[],
@@ -49,9 +60,11 @@ export function choisirCartes(
 ): Card[] {
   const base = cartes.filter(active);
   const retenues =
-    mode === 'derniere'
-      ? base.filter((c) => c.itemId && itemIds.has(c.itemId))
-      : base.filter((c) => estDue(c, now));
+    mode === 'tout'
+      ? base.filter((c) => estDue(c, now))
+      : mode === 'faibles'
+        ? base.filter(estFaible)
+        : base.filter((c) => c.itemId && itemIds.has(c.itemId));
   const choisies = [...retenues].sort((a, b) => a.fsrs.due - b.fsrs.due).slice(0, taille);
   return espacerMemeMot(melanger(choisies, hasard));
 }
