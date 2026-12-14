@@ -11,7 +11,7 @@ interface Props {
   langue: Langue;
   packs: Pack[];
   mode: ModeRevision;
-  /** Ids des mots de la dernière leçon (utilisés par le mode « derniere »). */
+  /** Ids des mots ciblés (modes « derniere » et « lecon »). */
   itemIds: string[];
   onFini: () => void;
   onSegment: (c: Competence) => Promise<void>;
@@ -44,6 +44,8 @@ export function Revision({ langue, packs, mode, itemIds, onFini, onSegment }: Pr
   const [vus, setVus] = useState(0);
   const [bonnes, setBonnes] = useState(0);
   const [retourne, setRetourne] = useState(false);
+  const [ratees, setRatees] = useState<string[]>([]);
+  const enNotation = useRef(false);
   const debut = useRef(Date.now());
   const dejaNotees = useRef(new Set<string>());
 
@@ -81,6 +83,20 @@ export function Revision({ langue, packs, mode, itemIds, onFini, onSegment }: Pr
         <p className="muted">Session terminée</p>
         <div className="score">{pct} %</div>
         <p>{bonnes} carte(s) sue(s) du premier coup sur {initial}.</p>
+        {ratees.length > 0 && (
+          <div className="liste-ratees">
+            <strong>À retravailler</strong>
+            {ratees.map((id) => {
+              const m = items.get(id)!;
+              return (
+                <div key={id} className="ratee">
+                  <Mot m={m} />
+                  <span className="fr-ligne">{m.fr}</span>
+                </div>
+              );
+            })}
+          </div>
+        )}
         <p className="muted">Chaque carte reviendra toute seule, de plus en plus espacée si tu la connais bien.</p>
         <div className="rangee" style={{ justifyContent: 'center' }}>
           <button className="primaire" onClick={onFini}>Terminer</button>
@@ -99,6 +115,9 @@ export function Revision({ langue, packs, mode, itemIds, onFini, onSegment }: Pr
   const verso = carte.sens === 'cible-fr' ? item.fr : cibleNode;
 
   const noter = async (note: Note) => {
+    if (enNotation.current) return; // double appui : une seule note par carte
+    enNotation.current = true;
+    if (note < 3) setRatees((r) => (r.includes(item.id) ? r : [...r, item.id]));
     const maj = await noterCarte(db, carte, note, Date.now() - debut.current);
     const premiere = !dejaNotees.current.has(carte.id);
     dejaNotees.current.add(carte.id);
@@ -115,10 +134,12 @@ export function Revision({ langue, packs, mode, itemIds, onFini, onSegment }: Pr
     setRetourne(false);
     debut.current = Date.now();
     setFile(reste);
+    enNotation.current = false;
   };
 
   return (
     <section className="carte-ui flash">
+      <button type="button" className="lien quitter" onClick={onFini}>← Arrêter</button>
       <div className="progression">
         <div className="muted">{vus + 1} / {total}</div>
         <div className="barre"><span style={{ width: `${(vus / total) * 100}%` }} /></div>
