@@ -3,7 +3,14 @@ import { uuid } from './db/db';
 import type { Attempt, Competence, Langue, Progress } from './db/schema';
 import type { Lecon } from './content/lecon';
 
-export type CleActivite = 'dialogue' | 'expressions' | 'comprehension' | 'repetition' | 'grammaire' | 'situation';
+export type CleActivite =
+  | 'dialogue'
+  | 'expressions'
+  | 'comprehension'
+  | 'lecture'
+  | 'repetition'
+  | 'grammaire'
+  | 'situation';
 
 export interface Activite {
   cle: CleActivite;
@@ -21,7 +28,10 @@ export function activitesDe(l: Lecon): Activite[] {
     { cle: 'expressions', titre: 'Vocabulaire', detail: `${l.expressions.length} expressions utiles`, icone: '📖', competence: 'vocabulaire', couleur: 'bleu' },
   ];
   if (l.comprehension.length) {
-    a.push({ cle: 'comprehension', titre: 'Compréhension', detail: 'Questions sur le dialogue', icone: '🎧', competence: 'ecoute', couleur: 'orange' });
+    a.push({ cle: 'comprehension', titre: 'Compréhension orale', detail: 'Questions sur le dialogue', icone: '🎧', competence: 'ecoute', couleur: 'orange' });
+  }
+  if (l.lecture) {
+    a.push({ cle: 'lecture', titre: 'Compréhension écrite', detail: l.lecture.titre, icone: '📰', competence: 'lecture', couleur: 'bleu' });
   }
   if (l.repetition.length) {
     a.push({ cle: 'repetition', titre: 'Expression orale', detail: 'Répéter à voix haute', icone: '🎤', competence: 'expression-orale', couleur: 'vert' });
