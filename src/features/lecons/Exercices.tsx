@@ -28,10 +28,11 @@ function melangerIndices(n: number, eviterIdentite: boolean): number[] {
   return idx;
 }
 
-/* ---------- QCM ---------- */
+/* ---------- QCM (les options sont mélangées : la bonne réponse change de place) ---------- */
 function Qcm({ ex, langue, onRepondre }: { ex: Extract<Exercice, { type: 'qcm' }>; langue: Langue; onRepondre: Repondre }) {
   const [choix, setChoix] = useState<number | null>(null);
   const [texte, setTexte] = useState(false);
+  const ordre = useMemo(() => melangerIndices(ex.options.length, false), [ex]);
 
   const choisir = (n: number) => {
     if (choix !== null) return;
@@ -53,7 +54,8 @@ function Qcm({ ex, langue, onRepondre }: { ex: Extract<Exercice, { type: 'qcm' }
       )}
       <h3 className="question">{ex.question}</h3>
       <div className="options">
-        {ex.options.map((o, n) => {
+        {ordre.map((n) => {
+          const o = ex.options[n];
           const etat = choix === null ? '' : n === ex.reponse ? 'juste' : n === choix ? 'faux' : 'neutre';
           return (
             <button key={n} type="button" className={`option ${etat}`} disabled={choix !== null} onClick={() => choisir(n)}>
