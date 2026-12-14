@@ -1,8 +1,8 @@
-import type { Attempt, Card, Competence, Langue, Progress } from '../db/schema';
-import type { Lecon } from '../content/lecon';
-import type { VocabItem } from '../content/schema';
-import { activitesDe } from '../progression';
-import { estFaible, resumerRevision, type ModeRevision } from '../srs/session';
+import type { Attempt, Card, Competence, Langue, Progress } from './db/schema';
+import type { Lecon } from './content/lecon';
+import type { VocabItem } from './content/schema';
+import { activitesDe } from './progression';
+import { estFaible, resumerRevision, type ModeRevision } from './srs/session';
 
 /**
  * Statistiques de progression et plan d'apprentissage.
@@ -220,8 +220,8 @@ function statCompetences(d: DonneesStats, attempts: readonly Attempt[], cartes: 
   const avecGrammaire = d.lecons.filter((l) => l.grammaire.length > 0);
   const gFaites = avecGrammaire.filter((l) => d.progs.get(l.leconId)?.activites?.includes('grammaire')).length;
   const scoreGram = avecGrammaire.length ? pct(gFaites / avecGrammaire.length) : null;
-  let niveauGram = niveauDe(scoreGram, gFaites, 1);
-  if (niveauGram === 'maitrisee') niveauGram = 'en-progres'; // pas d'exercice noté : on ne peut pas parler de maîtrise
+  // pas d'exercice noté : on ne peut parler ni de maîtrise ni de difficulté
+  const niveauGram: NiveauCompetence = gFaites > 0 ? 'en-progres' : 'non-evaluee';
   const grammaire: StatCompetence = {
     competence: 'grammaire',
     libelle: LIBELLES_COMPETENCE.grammaire,
