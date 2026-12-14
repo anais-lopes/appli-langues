@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { db } from '../db/db';
 import type { Card, Competence, Langue } from '../db/schema';
 import type { Pack, VocabItem } from '../content/schema';
@@ -16,6 +16,25 @@ interface Props {
   onFini: () => void;
   onSegment: (c: Competence) => Promise<void>;
 }
+
+/* Les trois réponses : croix rouge = non su, disque à moitié plein orange = à moitié su, coche verte = su. */
+const Icone = ({ children }: { children: ReactNode }) => (
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    {children}
+  </svg>
+);
+const IconeCroix = () => (
+  <Icone><path d="M6 6l12 12M18 6L6 18" /></Icone>
+);
+const IconeCoche = () => (
+  <Icone><path d="M4.5 12.5l5 5L19.5 7" /></Icone>
+);
+const IconeMoitie = () => (
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" aria-hidden="true">
+    <circle cx="12" cy="12" r="8.5" />
+    <path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor" stroke="none" />
+  </svg>
+);
 
 /** Une session de révision : au plus TAILLE_SESSION cartes, les cartes ratées reviennent dans la session. */
 export function Revision({ langue, packs, mode, itemIds, onFini, onSegment }: Props) {
@@ -118,11 +137,34 @@ export function Revision({ langue, packs, mode, itemIds, onFini, onSegment }: Pr
               {item.exemple.fr}
             </div>
           )}
-          <div className="notes">
-            <button className="n1" onClick={() => noter(1)}>Encore</button>
-            <button className="n2" onClick={() => noter(2)}>Difficile</button>
-            <button className="n3" onClick={() => noter(3)}>Bien</button>
-            <button className="n4" onClick={() => noter(4)}>Facile</button>
+          <div className="notes" style={{ gridTemplateColumns: 'repeat(3, 1fr)' }}>
+            <button
+              className="n1"
+              aria-label="Non su"
+              title="Non su"
+              style={{ color: '#e03131', padding: '14px 4px' }}
+              onClick={() => noter(1)}
+            >
+              <IconeCroix />
+            </button>
+            <button
+              className="n2"
+              aria-label="Su à moitié, à retravailler"
+              title="Su à moitié, à retravailler"
+              style={{ padding: '14px 4px' }}
+              onClick={() => noter(2)}
+            >
+              <IconeMoitie />
+            </button>
+            <button
+              className="n3"
+              aria-label="Su"
+              title="Su"
+              style={{ padding: '14px 4px' }}
+              onClick={() => noter(3)}
+            >
+              <IconeCoche />
+            </button>
           </div>
         </>
       ) : (
