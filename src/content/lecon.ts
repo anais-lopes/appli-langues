@@ -2,8 +2,8 @@ import { z } from 'zod';
 import { langueSchema, vocabItemSchema } from './schema';
 
 // Format d'une LEÇON (un JSON par leçon, ex. content/ar/lecon-01-se-presenter.json).
-// Une leçon = une situation réelle : dialogue, expressions clés, exercices, grammaire,
-// mise en situation. Les expressions deviennent automatiquement des flashcards.
+// Une leçon = une situation réelle : dialogue, expressions clés, exercices, lecture,
+// grammaire, mise en situation. Les expressions deviennent automatiquement des flashcards.
 
 /** Un choix ou un côté d'association : texte simple, ou mot avec écriture arabe. */
 const optionSchema = z.union([
@@ -24,7 +24,7 @@ const qcmSchema = z.object({
   question: z.string().min(1),
   ecoute: ecouteSchema.optional(),
   options: z.array(optionSchema).min(2),
-  /** Index (à partir de 0) de la bonne option. */
+  /** Index (à partir de 0) de la bonne option. L'ordre est mélangé à l'affichage. */
   reponse: z.number().int().min(0),
   explication: z.string().optional(),
 });
@@ -47,6 +47,19 @@ const associationSchema = z.object({
 });
 
 export const exerciceSchema = z.discriminatedUnion('type', [qcmSchema, ordreSchema, associationSchema]);
+
+/**
+ * Compréhension écrite : un court texte (une ligne = une phrase, écriture arabe + translittération
+ * + traduction) puis des questions. La traduction n'est montrée qu'après les réponses.
+ */
+const lectureSchema = z.object({
+  titre: z.string().min(1),
+  consigne: z.string().default('Lis le texte, puis réponds aux questions.'),
+  texte: z
+    .array(z.object({ cible: z.string().min(1), ecriture: z.string().optional(), fr: z.string().min(1) }))
+    .min(1),
+  questions: z.array(exerciceSchema).min(1),
+});
 
 export const leconSchema = z
   .object({
@@ -75,6 +88,7 @@ export const leconSchema = z
       .min(2),
     expressions: z.array(vocabItemSchema).min(1),
     comprehension: z.array(exerciceSchema).default([]),
+    lecture: lectureSchema.optional(),
     /** ids d'expressions à répéter à voix haute. */
     repetition: z.array(z.string()).default([]),
     grammaire: z
@@ -125,6 +139,7 @@ export const leconSchema = z
       }
     };
     l.comprehension.forEach((ex, i) => verifier(ex, ['comprehension', i]));
+    l.lecture?.questions.forEach((ex, i) => verifier(ex, ['lecture', 'questions', i]));
     l.miseEnSituation?.etapes.forEach((ex, i) => verifier(ex, ['miseEnSituation', 'etapes', i]));
   });
 
