@@ -3,7 +3,21 @@ import type { LanguesDB } from '../db/db';
 import { uuid } from '../db/db';
 import type { Card, FsrsState, Langue, ReviewLog } from '../db/schema';
 
-const scheduler = fsrs(generatorParameters({ enable_fuzz: true }));
+// Réglages de l'espacement (adaptés à l'apprentissage d'une langue) :
+//  - enable_short_term: false -> pas de petites étapes de quelques minutes : une carte revient
+//    directement au bout de jours. Une carte ratée est rejouée dans la même session (Revision.tsx).
+//  - request_retention: 0.95 -> on vise 95 % de souvenir (plus exigeant que 90 % par défaut),
+//    ce qui donne des intervalles d'environ 3 j, 6 j, 15 j, 1 mois, 2-3 mois… si tu réponds « Bien ».
+//    Une réponse « Encore » ou « Difficile » raccourcit l'intervalle suivant.
+//  - maximum_interval: 120 -> une carte ne disparaît jamais plus de 4 mois.
+const scheduler = fsrs(
+  generatorParameters({
+    enable_fuzz: true,
+    enable_short_term: false,
+    request_retention: 0.95,
+    maximum_interval: 120,
+  }),
+);
 
 export type Note = 1 | 2 | 3 | 4; // Encore, Difficile, Bien, Facile
 
