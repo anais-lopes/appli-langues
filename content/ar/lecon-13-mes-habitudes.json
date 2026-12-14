@@ -1,0 +1,134 @@
+{
+  "type": "lecon",
+  "leconId": "ar.lecon.13",
+  "langue": "ar",
+  "numero": 13,
+  "titre": "Mes habitudes",
+  "resume": "Parler de sa journée : ce que je bois, mange, regarde et aime.",
+  "niveau": "A0",
+  "version": 1,
+  "emoji": "🌅",
+  "situation": {
+    "contexte": "Maryam demande à Khalid ce qu'il fait chaque jour. Il raconte sa journée du petit-déjeuner au coucher, puis elle dit ce qu'elle aime.",
+    "objectif": "Savoir parler de ta routine avec des verbes courants au présent (je bois, je mange, je dors, j'aime) et dire avec qui."
+  },
+  "personnages": [
+    {"id": "maryam", "nom": "Maryam", "emoji": "👩"},
+    {"id": "khalid", "nom": "Khalid", "emoji": "👨"}
+  ],
+  "dialogue": [
+    {"id": "d01", "personnage": "maryam", "cible": "shu tsawwi kil yoom?", "ecriture": "شو تسوي كل يوم؟", "fr": "Que fais-tu chaque jour ?"},
+    {"id": "d02", "personnage": "khalid", "cible": "ashrab gahwa w aakil il-futoor", "ecriture": "اشرب قهوة واكل الفطور", "fr": "Je bois du café et je prends le petit-déjeuner."},
+    {"id": "d03", "personnage": "khalid", "cible": "ba3dein arooh ish-shughul", "ecriture": "بعدين اروح الشغل", "fr": "Ensuite je vais au travail."},
+    {"id": "d04", "personnage": "maryam", "cible": "w ba3d idh-dhuhr?", "ecriture": "وبعد الظهر؟", "fr": "Et l'après-midi ?"},
+    {"id": "d05", "personnage": "khalid", "cible": "aakil il-ghada ma3 il-3aayila", "ecriture": "اكل الغدا مع العائلة", "fr": "Je déjeune avec la famille."},
+    {"id": "d06", "personnage": "maryam", "cible": "w il-masaa?", "ecriture": "والمساء؟", "fr": "Et le soir ?"},
+    {"id": "d07", "personnage": "khalid", "cible": "ashoof il-akhbaar, w anaam as-saa3a 3ashra", "ecriture": "اشوف الاخبار، وانام الساعة عشرة", "fr": "Je regarde les informations, et je dors à dix heures."},
+    {"id": "d08", "personnage": "khalid", "cible": "w inti? shlon yoomich?", "ecriture": "وانتي؟ شلون يومج؟", "fr": "Et toi ? Comment est ta journée ?"},
+    {"id": "d09", "personnage": "maryam", "cible": "ana a7ibb il-gahwa kil yoom!", "ecriture": "انا احب القهوة كل يوم!", "fr": "J'aime le café chaque jour !"}
+  ],
+  "expressions": [
+    {"id": "ar.vocab.yoomi.0001", "cible": "shu tsawwi?", "ecriture": "شو تسوي؟", "fr": "que fais-tu ? (à un homme)"},
+    {"id": "ar.vocab.yoomi.0002", "cible": "kil yoom", "ecriture": "كل يوم", "fr": "chaque jour, tous les jours"},
+    {"id": "ar.vocab.yoomi.0003", "cible": "ashrab", "ecriture": "اشرب", "fr": "je bois"},
+    {"id": "ar.vocab.yoomi.0004", "cible": "aakil", "ecriture": "اكل", "fr": "je mange", "exemple": {"cible": "aakil il-futoor", "ecriture": "اكل الفطور", "fr": "Je prends le petit-déjeuner."}},
+    {"id": "ar.vocab.yoomi.0005", "cible": "ashoof", "ecriture": "اشوف", "fr": "je vois, je regarde"},
+    {"id": "ar.vocab.yoomi.0006", "cible": "anaam", "ecriture": "انام", "fr": "je dors"},
+    {"id": "ar.vocab.yoomi.0007", "cible": "a7ibb", "ecriture": "احب", "fr": "j'aime", "exemple": {"cible": "a7ibb il-gahwa", "ecriture": "احب القهوة", "fr": "J'aime le café."}},
+    {"id": "ar.vocab.yoomi.0008", "cible": "ish-shughul", "ecriture": "الشغل", "fr": "le travail"},
+    {"id": "ar.vocab.yoomi.0009", "cible": "il-ghada", "ecriture": "الغدا", "fr": "le déjeuner"},
+    {"id": "ar.vocab.yoomi.0010", "cible": "il-3asha", "ecriture": "العشا", "fr": "le dîner"},
+    {"id": "ar.vocab.yoomi.0011", "cible": "il-akhbaar", "ecriture": "الاخبار", "fr": "les informations, les nouvelles"},
+    {"id": "ar.vocab.yoomi.0012", "cible": "ma3", "ecriture": "مع", "fr": "avec", "note": "Déjà vu dans « ma3 as-salaama » (avec la paix).", "exemple": {"cible": "ma3 il-3aayila", "ecriture": "مع العائلة", "fr": "Avec la famille."}},
+    {"id": "ar.vocab.yoomi.0013", "cible": "shlon yoomich?", "ecriture": "شلون يومج؟", "fr": "comment va ta journée ? (à une femme)"}
+  ],
+  "comprehension": [
+    {"id": "ar13.q1", "type": "qcm", "question": "Que fait Khalid le matin ?", "options": ["Il boit du café et prend son petit-déjeuner", "Il dort", "Il va au souk"], "reponse": 0},
+    {"id": "ar13.q2", "type": "qcm", "question": "Avec qui déjeune-t-il ?", "options": ["Avec sa famille", "Avec des collègues", "Tout seul"], "reponse": 0},
+    {"id": "ar13.q3", "type": "qcm", "ecoute": {"cible": "anaam", "ecriture": "انام"}, "question": "Que signifie « anaam » ?", "options": ["Je dors", "Je mange", "Je bois"], "reponse": 0},
+    {"id": "ar13.q4", "type": "qcm", "question": "À quelle heure Khalid dort-il ?", "options": ["10 heures", "7 heures", "4 heures"], "reponse": 0},
+    {"id": "ar13.q5", "type": "qcm", "question": "Qu'est-ce que Maryam aime ?", "options": ["Le café", "Le thé", "Le poisson"], "reponse": 0},
+    {"id": "ar13.q6", "type": "ordre", "fr": "Je bois du café chaque jour.", "phrase": {"cible": "ashrab gahwa kil yoom", "ecriture": "اشرب قهوة كل يوم"}},
+    {
+      "id": "ar13.q7",
+      "type": "association",
+      "paires": [
+        {"gauche": {"cible": "ashrab", "ecriture": "اشرب"}, "droite": "Je bois"},
+        {"gauche": {"cible": "aakil", "ecriture": "اكل"}, "droite": "Je mange"},
+        {"gauche": {"cible": "ashoof", "ecriture": "اشوف"}, "droite": "Je regarde"},
+        {"gauche": {"cible": "anaam", "ecriture": "انام"}, "droite": "Je dors"},
+        {"gauche": {"cible": "a7ibb", "ecriture": "احب"}, "droite": "J'aime"}
+      ]
+    }
+  ],
+  "lecture": {
+    "titre": "Ma journée",
+    "texte": [
+      {"cible": "kil yoom ashrab gahwa.", "ecriture": "كل يوم اشرب قهوة.", "fr": "Chaque jour, je bois du café."},
+      {"cible": "ba3dein arooh ish-shughul.", "ecriture": "بعدين اروح الشغل.", "fr": "Ensuite je vais au travail."},
+      {"cible": "il-ghada ma3 il-3aayila.", "ecriture": "الغدا مع العائلة.", "fr": "Le déjeuner est avec la famille."},
+      {"cible": "il-masaa ashoof il-akhbaar.", "ecriture": "المساء اشوف الاخبار.", "fr": "Le soir, je regarde les informations."},
+      {"cible": "anaam as-saa3a 3ashra.", "ecriture": "انام الساعة عشرة.", "fr": "Je dors à dix heures."}
+    ],
+    "questions": [
+      {"id": "ar13.l1", "type": "qcm", "question": "Que fait-il en premier ?", "options": ["Il boit du café", "Il va au travail", "Il dort"], "reponse": 0},
+      {"id": "ar13.l2", "type": "qcm", "question": "Où va-t-il ensuite ?", "options": ["Au travail", "Au souk", "À l'aéroport"], "reponse": 0},
+      {"id": "ar13.l3", "type": "qcm", "question": "Avec qui est le déjeuner ?", "options": ["La famille", "Des amis", "Personne"], "reponse": 0},
+      {"id": "ar13.l4", "type": "qcm", "question": "À quelle heure se couche-t-il ?", "options": ["10 heures", "8 heures", "12 heures"], "reponse": 0}
+    ]
+  },
+  "repetition": ["ar.vocab.yoomi.0002", "ar.vocab.yoomi.0003", "ar.vocab.yoomi.0004", "ar.vocab.yoomi.0007", "ar.vocab.yoomi.0012", "ar.vocab.yoomi.0013"],
+  "grammaire": [
+    {
+      "titre": "Le présent : a-, t-, y-, n-",
+      "explication": "Au présent, le début du verbe change selon la personne : a- (je), ti- (tu), yi- (il), ni- (nous). Exemple avec « boire » : ashrab, tishrab, yishrab, nishrab.",
+      "exemples": [
+        {"cible": "ashrab", "ecriture": "اشرب", "fr": "je bois"},
+        {"cible": "tishrab", "ecriture": "تشرب", "fr": "tu bois"},
+        {"cible": "yishrab", "ecriture": "يشرب", "fr": "il boit"}
+      ]
+    },
+    {
+      "titre": "« a7ibb » + nom",
+      "explication": "Pour dire ce qu'on aime, on met « a7ibb » devant le nom.",
+      "exemples": [
+        {"cible": "a7ibb il-gahwa", "ecriture": "احب القهوة", "fr": "J'aime le café."},
+        {"cible": "a7ibb ish-shughul", "ecriture": "احب الشغل", "fr": "J'aime le travail."},
+        {"cible": "a7ibb il-machboos", "ecriture": "احب المجبوس", "fr": "J'aime le machboos."}
+      ]
+    },
+    {
+      "titre": "« ma3 » = avec",
+      "explication": "« ma3 » veut dire « avec ». On l'a déjà rencontré dans « ma3 as-salaama » (avec la paix).",
+      "exemples": [
+        {"cible": "ma3 il-3aayila", "ecriture": "مع العائلة", "fr": "avec la famille"},
+        {"cible": "ma3 ummy", "ecriture": "مع امي", "fr": "avec ma mère"},
+        {"cible": "ma3 as-salaama", "ecriture": "مع السلامة", "fr": "au revoir"}
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "Un ami te demande ce que tu fais chaque jour. Choisis à chaque fois la bonne réponse, sans aide.",
+    "etapes": [
+      {
+        "id": "ar13.m1",
+        "type": "qcm",
+        "ecoute": {
+          "cible": "shu tsawwi kil yoom?",
+          "ecriture": "شو تسوي كل يوم؟"
+        },
+        "question": "On te demande ce que tu fais chaque jour. Tu bois du café : que dis-tu ?",
+        "options": [
+          {"cible": "ashrab gahwa kil yoom", "ecriture": "اشرب قهوة كل يوم"},
+          {"cible": "abi arooh il-funduq", "ecriture": "ابي اروح الفندق"},
+          {"cible": "il-7isaab, law sama7t", "ecriture": "الحساب، لو سمحت"}
+        ],
+        "reponse": 0
+      },
+      {"id": "ar13.m2", "type": "qcm", "question": "Tu veux dire « je prends le petit-déjeuner ». Que dis-tu ?", "options": [{"cible": "aakil il-futoor", "ecriture": "اكل الفطور"}, {"cible": "anaam il-futoor", "ecriture": "انام الفطور"}, {"cible": "ashoof il-futoor", "ecriture": "اشوف الفطور"}], "reponse": 0},
+      {"id": "ar13.m3", "type": "qcm", "question": "Tu veux dire que tu aimes le café. Que dis-tu ?", "options": [{"cible": "a7ibb il-gahwa", "ecriture": "احب القهوة"}, {"cible": "ma afham il-gahwa", "ecriture": "ما افهم القهوة"}, {"cible": "3indi gahwa", "ecriture": "عندي قهوة"}], "reponse": 0},
+      {"id": "ar13.m4", "type": "qcm", "ecoute": {"cible": "anaam as-saa3a 3ashra", "ecriture": "انام الساعة عشرة"}, "question": "Que comprends-tu ?", "options": ["Je dors à dix heures", "Je mange à dix heures", "Je pars à dix heures"], "reponse": 0},
+      {"id": "ar13.m5", "type": "qcm", "question": "Tu veux demander à une amie comment va sa journée. Que dis-tu ?", "options": [{"cible": "shlon yoomich?", "ecriture": "شلون يومج؟"}, {"cible": "shlon yoomak?", "ecriture": "شلون يومك؟"}, {"cible": "shlon il-jaww?", "ecriture": "شلون الجو؟"}], "reponse": 0}
+    ]
+  }
+}

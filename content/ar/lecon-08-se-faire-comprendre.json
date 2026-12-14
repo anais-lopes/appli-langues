@@ -1,0 +1,136 @@
+{
+  "type": "lecon",
+  "leconId": "ar.lecon.08",
+  "langue": "ar",
+  "numero": 8,
+  "titre": "Se faire comprendre",
+  "resume": "Dire qu'on ne comprend pas, demander de répéter, demander le sens d'un mot.",
+  "niveau": "A0",
+  "version": 1,
+  "emoji": "🗣️",
+  "situation": {
+    "contexte": "Khalid parle vite à Sara dans un café. Elle ne comprend pas tout : elle demande de répéter, demande le sens d'un mot et explique qu'elle apprend l'arabe.",
+    "objectif": "Savoir dire que tu ne comprends pas, demander de répéter, demander le sens d'un mot et dire que tu parles un peu arabe."
+  },
+  "personnages": [
+    {"id": "khalid", "nom": "Khalid", "emoji": "👨"},
+    {"id": "sara", "nom": "Sara", "emoji": "👩"}
+  ],
+  "dialogue": [
+    {"id": "d01", "personnage": "khalid", "cible": "ya hala! shu akhbaarich?", "ecriture": "يا هلا! شو اخبارج؟", "fr": "Bienvenue ! Quelles nouvelles (comment ça va) ?"},
+    {"id": "d02", "personnage": "sara", "cible": "ma afham. 3eed, law sama7t", "ecriture": "ما افهم. عيد، لو سمحت", "fr": "Je ne comprends pas. Répétez, s'il vous plaît."},
+    {"id": "d03", "personnage": "khalid", "cible": "shu akhbaarich? ya3ni shlonich?", "ecriture": "شو اخبارج؟ يعني شلونج؟", "fr": "Quelles nouvelles ? C'est-à-dire : comment vas-tu ?"},
+    {"id": "d04", "personnage": "sara", "cible": "ah, afham! il-7amdulillah, bikhair. w inta?", "ecriture": "اه، افهم! الحمد لله، بخير. وانت؟", "fr": "Ah, je comprends ! Dieu merci, bien. Et toi ?"},
+    {"id": "d05", "personnage": "khalid", "cible": "bikhair. mashaallah, 3arabich zain!", "ecriture": "بخير. ما شاء الله، عربيج زين!", "fr": "Bien. Machallah, ton arabe est bon !"},
+    {"id": "d06", "personnage": "sara", "cible": "shu ya3ni « zain »?", "ecriture": "شو يعني زين؟", "fr": "Que veut dire « zain » ?"},
+    {"id": "d07", "personnage": "khalid", "cible": "zain ya3ni bikhair, tamaam", "ecriture": "زين يعني بخير، تمام", "fr": "« zain » veut dire bien, parfait."},
+    {"id": "d08", "personnage": "sara", "cible": "shukran. ana ata3allam 3arabi, atkallam shwayy bas", "ecriture": "شكراً. انا اتعلم عربي، اتكلم شوي بس", "fr": "Merci. J'apprends l'arabe, je parle seulement un peu."},
+    {"id": "d09", "personnage": "khalid", "cible": "ma fi mushkila! shwayy shwayy", "ecriture": "ما في مشكلة! شوي شوي", "fr": "Pas de problème ! Petit à petit."}
+  ],
+  "expressions": [
+    {"id": "ar.vocab.comprendre.0001", "cible": "ma afham", "ecriture": "ما افهم", "fr": "je ne comprends pas", "note": "« ma » devant un verbe = ne… pas.", "exemple": {"cible": "ma afham kil shay", "ecriture": "ما افهم كل شي", "fr": "Je ne comprends pas tout."}},
+    {"id": "ar.vocab.comprendre.0002", "cible": "afham", "ecriture": "افهم", "fr": "je comprends"},
+    {"id": "ar.vocab.comprendre.0003", "cible": "3eed", "ecriture": "عيد", "fr": "répète, répétez", "exemple": {"cible": "3eed, law sama7t", "ecriture": "عيد، لو سمحت", "fr": "Répétez, s'il vous plaît."}},
+    {"id": "ar.vocab.comprendre.0004", "cible": "shu ya3ni ...?", "ecriture": "شو يعني ...؟", "fr": "que veut dire ... ?", "exemple": {"cible": "shu ya3ni zain?", "ecriture": "شو يعني زين؟", "fr": "Que veut dire « zain » ?"}},
+    {"id": "ar.vocab.comprendre.0005", "cible": "ya3ni", "ecriture": "يعني", "fr": "c'est-à-dire ; ça veut dire"},
+    {"id": "ar.vocab.comprendre.0006", "cible": "shwayy shwayy", "ecriture": "شوي شوي", "fr": "doucement ; petit à petit"},
+    {"id": "ar.vocab.comprendre.0007", "cible": "atkallam", "ecriture": "اتكلم", "fr": "je parle", "exemple": {"cible": "atkallam 3arabi shwayy", "ecriture": "اتكلم عربي شوي", "fr": "Je parle un peu arabe."}},
+    {"id": "ar.vocab.comprendre.0008", "cible": "3arabi", "ecriture": "عربي", "fr": "arabe (la langue)"},
+    {"id": "ar.vocab.comprendre.0009", "cible": "ata3allam", "ecriture": "اتعلم", "fr": "j'apprends"},
+    {"id": "ar.vocab.comprendre.0010", "cible": "zain", "ecriture": "زين", "fr": "bien, bon", "note": "Très courant dans le Golfe. En arabe standard : jayyid."},
+    {"id": "ar.vocab.comprendre.0011", "cible": "shu akhbaarich?", "ecriture": "شو اخبارج؟", "fr": "comment ça va ? (à une femme)", "note": "À un homme : shu akhbaarak ? (« akhbaar » = nouvelles)."},
+    {"id": "ar.vocab.comprendre.0012", "cible": "ma fi mushkila", "ecriture": "ما في مشكلة", "fr": "pas de problème"},
+    {"id": "ar.vocab.comprendre.0013", "cible": "shlon agool ...?", "ecriture": "شلون اقول ...؟", "fr": "comment dit-on ... ?", "exemple": {"cible": "shlon agool hadha?", "ecriture": "شلون اقول هذا؟", "fr": "Comment dit-on ça ?"}},
+    {"id": "ar.vocab.comprendre.0014", "cible": "bil-3arabi", "ecriture": "بالعربي", "fr": "en arabe"},
+    {"id": "ar.vocab.comprendre.0015", "cible": "kil shay", "ecriture": "كل شي", "fr": "tout"}
+  ],
+  "comprehension": [
+    {"id": "ar08.q1", "type": "qcm", "ecoute": {"cible": "ma afham", "ecriture": "ما افهم"}, "question": "Que signifie cette phrase ?", "options": ["Je ne comprends pas", "Je comprends", "Je ne sais pas"], "reponse": 0},
+    {"id": "ar08.q2", "type": "qcm", "question": "Quelle phrase sert à demander de répéter ?", "options": [{"cible": "3eed, law sama7t", "ecriture": "عيد، لو سمحت"}, {"cible": "ya3ni", "ecriture": "يعني"}, {"cible": "shukran", "ecriture": "شكراً"}], "reponse": 0},
+    {"id": "ar08.q3", "type": "qcm", "question": "Que signifie « zain » ?", "options": ["Bien", "Mauvais", "Cher"], "reponse": 0, "explication": "Khalid l'explique : « zain ya3ni bikhair » (zain veut dire bien)."},
+    {"id": "ar08.q4", "type": "qcm", "question": "Quelle phrase veut dire « Je parle un peu arabe » ?", "options": [{"cible": "atkallam 3arabi shwayy", "ecriture": "اتكلم عربي شوي"}, {"cible": "ma afham", "ecriture": "ما افهم"}, {"cible": "shu ya3ni?", "ecriture": "شو يعني؟"}], "reponse": 0},
+    {"id": "ar08.q5", "type": "qcm", "question": "Que signifie « shwayy shwayy » ?", "options": ["Doucement, petit à petit", "Très vite", "Pas du tout"], "reponse": 0},
+    {"id": "ar08.q6", "type": "ordre", "fr": "Je ne comprends pas tout.", "phrase": {"cible": "ma afham kil shay", "ecriture": "ما افهم كل شي"}},
+    {
+      "id": "ar08.q7",
+      "type": "association",
+      "paires": [
+        {"gauche": {"cible": "ma afham", "ecriture": "ما افهم"}, "droite": "Je ne comprends pas"},
+        {"gauche": {"cible": "afham", "ecriture": "افهم"}, "droite": "Je comprends"},
+        {"gauche": {"cible": "3eed", "ecriture": "عيد"}, "droite": "Répétez"},
+        {"gauche": {"cible": "zain", "ecriture": "زين"}, "droite": "Bien"},
+        {"gauche": {"cible": "ya3ni", "ecriture": "يعني"}, "droite": "Ça veut dire"}
+      ]
+    }
+  ],
+  "lecture": {
+    "titre": "Le carnet de Sara",
+    "texte": [
+      {"cible": "ana Sara. ana ata3allam 3arabi.", "ecriture": "انا سارة. انا اتعلم عربي.", "fr": "Je suis Sara. J'apprends l'arabe."},
+      {"cible": "atkallam shwayy bas.", "ecriture": "اتكلم شوي بس.", "fr": "Je parle seulement un peu."},
+      {"cible": "ma afham kil shay. bas ma fi mushkila!", "ecriture": "ما افهم كل شي. بس ما في مشكلة!", "fr": "Je ne comprends pas tout. Mais pas de problème !"},
+      {"cible": "law sama7t, 3eed. shwayy shwayy.", "ecriture": "لو سمحت، عيد. شوي شوي.", "fr": "S'il vous plaît, répétez. Doucement."},
+      {"cible": "zain ya3ni bikhair.", "ecriture": "زين يعني بخير.", "fr": "« zain » veut dire bien."}
+    ],
+    "questions": [
+      {"id": "ar08.l1", "type": "qcm", "question": "Que fait Sara ?", "options": ["Elle apprend l'arabe", "Elle enseigne l'arabe", "Elle voyage"], "reponse": 0},
+      {"id": "ar08.l2", "type": "qcm", "question": "Comprend-elle tout ?", "options": ["Non, pas tout", "Oui, tout", "Elle ne comprend rien"], "reponse": 0},
+      {"id": "ar08.l3", "type": "qcm", "question": "Que demande-t-elle quand elle ne comprend pas ?", "options": ["De répéter doucement", "De payer", "De partir"], "reponse": 0},
+      {"id": "ar08.l4", "type": "qcm", "question": "Que veut dire « zain » ?", "options": ["Bien", "Mal", "Peu"], "reponse": 0}
+    ]
+  },
+  "repetition": ["ar.vocab.comprendre.0001", "ar.vocab.comprendre.0003", "ar.vocab.comprendre.0004", "ar.vocab.comprendre.0006", "ar.vocab.comprendre.0007", "ar.vocab.comprendre.0012"],
+  "grammaire": [
+    {
+      "titre": "« ma » + verbe : ne… pas",
+      "explication": "Pour mettre un verbe à la forme négative, on place « ma » devant. On peut aussi nier avec « ma 3indi » (je n'ai pas).",
+      "exemples": [
+        {"cible": "ma afham", "ecriture": "ما افهم", "fr": "Je ne comprends pas."},
+        {"cible": "ma atkallam 3arabi", "ecriture": "ما اتكلم عربي", "fr": "Je ne parle pas arabe."},
+        {"cible": "ma 3indi akh", "ecriture": "ما عندي اخ", "fr": "Je n'ai pas de frère."}
+      ]
+    },
+    {
+      "titre": "Le présent : « a- » = je",
+      "explication": "Au présent, la lettre « a- » au début du verbe veut dire « je » : atkallam (je parle), afham (je comprends), ata3allam (j'apprends), arooh (je vais). Pas besoin de dire « ana ».",
+      "exemples": [
+        {"cible": "atkallam", "ecriture": "اتكلم", "fr": "je parle"},
+        {"cible": "afham", "ecriture": "افهم", "fr": "je comprends"},
+        {"cible": "arooh il-mataar", "ecriture": "اروح المطار", "fr": "je vais à l'aéroport"}
+      ]
+    },
+    {
+      "titre": "« ya3ni » : expliquer un mot",
+      "explication": "« ya3ni » veut dire « c'est-à-dire ». On l'emploie pour expliquer ou demander le sens : « shu ya3ni … ? ».",
+      "exemples": [
+        {"cible": "shu ya3ni hadha?", "ecriture": "شو يعني هذا؟", "fr": "Que veut dire ça ?"},
+        {"cible": "zain ya3ni bikhair", "ecriture": "زين يعني بخير", "fr": "« zain » veut dire bien."},
+        {"cible": "ya3ni shlonich?", "ecriture": "يعني شلونج؟", "fr": "C'est-à-dire : comment vas-tu ? (à une femme)"}
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "Quelqu'un te parle en arabe, trop vite pour toi. Choisis à chaque fois la bonne réponse, sans aide.",
+    "etapes": [
+      {
+        "id": "ar08.m1",
+        "type": "qcm",
+        "ecoute": {
+          "cible": "shu akhbaarich?",
+          "ecriture": "شو اخبارج؟"
+        },
+        "question": "Tu n'as pas compris. Que dis-tu ?",
+        "options": [
+          {"cible": "ma afham. 3eed, law sama7t", "ecriture": "ما افهم. عيد، لو سمحت"},
+          {"cible": "bikam?", "ecriture": "بكم؟"},
+          {"cible": "waggif hna", "ecriture": "وقف هنا"}
+        ],
+        "reponse": 0
+      },
+      {"id": "ar08.m2", "type": "qcm", "ecoute": {"cible": "ya3ni shlonich?", "ecriture": "يعني شلونج؟"}, "question": "Que comprends-tu ?", "options": ["Comment vas-tu ?", "Où vas-tu ?", "Combien ça coûte ?"], "reponse": 0},
+      {"id": "ar08.m3", "type": "qcm", "question": "Tu veux savoir ce que veut dire un mot. Que demandes-tu ?", "options": [{"cible": "shu ya3ni zain?", "ecriture": "شو يعني زين؟"}, {"cible": "abi arooh il-funduq", "ecriture": "ابي اروح الفندق"}, {"cible": "il-7isaab, law sama7t", "ecriture": "الحساب، لو سمحت"}], "reponse": 0},
+      {"id": "ar08.m4", "type": "qcm", "question": "Quelqu'un parle trop vite. Que dis-tu ?", "options": [{"cible": "shwayy shwayy, law sama7t", "ecriture": "شوي شوي، لو سمحت"}, {"cible": "yalla", "ecriture": "يلا"}, {"cible": "ma3 as-salaama", "ecriture": "مع السلامة"}], "reponse": 0},
+      {"id": "ar08.m5", "type": "qcm", "question": "Tu veux dire que tu parles un peu arabe. Que dis-tu ?", "options": [{"cible": "atkallam 3arabi shwayy", "ecriture": "اتكلم عربي شوي"}, {"cible": "3indi 3arabi", "ecriture": "عندي عربي"}, {"cible": "abi 3arabi", "ecriture": "ابي عربي"}], "reponse": 0}
+    ]
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "type": "lecon",
+  "leconId": "ar.lecon.09",
+  "langue": "ar",
+  "numero": 9,
+  "titre": "Vêtements et couleurs",
+  "resume": "Acheter une abaya, dire les couleurs, demander à essayer.",
+  "niveau": "A0",
+  "version": 1,
+  "emoji": "👗",
+  "situation": {
+    "contexte": "Sara entre dans une boutique d'Abou Dhabi. Elle cherche une abaya, choisit la couleur, demande le prix, l'essaie et demande une autre taille.",
+    "objectif": "Savoir nommer les couleurs et quelques vêtements, accorder l'adjectif au féminin et demander à essayer."
+  },
+  "personnages": [
+    {"id": "huda", "nom": "Huda (vendeuse)", "emoji": "👩"},
+    {"id": "sara", "nom": "Sara", "emoji": "👩"}
+  ],
+  "dialogue": [
+    {"id": "d01", "personnage": "huda", "cible": "ya hala! tfaddali", "ecriture": "يا هلا! تفضلي", "fr": "Bienvenue ! Je t'en prie."},
+    {"id": "d02", "personnage": "sara", "cible": "abi 3abaya, law sama7ti", "ecriture": "ابي عباية، لو سمحتي", "fr": "Je voudrais une abaya, s'il vous plaît."},
+    {"id": "d03", "personnage": "huda", "cible": "3indna 3abaya sooda w 3abaya zarga", "ecriture": "عندنا عباية سودا وعباية زرقا", "fr": "Nous avons une abaya noire et une abaya bleue."},
+    {"id": "d04", "personnage": "sara", "cible": "abi is-sooda. bikam hadhi?", "ecriture": "ابي السودا. بكم هذي؟", "fr": "Je veux la noire. C'est combien ?"},
+    {"id": "d05", "personnage": "huda", "cible": "miyya w khamseen dirham", "ecriture": "مية وخمسين درهم", "fr": "Cent cinquante dirhams."},
+    {"id": "d06", "personnage": "sara", "cible": "agdar ajarrib?", "ecriture": "اقدر اجرب؟", "fr": "Je peux essayer ?"},
+    {"id": "d07", "personnage": "huda", "cible": "akeed! tfaddali", "ecriture": "اكيد! تفضلي", "fr": "Bien sûr ! Je t'en prie."},
+    {"id": "d08", "personnage": "sara", "cible": "hadhi kabeera shwayy. 3indich saghiira?", "ecriture": "هذي كبيرة شوي. عندج صغيرة؟", "fr": "Celle-ci est un peu grande. Vous en avez une petite ?"},
+    {"id": "d09", "personnage": "huda", "cible": "na3am, tfaddali. hadhi 7ilwa!", "ecriture": "نعم، تفضلي. هذي حلوة!", "fr": "Oui, voilà. Celle-ci est jolie !"},
+    {"id": "d10", "personnage": "sara", "cible": "tamaam! abi hadhi. shukran", "ecriture": "تمام! ابي هذي. شكراً", "fr": "Parfait ! Je prends celle-ci. Merci."}
+  ],
+  "expressions": [
+    {"id": "ar.vocab.habits.0001", "cible": "3abaya", "ecriture": "عباية", "fr": "abaya (longue robe noire portée par les femmes)"},
+    {"id": "ar.vocab.habits.0002", "cible": "kandoora", "ecriture": "كندورة", "fr": "kandoura (longue tunique blanche des hommes)", "note": "On dit aussi « dishdasha ». Le mot est féminin : kandoora baydha."},
+    {"id": "ar.vocab.habits.0003", "cible": "abyadh / baydha", "ecriture": "ابيض / بيضا", "fr": "blanc / blanche"},
+    {"id": "ar.vocab.habits.0004", "cible": "aswad / sooda", "ecriture": "اسود / سودا", "fr": "noir / noire"},
+    {"id": "ar.vocab.habits.0005", "cible": "a7mar / 7amra", "ecriture": "احمر / حمرا", "fr": "rouge (masc. / fém.)"},
+    {"id": "ar.vocab.habits.0006", "cible": "azraq / zarga", "ecriture": "ازرق / زرقا", "fr": "bleu / bleue", "note": "ق se prononce « g » dans le Golfe : zarga."},
+    {"id": "ar.vocab.habits.0007", "cible": "akhdhar / khadhra", "ecriture": "اخضر / خضرا", "fr": "vert / verte"},
+    {"id": "ar.vocab.habits.0008", "cible": "asfar / safra", "ecriture": "اصفر / صفرا", "fr": "jaune (masc. / fém.)"},
+    {"id": "ar.vocab.habits.0009", "cible": "kabeer / kabeera", "ecriture": "كبير / كبيرة", "fr": "grand / grande"},
+    {"id": "ar.vocab.habits.0010", "cible": "saghiir / saghiira", "ecriture": "صغير / صغيرة", "fr": "petit / petite"},
+    {"id": "ar.vocab.habits.0011", "cible": "7ilw / 7ilwa", "ecriture": "حلو / حلوة", "fr": "joli(e), beau / belle ; doux", "note": "Très employé pour complimenter."},
+    {"id": "ar.vocab.habits.0012", "cible": "agdar ...?", "ecriture": "اقدر ...؟", "fr": "je peux ... ?", "note": "ق = g : agdar.", "exemple": {"cible": "agdar ajarrib?", "ecriture": "اقدر اجرب؟", "fr": "Je peux essayer ?"}},
+    {"id": "ar.vocab.habits.0013", "cible": "ajarrib", "ecriture": "اجرب", "fr": "j'essaie"},
+    {"id": "ar.vocab.habits.0014", "cible": "akeed", "ecriture": "اكيد", "fr": "bien sûr, certainement"},
+    {"id": "ar.vocab.habits.0015", "cible": "lawn", "ecriture": "لون", "fr": "couleur", "exemple": {"cible": "shu il-lawn?", "ecriture": "شو اللون؟", "fr": "Quelle couleur ?"}}
+  ],
+  "comprehension": [
+    {"id": "ar09.q1", "type": "qcm", "question": "Que veut acheter Sara ?", "options": ["Une abaya", "Une kandoora", "Un thé"], "reponse": 0},
+    {"id": "ar09.q2", "type": "qcm", "ecoute": {"cible": "3abaya sooda", "ecriture": "عباية سودا"}, "question": "De quelle couleur est l'abaya ?", "options": ["Noire", "Bleue", "Blanche"], "reponse": 0},
+    {"id": "ar09.q3", "type": "qcm", "question": "Combien coûte l'abaya ?", "options": ["150 dirhams", "50 dirhams", "100 dirhams"], "reponse": 0, "explication": "« miyya w khamseen » = cent et cinquante."},
+    {"id": "ar09.q4", "type": "qcm", "question": "Que veut dire « agdar ajarrib? » ?", "options": ["Je peux essayer ?", "Je peux payer ?", "Je peux partir ?"], "reponse": 0},
+    {"id": "ar09.q5", "type": "qcm", "question": "Quel est le féminin de « aswad » (noir) ?", "options": [{"cible": "sooda", "ecriture": "سودا"}, {"cible": "zarga", "ecriture": "زرقا"}, {"cible": "7amra", "ecriture": "حمرا"}], "reponse": 0},
+    {"id": "ar09.q6", "type": "ordre", "fr": "Je peux essayer ?", "phrase": {"cible": "agdar ajarrib", "ecriture": "اقدر اجرب"}},
+    {
+      "id": "ar09.q7",
+      "type": "association",
+      "paires": [
+        {"gauche": {"cible": "sooda", "ecriture": "سودا"}, "droite": "Noire"},
+        {"gauche": {"cible": "zarga", "ecriture": "زرقا"}, "droite": "Bleue"},
+        {"gauche": {"cible": "7amra", "ecriture": "حمرا"}, "droite": "Rouge"},
+        {"gauche": {"cible": "khadhra", "ecriture": "خضرا"}, "droite": "Verte"},
+        {"gauche": {"cible": "safra", "ecriture": "صفرا"}, "droite": "Jaune"}
+      ]
+    }
+  ],
+  "lecture": {
+    "titre": "Ma liste d'achats",
+    "texte": [
+      {"cible": "abi 3abaya sooda.", "ecriture": "ابي عباية سودا.", "fr": "Je veux une abaya noire."},
+      {"cible": "abi kandoora baydha li-akhoy.", "ecriture": "ابي كندورة بيضا لاخوي.", "fr": "Je veux une kandoura blanche pour mon frère."},
+      {"cible": "il-3abaya is-sooda bikam? miyya w khamseen dirham.", "ecriture": "العباية السودا بكم؟ مية وخمسين درهم.", "fr": "L'abaya noire, c'est combien ? Cent cinquante dirhams."},
+      {"cible": "ghaali shwayy, bas 7ilwa!", "ecriture": "غالي شوي، بس حلوة!", "fr": "Un peu chère, mais jolie !"}
+    ],
+    "questions": [
+      {"id": "ar09.l1", "type": "qcm", "question": "Que veut acheter l'auteure pour elle ?", "options": ["Une abaya noire", "Une abaya bleue", "Une kandoura blanche"], "reponse": 0},
+      {"id": "ar09.l2", "type": "qcm", "question": "Pour qui est la kandoura blanche ?", "options": ["Son frère", "Son père", "Elle-même"], "reponse": 0},
+      {"id": "ar09.l3", "type": "qcm", "question": "Combien coûte l'abaya noire ?", "options": ["150 dirhams", "100 dirhams", "50 dirhams"], "reponse": 0},
+      {"id": "ar09.l4", "type": "qcm", "question": "Que pense-t-elle de l'abaya ?", "options": ["Un peu chère mais jolie", "Très bon marché", "Trop grande"], "reponse": 0}
+    ]
+  },
+  "repetition": ["ar.vocab.habits.0001", "ar.vocab.habits.0009", "ar.vocab.habits.0010", "ar.vocab.habits.0012", "ar.vocab.habits.0013", "ar.vocab.habits.0014"],
+  "grammaire": [
+    {
+      "titre": "L'adjectif suit le nom et s'accorde",
+      "explication": "En arabe, l'adjectif se place après le nom et prend le genre du nom. « 3abaya » et « kandoora » sont féminins : on utilise donc la forme féminine de la couleur.",
+      "exemples": [
+        {"cible": "3abaya sooda", "ecriture": "عباية سودا", "fr": "une abaya noire"},
+        {"cible": "kandoora baydha", "ecriture": "كندورة بيضا", "fr": "une kandoura blanche"},
+        {"cible": "3abaya zarga", "ecriture": "عباية زرقا", "fr": "une abaya bleue"}
+      ]
+    },
+    {
+      "titre": "Masculin / féminin des adjectifs",
+      "explication": "Les couleurs changent de forme au féminin : aswad → sooda, abyadh → baydha, a7mar → 7amra. Pour les autres adjectifs, on ajoute simplement « -a » : kabeer → kabeera, saghiir → saghiira, 7ilw → 7ilwa.",
+      "exemples": [
+        {"cible": "kabeer / kabeera", "ecriture": "كبير / كبيرة", "fr": "grand / grande"},
+        {"cible": "saghiir / saghiira", "ecriture": "صغير / صغيرة", "fr": "petit / petite"},
+        {"cible": "7ilw / 7ilwa", "ecriture": "حلو / حلوة", "fr": "joli / jolie"}
+      ]
+    },
+    {
+      "titre": "« agdar » + verbe : je peux",
+      "explication": "Pour demander la permission ou dire que l'on peut, on met « agdar » devant un verbe au présent.",
+      "exemples": [
+        {"cible": "agdar ajarrib?", "ecriture": "اقدر اجرب؟", "fr": "Je peux essayer ?"},
+        {"cible": "agdar arooh?", "ecriture": "اقدر اروح؟", "fr": "Je peux y aller ?"},
+        {"cible": "agdar ata3allam?", "ecriture": "اقدر اتعلم؟", "fr": "Je peux apprendre ?"}
+      ]
+    },
+    {
+      "titre": "« bas » : seulement ou mais",
+      "explication": "« bas » veut dire « seulement » (leçon 3), mais aussi « mais » : « ghaali shwayy, bas 7ilwa ! » = un peu cher, mais joli !",
+      "exemples": [
+        {"cible": "arba3een dirham bas", "ecriture": "اربعين درهم بس", "fr": "quarante dirhams seulement"},
+        {"cible": "ghaali, bas 7ilwa", "ecriture": "غالي، بس حلوة", "fr": "cher, mais jolie"},
+        {"cible": "atkallam shwayy bas", "ecriture": "اتكلم شوي بس", "fr": "je parle seulement un peu"}
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "Tu es dans une boutique d'Abou Dhabi. Choisis à chaque fois la bonne réponse, sans aide.",
+    "etapes": [
+      {
+        "id": "ar09.m1",
+        "type": "qcm",
+        "ecoute": {
+          "cible": "ya hala! tfaddali",
+          "ecriture": "يا هلا! تفضلي"
+        },
+        "question": "Tu cherches une abaya. Que dis-tu ?",
+        "options": [
+          {"cible": "abi 3abaya, law sama7ti", "ecriture": "ابي عباية، لو سمحتي"},
+          {"cible": "abi arooh il-funduq", "ecriture": "ابي اروح الفندق"},
+          {"cible": "il-7isaab, law sama7t", "ecriture": "الحساب، لو سمحت"}
+        ],
+        "reponse": 0
+      },
+      {"id": "ar09.m2", "type": "qcm", "ecoute": {"cible": "3indna 3abaya sooda w 3abaya zarga", "ecriture": "عندنا عباية سودا وعباية زرقا"}, "question": "Que propose la vendeuse ?", "options": ["Une abaya noire et une bleue", "Une abaya rouge et une verte", "Une kandoura blanche"], "reponse": 0},
+      {"id": "ar09.m3", "type": "qcm", "question": "Tu veux la noire. Que dis-tu ?", "options": [{"cible": "abi is-sooda", "ecriture": "ابي السودا"}, {"cible": "abi iz-zarga", "ecriture": "ابي الزرقا"}, {"cible": "abi il-baydha", "ecriture": "ابي البيضا"}], "reponse": 0},
+      {"id": "ar09.m4", "type": "qcm", "question": "Tu veux l'essayer. Que dis-tu ?", "options": [{"cible": "agdar ajarrib?", "ecriture": "اقدر اجرب؟"}, {"cible": "bikam il-keelo?", "ecriture": "بكم الكيلو؟"}, {"cible": "waggif hna", "ecriture": "وقف هنا"}], "reponse": 0},
+      {"id": "ar09.m5", "type": "qcm", "question": "L'abaya est trop grande. Que dis-tu ?", "options": [{"cible": "hadhi kabeera shwayy. 3indich saghiira?", "ecriture": "هذي كبيرة شوي. عندج صغيرة؟"}, {"cible": "hadhi 7ilwa", "ecriture": "هذي حلوة"}, {"cible": "ma3 il-asaf", "ecriture": "مع الاسف"}], "reponse": 0}
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "type": "lecon",
+  "leconId": "ar.lecon.16",
+  "langue": "ar",
+  "numero": 16,
+  "titre": "Chez le médecin",
+  "resume": "Dire où l'on a mal, parler de fièvre, comprendre une ordonnance simple.",
+  "niveau": "A0",
+  "version": 1,
+  "emoji": "🩺",
+  "situation": {
+    "contexte": "Sara ne se sent pas bien. Chez le médecin, elle explique qu'elle a mal à la tête et au ventre, qu'elle a de la fièvre depuis hier, et reçoit ses consignes.",
+    "objectif": "Savoir dire que tu es malade, dire où tu as mal, comprendre une ordonnance simple et réagir aux vœux de bon rétablissement."
+  },
+  "personnages": [
+    {"id": "ahmed", "nom": "Dr Ahmed (médecin)", "emoji": "👨‍⚕️"},
+    {"id": "sara", "nom": "Sara", "emoji": "👩"}
+  ],
+  "dialogue": [
+    {"id": "d01", "personnage": "ahmed", "cible": "tfaddali. shu il-mushkila?", "ecriture": "تفضلي. شو المشكلة؟", "fr": "Je t'en prie. Quel est le problème ?"},
+    {"id": "d02", "personnage": "sara", "cible": "ana ta3baana. raasi yooja3ni", "ecriture": "انا تعبانة. راسي يوجعني", "fr": "Je suis fatiguée. J'ai mal à la tête."},
+    {"id": "d03", "personnage": "ahmed", "cible": "3indich 7araara?", "ecriture": "عندج حرارة؟", "fr": "Tu as de la fièvre ?"},
+    {"id": "d04", "personnage": "sara", "cible": "na3am, 3indi 7araara. w batni yooja3ni", "ecriture": "نعم، عندي حرارة. وبطني يوجعني", "fr": "Oui, j'ai de la fièvre. Et j'ai mal au ventre."},
+    {"id": "d05", "personnage": "ahmed", "cible": "min mita?", "ecriture": "من متى؟", "fr": "Depuis quand ?"},
+    {"id": "d06", "personnage": "sara", "cible": "min ams", "ecriture": "من امس", "fr": "Depuis hier."},
+    {"id": "d07", "personnage": "ahmed", "cible": "khudhi hadha id-dawa marratain fil-yoom", "ecriture": "خذي هذا الدوا مرتين في اليوم", "fr": "Prends ce médicament deux fois par jour."},
+    {"id": "d08", "personnage": "sara", "cible": "shukran, ya doktoor", "ecriture": "شكراً يا دكتور", "fr": "Merci, docteur."},
+    {"id": "d09", "personnage": "ahmed", "cible": "il-3afw. Allah yishfeech", "ecriture": "العفو. الله يشفيج", "fr": "De rien. Que Dieu te guérisse."}
+  ],
+  "expressions": [
+    {"id": "ar.vocab.sa7a.0001", "cible": "doktoor / doktoora", "ecriture": "دكتور / دكتورة", "fr": "médecin, docteur(e)"},
+    {"id": "ar.vocab.sa7a.0002", "cible": "il-mushkila", "ecriture": "المشكلة", "fr": "le problème"},
+    {"id": "ar.vocab.sa7a.0003", "cible": "ta3baan / ta3baana", "ecriture": "تعبان / تعبانة", "fr": "fatigué(e) ; malade"},
+    {"id": "ar.vocab.sa7a.0004", "cible": "raasi", "ecriture": "راسي", "fr": "ma tête", "exemple": {"cible": "raasi yooja3ni", "ecriture": "راسي يوجعني", "fr": "J'ai mal à la tête."}},
+    {"id": "ar.vocab.sa7a.0005", "cible": "batni", "ecriture": "بطني", "fr": "mon ventre"},
+    {"id": "ar.vocab.sa7a.0006", "cible": "yooja3ni", "ecriture": "يوجعني", "fr": "me fait mal"},
+    {"id": "ar.vocab.sa7a.0007", "cible": "7araara", "ecriture": "حرارة", "fr": "fièvre ; chaleur", "exemple": {"cible": "3indi 7araara", "ecriture": "عندي حرارة", "fr": "J'ai de la fièvre."}},
+    {"id": "ar.vocab.sa7a.0008", "cible": "id-dawa", "ecriture": "الدوا", "fr": "le médicament"},
+    {"id": "ar.vocab.sa7a.0009", "cible": "marra / marratain", "ecriture": "مرة / مرتين", "fr": "une fois / deux fois", "exemple": {"cible": "marratain fil-yoom", "ecriture": "مرتين في اليوم", "fr": "Deux fois par jour."}},
+    {"id": "ar.vocab.sa7a.0010", "cible": "khudh / khudhi", "ecriture": "خذ / خذي", "fr": "prends (homme / femme)"},
+    {"id": "ar.vocab.sa7a.0011", "cible": "min mita?", "ecriture": "من متى؟", "fr": "depuis quand ?"},
+    {"id": "ar.vocab.sa7a.0012", "cible": "min ams", "ecriture": "من امس", "fr": "depuis hier"},
+    {"id": "ar.vocab.sa7a.0013", "cible": "is-saydaliyya", "ecriture": "الصيدلية", "fr": "la pharmacie"},
+    {"id": "ar.vocab.sa7a.0014", "cible": "Allah yishfeek / yishfeech", "ecriture": "الله يشفيك / يشفيج", "fr": "que Dieu te guérisse (homme / femme)", "note": "Formule de bienveillance adressée à quelqu'un de malade."},
+    {"id": "ar.vocab.sa7a.0015", "cible": "wayid", "ecriture": "وايد", "fr": "beaucoup ; très", "note": "Typique du Golfe. Ailleurs dans le monde arabe : kteer."}
+  ],
+  "comprehension": [
+    {"id": "ar16.q1", "type": "qcm", "ecoute": {"cible": "raasi yooja3ni", "ecriture": "راسي يوجعني"}, "question": "Que signifie cette phrase ?", "options": ["J'ai mal à la tête", "J'ai mal au ventre", "J'ai de la fièvre"], "reponse": 0},
+    {"id": "ar16.q2", "type": "qcm", "question": "De quoi Sara souffre-t-elle en plus du mal de tête ?", "options": ["De fièvre et de mal au ventre", "D'un mal de dos", "De rien d'autre"], "reponse": 0},
+    {"id": "ar16.q3", "type": "qcm", "question": "Depuis quand ?", "options": ["Depuis hier", "Depuis demain", "Depuis une semaine"], "reponse": 0},
+    {"id": "ar16.q4", "type": "qcm", "question": "Combien de fois par jour prendre le médicament ?", "options": ["Deux fois", "Une fois", "Trois fois"], "reponse": 0},
+    {"id": "ar16.q5", "type": "qcm", "question": "Que signifie « 7araara » ?", "options": ["Fièvre", "Médicament", "Pharmacie"], "reponse": 0},
+    {"id": "ar16.q6", "type": "ordre", "fr": "J'ai mal au ventre.", "phrase": {"cible": "batni yooja3ni", "ecriture": "بطني يوجعني"}},
+    {
+      "id": "ar16.q7",
+      "type": "association",
+      "paires": [
+        {"gauche": {"cible": "raasi", "ecriture": "راسي"}, "droite": "Ma tête"},
+        {"gauche": {"cible": "batni", "ecriture": "بطني"}, "droite": "Mon ventre"},
+        {"gauche": {"cible": "id-dawa", "ecriture": "الدوا"}, "droite": "Le médicament"},
+        {"gauche": {"cible": "7araara", "ecriture": "حرارة"}, "droite": "Fièvre"},
+        {"gauche": {"cible": "ta3baana", "ecriture": "تعبانة"}, "droite": "Fatiguée"}
+      ]
+    }
+  ],
+  "lecture": {
+    "titre": "Le message du médecin",
+    "texte": [
+      {"cible": "Sara, ma fi mushkila kabeera.", "ecriture": "سارة، ما في مشكلة كبيرة.", "fr": "Sara, il n'y a pas de gros problème."},
+      {"cible": "khudhi id-dawa marratain fil-yoom.", "ecriture": "خذي الدوا مرتين في اليوم.", "fr": "Prends le médicament deux fois par jour."},
+      {"cible": "ishrabi maay wayid.", "ecriture": "اشربي ماي وايد.", "fr": "Bois beaucoup d'eau."},
+      {"cible": "w naami shwayy.", "ecriture": "ونامي شوي.", "fr": "Et dors un peu."},
+      {"cible": "Allah yishfeech!", "ecriture": "الله يشفيج!", "fr": "Que Dieu te guérisse !"}
+    ],
+    "questions": [
+      {"id": "ar16.l1", "type": "qcm", "question": "Que doit prendre Sara ?", "options": ["Un médicament deux fois par jour", "Un médicament une fois par semaine", "Rien"], "reponse": 0},
+      {"id": "ar16.l2", "type": "qcm", "question": "Que doit-elle boire ?", "options": ["Beaucoup d'eau", "Du café", "Du thé"], "reponse": 0},
+      {"id": "ar16.l3", "type": "qcm", "question": "Que doit-elle faire d'autre ?", "options": ["Dormir un peu", "Aller au souk", "Courir"], "reponse": 0},
+      {"id": "ar16.l4", "type": "qcm", "question": "Que signifie la dernière phrase ?", "options": ["Que Dieu te guérisse", "Au revoir", "Bienvenue"], "reponse": 0}
+    ]
+  },
+  "repetition": ["ar.vocab.sa7a.0003", "ar.vocab.sa7a.0004", "ar.vocab.sa7a.0006", "ar.vocab.sa7a.0007", "ar.vocab.sa7a.0008", "ar.vocab.sa7a.0014"],
+  "grammaire": [
+    {
+      "titre": "« yooja3ni » : me fait mal",
+      "explication": "Pour dire où l'on a mal, on dit « la partie du corps + yooja3ni » (littéralement : « ma tête me fait mal »). Le « -i » de « raasi » veut dire « ma ».",
+      "exemples": [
+        {"cible": "raasi yooja3ni", "ecriture": "راسي يوجعني", "fr": "J'ai mal à la tête."},
+        {"cible": "batni yooja3ni", "ecriture": "بطني يوجعني", "fr": "J'ai mal au ventre."},
+        {"cible": "sinni yooja3ni", "ecriture": "سني يوجعني", "fr": "J'ai mal à la dent."}
+      ]
+    },
+    {
+      "titre": "L'impératif : khudh / khudhi",
+      "explication": "Comme ijlis / ijlisi, on ajoute « -i » pour une femme : khudh → khudhi. C'est ce qu'emploie le médecin avec Sara.",
+      "exemples": [
+        {"cible": "khudh id-dawa", "ecriture": "خذ الدوا", "fr": "prends le médicament (à un homme)"},
+        {"cible": "khudhi id-dawa", "ecriture": "خذي الدوا", "fr": "prends le médicament (à une femme)"},
+        {"cible": "ishrabi maay", "ecriture": "اشربي ماي", "fr": "bois de l'eau (à une femme)"}
+      ]
+    },
+    {
+      "titre": "Compter les fois : marra, marratain",
+      "explication": "« marra » veut dire « une fois » et « marratain » « deux fois ». Avec « fil-yoom » (par jour) ou « fil-usboo3 » (par semaine), on indique la fréquence.",
+      "exemples": [
+        {"cible": "marra fil-yoom", "ecriture": "مرة في اليوم", "fr": "une fois par jour"},
+        {"cible": "marratain fil-yoom", "ecriture": "مرتين في اليوم", "fr": "deux fois par jour"},
+        {"cible": "marra fil-usboo3", "ecriture": "مرة في الاسبوع", "fr": "une fois par semaine"}
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "Tu ne te sens pas bien et tu vas chez le médecin. Choisis à chaque fois la bonne réponse, sans aide.",
+    "etapes": [
+      {
+        "id": "ar16.m1",
+        "type": "qcm",
+        "ecoute": {
+          "cible": "shu il-mushkila?",
+          "ecriture": "شو المشكلة؟"
+        },
+        "question": "Le médecin demande quel est le problème. Tu as mal à la tête. Que dis-tu ?",
+        "options": [
+          {"cible": "raasi yooja3ni", "ecriture": "راسي يوجعني"},
+          {"cible": "abi machboos", "ecriture": "ابي مجبوس"},
+          {"cible": "bikam?", "ecriture": "بكم؟"}
+        ],
+        "reponse": 0
+      },
+      {"id": "ar16.m2", "type": "qcm", "question": "Tu as de la fièvre. Que dis-tu ?", "options": [{"cible": "3indi 7araara", "ecriture": "عندي حرارة"}, {"cible": "3indi 7ajz", "ecriture": "عندي حجز"}, {"cible": "3indi akh", "ecriture": "عندي اخ"}], "reponse": 0},
+      {"id": "ar16.m3", "type": "qcm", "ecoute": {"cible": "min mita?", "ecriture": "من متى؟"}, "question": "Que demande le médecin ?", "options": ["Depuis quand", "Où tu habites", "Combien tu paies"], "reponse": 0},
+      {"id": "ar16.m4", "type": "qcm", "ecoute": {"cible": "khudhi id-dawa marratain fil-yoom", "ecriture": "خذي الدوا مرتين في اليوم"}, "question": "Que dois-tu faire ?", "options": ["Prendre le médicament deux fois par jour", "Prendre le médicament une seule fois", "Ne rien prendre"], "reponse": 0},
+      {"id": "ar16.m5", "type": "qcm", "question": "Tu veux remercier le médecin. Que dis-tu ?", "options": [{"cible": "shukran, ya doktoor", "ecriture": "شكراً يا دكتور"}, {"cible": "ma3 il-asaf", "ecriture": "مع الاسف"}, {"cible": "ma afham", "ecriture": "ما افهم"}], "reponse": 0}
+    ]
+  }
+}

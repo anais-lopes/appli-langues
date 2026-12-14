@@ -1,0 +1,123 @@
+{
+  "type": "lecon",
+  "leconId": "ar.lecon.15",
+  "langue": "ar",
+  "numero": 15,
+  "titre": "Au musée : poser des questions",
+  "resume": "Demander où, quand, combien ; comprendre les horaires et le prix.",
+  "niveau": "A0",
+  "version": 1,
+  "emoji": "🏛️",
+  "situation": {
+    "contexte": "Sara cherche le musée. Elle demande où il se trouve, à quelle heure il ouvre et ferme et combien coûte le billet.",
+    "objectif": "Savoir poser les questions de base (où, quand, combien, pourquoi, comment, quoi) et comprendre des horaires."
+  },
+  "personnages": [
+    {"id": "nasser", "nom": "Nasser (accueil)", "emoji": "👨"},
+    {"id": "sara", "nom": "Sara", "emoji": "👩"}
+  ],
+  "dialogue": [
+    {"id": "d01", "personnage": "sara", "cible": "law sama7t, wein il-mat7af?", "ecriture": "لو سمحت، وين المتحف؟", "fr": "Excusez-moi, où est le musée ?"},
+    {"id": "d02", "personnage": "nasser", "cible": "hnaak, dughri w ba3dein yameen", "ecriture": "هناك، دغري وبعدين يمين", "fr": "Là-bas, tout droit puis à droite."},
+    {"id": "d03", "personnage": "sara", "cible": "mita yifta7?", "ecriture": "متى يفتح؟", "fr": "Quand ouvre-t-il ?"},
+    {"id": "d04", "personnage": "nasser", "cible": "yifta7 as-saa3a 3ashra is-sabaa7", "ecriture": "يفتح الساعة عشرة الصباح", "fr": "Il ouvre à dix heures du matin."},
+    {"id": "d05", "personnage": "sara", "cible": "w mita yisgir?", "ecriture": "ومتى يسكر؟", "fr": "Et quand ferme-t-il ?"},
+    {"id": "d06", "personnage": "nasser", "cible": "yisgir as-saa3a sitta il-masaa", "ecriture": "يسكر الساعة ستة المساء", "fr": "Il ferme à six heures du soir."},
+    {"id": "d07", "personnage": "sara", "cible": "kam it-tadhkara?", "ecriture": "كم التذكرة؟", "fr": "Combien coûte le billet ?"},
+    {"id": "d08", "personnage": "nasser", "cible": "3ishreen dirham", "ecriture": "عشرين درهم", "fr": "Vingt dirhams."},
+    {"id": "d09", "personnage": "sara", "cible": "shukran jiddan!", "ecriture": "شكراً جداً!", "fr": "Merci beaucoup !"},
+    {"id": "d10", "personnage": "nasser", "cible": "il-3afw. ya hala", "ecriture": "العفو. يا هلا", "fr": "De rien. Avec plaisir."}
+  ],
+  "expressions": [
+    {"id": "ar.vocab.asila.0001", "cible": "il-mat7af", "ecriture": "المتحف", "fr": "le musée"},
+    {"id": "ar.vocab.asila.0002", "cible": "mita?", "ecriture": "متى؟", "fr": "quand ?", "exemple": {"cible": "mita yifta7?", "ecriture": "متى يفتح؟", "fr": "Quand ouvre-t-il ?"}},
+    {"id": "ar.vocab.asila.0003", "cible": "shu?", "ecriture": "شو؟", "fr": "quoi ? que ?", "exemple": {"cible": "shu hadha?", "ecriture": "شو هذا؟", "fr": "Qu'est-ce que c'est ?"}},
+    {"id": "ar.vocab.asila.0004", "cible": "leish?", "ecriture": "ليش؟", "fr": "pourquoi ?"},
+    {"id": "ar.vocab.asila.0005", "cible": "yifta7", "ecriture": "يفتح", "fr": "il ouvre"},
+    {"id": "ar.vocab.asila.0006", "cible": "yisgir", "ecriture": "يسكر", "fr": "il ferme"},
+    {"id": "ar.vocab.asila.0007", "cible": "it-tadhkara", "ecriture": "التذكرة", "fr": "le billet", "note": "On entend aussi « it-tazkara »."},
+    {"id": "ar.vocab.asila.0008", "cible": "mugfal", "ecriture": "مقفل", "fr": "fermé"},
+    {"id": "ar.vocab.asila.0009", "cible": "maftoo7", "ecriture": "مفتوح", "fr": "ouvert"},
+    {"id": "ar.vocab.asila.0010", "cible": "su'aal", "ecriture": "سؤال", "fr": "question", "exemple": {"cible": "3indi su'aal", "ecriture": "عندي سؤال", "fr": "J'ai une question."}},
+    {"id": "ar.vocab.asila.0011", "cible": "as'al", "ecriture": "اسأل", "fr": "je demande", "exemple": {"cible": "agdar as'al?", "ecriture": "اقدر اسأل؟", "fr": "Je peux demander ?"}}
+  ],
+  "comprehension": [
+    {"id": "ar15.q1", "type": "qcm", "ecoute": {"cible": "wein il-mat7af?", "ecriture": "وين المتحف؟"}, "question": "Que demande Sara ?", "options": ["Où est le musée", "Quand le musée ouvre", "Combien coûte le billet"], "reponse": 0},
+    {"id": "ar15.q2", "type": "qcm", "question": "À quelle heure le musée ouvre-t-il ?", "options": ["10 heures du matin", "6 heures du soir", "10 heures du soir"], "reponse": 0},
+    {"id": "ar15.q3", "type": "qcm", "question": "À quelle heure ferme-t-il ?", "options": ["6 heures du soir", "10 heures du matin", "4 heures"], "reponse": 0},
+    {"id": "ar15.q4", "type": "qcm", "question": "Combien coûte le billet ?", "options": ["20 dirhams", "10 dirhams", "50 dirhams"], "reponse": 0},
+    {"id": "ar15.q5", "type": "qcm", "question": "Que signifie « leish » ?", "options": ["Pourquoi", "Quand", "Où"], "reponse": 0},
+    {"id": "ar15.q6", "type": "ordre", "fr": "Quand le musée ouvre-t-il ?", "phrase": {"cible": "mita yifta7 il-mat7af", "ecriture": "متى يفتح المتحف"}},
+    {
+      "id": "ar15.q7",
+      "type": "association",
+      "paires": [
+        {"gauche": {"cible": "shu", "ecriture": "شو"}, "droite": "Quoi"},
+        {"gauche": {"cible": "wein", "ecriture": "وين"}, "droite": "Où"},
+        {"gauche": {"cible": "mita", "ecriture": "متى"}, "droite": "Quand"},
+        {"gauche": {"cible": "leish", "ecriture": "ليش"}, "droite": "Pourquoi"},
+        {"gauche": {"cible": "shlon", "ecriture": "شلون"}, "droite": "Comment"},
+        {"gauche": {"cible": "kam", "ecriture": "كم"}, "droite": "Combien"}
+      ]
+    }
+  ],
+  "lecture": {
+    "titre": "Le panneau du musée",
+    "texte": [
+      {"cible": "il-mat7af maftoo7.", "ecriture": "المتحف مفتوح.", "fr": "Le musée est ouvert."},
+      {"cible": "yifta7 as-saa3a 3ashra is-sabaa7.", "ecriture": "يفتح الساعة عشرة الصباح.", "fr": "Il ouvre à dix heures du matin."},
+      {"cible": "yisgir as-saa3a sitta il-masaa.", "ecriture": "يسكر الساعة ستة المساء.", "fr": "Il ferme à six heures du soir."},
+      {"cible": "it-tadhkara 3ishreen dirham.", "ecriture": "التذكرة عشرين درهم.", "fr": "Le billet coûte vingt dirhams."},
+      {"cible": "il-ithneen mugfal.", "ecriture": "الاثنين مقفل.", "fr": "Le lundi, c'est fermé."}
+    ],
+    "questions": [
+      {"id": "ar15.l1", "type": "qcm", "question": "Quel jour le musée est-il fermé ?", "options": ["Lundi", "Samedi", "Vendredi"], "reponse": 0},
+      {"id": "ar15.l2", "type": "qcm", "question": "À quelle heure ouvre-t-il ?", "options": ["10 heures du matin", "6 heures du soir", "4 heures"], "reponse": 0},
+      {"id": "ar15.l3", "type": "qcm", "question": "À quelle heure ferme-t-il ?", "options": ["6 heures du soir", "10 heures du matin", "2 heures"], "reponse": 0},
+      {"id": "ar15.l4", "type": "qcm", "question": "Combien coûte le billet ?", "options": ["20 dirhams", "10 dirhams", "60 dirhams"], "reponse": 0}
+    ]
+  },
+  "repetition": ["ar.vocab.asila.0001", "ar.vocab.asila.0002", "ar.vocab.asila.0005", "ar.vocab.asila.0006", "ar.vocab.asila.0007", "ar.vocab.asila.0010"],
+  "grammaire": [
+    {
+      "titre": "Les mots pour poser des questions",
+      "explication": "Voici les mots interrogatifs à connaître : shu (quoi), wein (où), mita (quand), leish (pourquoi), shlon (comment), kam (combien), min (qui). Ils se placent en général au début de la phrase.",
+      "exemples": [
+        {"cible": "shu hadha?", "ecriture": "شو هذا؟", "fr": "Qu'est-ce que c'est ?"},
+        {"cible": "wein il-mat7af?", "ecriture": "وين المتحف؟", "fr": "Où est le musée ?"},
+        {"cible": "mita yifta7?", "ecriture": "متى يفتح؟", "fr": "Quand ouvre-t-il ?"},
+        {"cible": "kam it-tadhkara?", "ecriture": "كم التذكرة؟", "fr": "Combien coûte le billet ?"},
+        {"cible": "shlon il-jaww?", "ecriture": "شلون الجو؟", "fr": "Comment est le temps ?"},
+        {"cible": "min hadha?", "ecriture": "من هذا؟", "fr": "Qui est-ce ?"}
+      ]
+    },
+    {
+      "titre": "Encore la lettre qui change : it-tadhkara",
+      "explication": "Devant t, th, s, sh, r…, le « l » de « il- » se transforme : it-tadhkara, ith-thalaatha, is-sabt, ish-shughul.",
+      "exemples": [
+        {"cible": "it-tadhkara", "ecriture": "التذكرة", "fr": "le billet"},
+        {"cible": "ith-thalaatha", "ecriture": "الثلاثاء", "fr": "mardi"},
+        {"cible": "ish-shughul", "ecriture": "الشغل", "fr": "le travail"}
+      ]
+    },
+    {
+      "titre": "« yi- » = il (au présent)",
+      "explication": "Au présent, le début « yi- » veut dire « il » : yifta7 (il ouvre), yisgir (il ferme), yishrab (il boit).",
+      "exemples": [
+        {"cible": "yifta7", "ecriture": "يفتح", "fr": "il ouvre"},
+        {"cible": "yisgir", "ecriture": "يسكر", "fr": "il ferme"},
+        {"cible": "yishrab", "ecriture": "يشرب", "fr": "il boit"}
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "Tu cherches un musée et tu poses des questions. Choisis à chaque fois la bonne réponse, sans aide.",
+    "etapes": [
+      {"id": "ar15.m1", "type": "qcm", "question": "Tu cherches le musée. Que demandes-tu ?", "options": [{"cible": "wein il-mat7af, law sama7t?", "ecriture": "وين المتحف، لو سمحت؟"}, {"cible": "bikam il-mat7af?", "ecriture": "بكم المتحف؟"}, {"cible": "mita il-7isaab?", "ecriture": "متى الحساب؟"}], "reponse": 0},
+      {"id": "ar15.m2", "type": "qcm", "question": "Tu veux savoir à quelle heure il ouvre. Que demandes-tu ?", "options": [{"cible": "mita yifta7 il-mat7af?", "ecriture": "متى يفتح المتحف؟"}, {"cible": "kam it-tadhkara?", "ecriture": "كم التذكرة؟"}, {"cible": "wein il-mat7af?", "ecriture": "وين المتحف؟"}], "reponse": 0},
+      {"id": "ar15.m3", "type": "qcm", "ecoute": {"cible": "yisgir as-saa3a sitta il-masaa", "ecriture": "يسكر الساعة ستة المساء"}, "question": "Que comprends-tu ?", "options": ["Il ferme à 6 heures du soir", "Il ouvre à 6 heures du soir", "Il ferme à 6 heures du matin"], "reponse": 0},
+      {"id": "ar15.m4", "type": "qcm", "question": "Tu veux connaître le prix du billet. Que demandes-tu ?", "options": [{"cible": "kam it-tadhkara?", "ecriture": "كم التذكرة؟"}, {"cible": "mita yisgir?", "ecriture": "متى يسكر؟"}, {"cible": "wein il-mat7af?", "ecriture": "وين المتحف؟"}], "reponse": 0},
+      {"id": "ar15.m5", "type": "qcm", "question": "Tu as une question. Que dis-tu ?", "options": [{"cible": "3indi su'aal. agdar as'al?", "ecriture": "عندي سؤال. اقدر اسأل؟"}, {"cible": "3indi akh", "ecriture": "عندي اخ"}, {"cible": "ma fi mushkila", "ecriture": "ما في مشكلة"}], "reponse": 0}
+    ]
+  }
+}

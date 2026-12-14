@@ -1,0 +1,141 @@
+{
+  "type": "lecon",
+  "leconId": "ar.lecon.11",
+  "langue": "ar",
+  "numero": 11,
+  "titre": "Le temps qu'il fait",
+  "resume": "Parler de la météo et des saisons.",
+  "niveau": "A0",
+  "version": 1,
+  "emoji": "☀️",
+  "situation": {
+    "contexte": "Khalid et Maryam bavardent du temps qu'il fait aujourd'hui et demain, puis parlent de l'été et de l'hiver dans le Golfe.",
+    "objectif": "Savoir dire le temps qu'il fait, utiliser « fi » (il y a), dire « très » et nommer les saisons."
+  },
+  "personnages": [
+    {"id": "khalid", "nom": "Khalid", "emoji": "👨"},
+    {"id": "maryam", "nom": "Maryam", "emoji": "👩"}
+  ],
+  "dialogue": [
+    {"id": "d01", "personnage": "khalid", "cible": "shlon il-jaww il-yoom?", "ecriture": "شلون الجو اليوم؟", "fr": "Comment est le temps aujourd'hui ?"},
+    {"id": "d02", "personnage": "maryam", "cible": "il-jaww 7aar jiddan! w fi rutooba", "ecriture": "الجو حار جداً! وفي رطوبة", "fr": "Il fait très chaud ! Et il y a de l'humidité."},
+    {"id": "d03", "personnage": "khalid", "cible": "w fi shams?", "ecriture": "وفي شمس؟", "fr": "Et il y a du soleil ?"},
+    {"id": "d04", "personnage": "maryam", "cible": "na3am, fi shams w ma fi ghaym", "ecriture": "نعم، في شمس وما في غيم", "fr": "Oui, il y a du soleil et pas de nuages."},
+    {"id": "d05", "personnage": "khalid", "cible": "w bukra? fi matar?", "ecriture": "وبكرة؟ في مطر؟", "fr": "Et demain ? Il y a de la pluie ?"},
+    {"id": "d06", "personnage": "maryam", "cible": "la, bukra il-jaww 7aar bas", "ecriture": "لا، بكرة الجو حار بس", "fr": "Non, demain il fait chaud, c'est tout."},
+    {"id": "d07", "personnage": "khalid", "cible": "is-seef hna 7aar jiddan", "ecriture": "الصيف هنا حار جداً", "fr": "L'été ici est très chaud."},
+    {"id": "d08", "personnage": "maryam", "cible": "w ish-shita il-jaww zain, baarid shwayy", "ecriture": "والشتاء الجو زين، بارد شوي", "fr": "Et en hiver le temps est agréable, un peu frais."},
+    {"id": "d09", "personnage": "khalid", "cible": "tamaam! shukran. ma3 as-salaama", "ecriture": "تمام! شكراً. مع السلامة", "fr": "D'accord ! Merci. Au revoir."}
+  ],
+  "expressions": [
+    {"id": "ar.vocab.jaww.0001", "cible": "il-jaww", "ecriture": "الجو", "fr": "le temps (météo) ; l'ambiance"},
+    {"id": "ar.vocab.jaww.0002", "cible": "shlon?", "ecriture": "شلون؟", "fr": "comment ?", "note": "Déjà vu dans « shlonak / shlonich ».", "exemple": {"cible": "shlon il-jaww?", "ecriture": "شلون الجو؟", "fr": "Comment est le temps ?"}},
+    {"id": "ar.vocab.jaww.0003", "cible": "7aar", "ecriture": "حار", "fr": "chaud (température)"},
+    {"id": "ar.vocab.jaww.0004", "cible": "jiddan", "ecriture": "جداً", "fr": "très", "exemple": {"cible": "7aar jiddan", "ecriture": "حار جداً", "fr": "très chaud"}},
+    {"id": "ar.vocab.jaww.0005", "cible": "rutooba", "ecriture": "رطوبة", "fr": "humidité"},
+    {"id": "ar.vocab.jaww.0006", "cible": "shams", "ecriture": "شمس", "fr": "soleil"},
+    {"id": "ar.vocab.jaww.0007", "cible": "matar", "ecriture": "مطر", "fr": "pluie", "exemple": {"cible": "fi matar", "ecriture": "في مطر", "fr": "Il y a de la pluie. / Il pleut."}},
+    {"id": "ar.vocab.jaww.0008", "cible": "ghaym", "ecriture": "غيم", "fr": "nuages"},
+    {"id": "ar.vocab.jaww.0009", "cible": "is-seef", "ecriture": "الصيف", "fr": "l'été"},
+    {"id": "ar.vocab.jaww.0010", "cible": "ish-shita", "ecriture": "الشتاء", "fr": "l'hiver"},
+    {"id": "ar.vocab.jaww.0011", "cible": "il-khareef", "ecriture": "الخريف", "fr": "l'automne"},
+    {"id": "ar.vocab.jaww.0012", "cible": "ir-rabee3", "ecriture": "الربيع", "fr": "le printemps"}
+  ],
+  "comprehension": [
+    {"id": "ar11.q1", "type": "qcm", "ecoute": {"cible": "shlon il-jaww il-yoom?", "ecriture": "شلون الجو اليوم؟"}, "question": "Que demande Khalid ?", "options": ["Le temps qu'il fait", "L'heure", "Le prix"], "reponse": 0},
+    {"id": "ar11.q2", "type": "qcm", "question": "Quel temps fait-il aujourd'hui ?", "options": ["Très chaud", "Il pleut", "Il fait froid"], "reponse": 0},
+    {"id": "ar11.q3", "type": "qcm", "question": "Y a-t-il des nuages aujourd'hui ?", "options": ["Non", "Oui", "On ne sait pas"], "reponse": 0},
+    {"id": "ar11.q4", "type": "qcm", "question": "Que signifie « jiddan » ?", "options": ["Très", "Un peu", "Pas"], "reponse": 0},
+    {"id": "ar11.q5", "type": "qcm", "question": "Quelle saison est « ish-shita » ?", "options": ["L'hiver", "L'été", "Le printemps"], "reponse": 0},
+    {"id": "ar11.q6", "type": "ordre", "fr": "Il fait très chaud.", "phrase": {"cible": "il-jaww 7aar jiddan", "ecriture": "الجو حار جداً"}},
+    {
+      "id": "ar11.q7",
+      "type": "association",
+      "paires": [
+        {"gauche": {"cible": "7aar", "ecriture": "حار"}, "droite": "Chaud"},
+        {"gauche": {"cible": "baarid", "ecriture": "بارد"}, "droite": "Froid"},
+        {"gauche": {"cible": "shams", "ecriture": "شمس"}, "droite": "Soleil"},
+        {"gauche": {"cible": "matar", "ecriture": "مطر"}, "droite": "Pluie"},
+        {"gauche": {"cible": "ghaym", "ecriture": "غيم"}, "droite": "Nuages"}
+      ]
+    }
+  ],
+  "lecture": {
+    "titre": "La météo de la semaine",
+    "texte": [
+      {"cible": "il-yoom: il-jaww 7aar jiddan w fi rutooba.", "ecriture": "اليوم: الجو حار جداً وفي رطوبة.", "fr": "Aujourd'hui : il fait très chaud et il y a de l'humidité."},
+      {"cible": "bukra: fi shams w ma fi ghaym.", "ecriture": "بكرة: في شمس وما في غيم.", "fr": "Demain : il y a du soleil et pas de nuages."},
+      {"cible": "ba3d bukra: fi matar shwayy.", "ecriture": "بعد بكرة: في مطر شوي.", "fr": "Après-demain : un peu de pluie."},
+      {"cible": "is-seef 7aar, bas ish-shita il-jaww zain.", "ecriture": "الصيف حار، بس الشتاء الجو زين.", "fr": "L'été est chaud, mais en hiver le temps est agréable."}
+    ],
+    "questions": [
+      {"id": "ar11.l1", "type": "qcm", "question": "Quel temps fait-il aujourd'hui ?", "options": ["Très chaud et humide", "Pluvieux", "Froid"], "reponse": 0},
+      {"id": "ar11.l2", "type": "qcm", "question": "Et demain ?", "options": ["Du soleil, pas de nuages", "De la pluie", "Du froid"], "reponse": 0},
+      {"id": "ar11.l3", "type": "qcm", "question": "Quand y a-t-il de la pluie ?", "options": ["Après-demain", "Aujourd'hui", "Demain"], "reponse": 0},
+      {"id": "ar11.l4", "type": "qcm", "question": "Comment est le temps en hiver ?", "options": ["Agréable", "Très chaud", "Très humide"], "reponse": 0}
+    ]
+  },
+  "repetition": ["ar.vocab.jaww.0001", "ar.vocab.jaww.0002", "ar.vocab.jaww.0003", "ar.vocab.jaww.0004", "ar.vocab.jaww.0006", "ar.vocab.jaww.0007"],
+  "grammaire": [
+    {
+      "titre": "« fi » = il y a ; « ma fi » = il n'y a pas",
+      "explication": "Comme à l'hôtel, « fi » veut dire « il y a ». Pour la météo : fi shams (il y a du soleil), fi matar (il pleut). On nie avec « ma fi ».",
+      "exemples": [
+        {"cible": "fi shams", "ecriture": "في شمس", "fr": "Il y a du soleil."},
+        {"cible": "ma fi ghaym", "ecriture": "ما في غيم", "fr": "Il n'y a pas de nuages."},
+        {"cible": "fi matar?", "ecriture": "في مطر؟", "fr": "Est-ce qu'il pleut ?"}
+      ]
+    },
+    {
+      "titre": "« jiddan » après l'adjectif",
+      "explication": "Pour dire « très », on place « jiddan » après l'adjectif. « shwayy » (un peu) se place de la même façon.",
+      "exemples": [
+        {"cible": "7aar jiddan", "ecriture": "حار جداً", "fr": "très chaud"},
+        {"cible": "baarid shwayy", "ecriture": "بارد شوي", "fr": "un peu froid"},
+        {"cible": "ghaali jiddan", "ecriture": "غالي جداً", "fr": "très cher"}
+      ]
+    },
+    {
+      "titre": "« shlon » : comment",
+      "explication": "« shlon » veut dire « comment » et sert à demander l'état ou la qualité de quelque chose.",
+      "exemples": [
+        {"cible": "shlon il-jaww?", "ecriture": "شلون الجو؟", "fr": "Comment est le temps ?"},
+        {"cible": "shlon il-akil?", "ecriture": "شلون الاكل؟", "fr": "Comment est la nourriture ?"},
+        {"cible": "shlon il-funduq?", "ecriture": "شلون الفندق؟", "fr": "Comment est l'hôtel ?"}
+      ]
+    },
+    {
+      "titre": "Les saisons et la lettre qui change",
+      "explication": "Devant s, sh et r, le « l » de « il- » se transforme : is-seef, ish-shita, ir-rabee3. Devant k, on garde « il- » : il-khareef.",
+      "exemples": [
+        {"cible": "is-seef", "ecriture": "الصيف", "fr": "l'été"},
+        {"cible": "ish-shita", "ecriture": "الشتاء", "fr": "l'hiver"},
+        {"cible": "ir-rabee3", "ecriture": "الربيع", "fr": "le printemps"}
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "Tu discutes du temps qu'il fait avec un ami. Choisis à chaque fois la bonne réponse, sans aide.",
+    "etapes": [
+      {
+        "id": "ar11.m1",
+        "type": "qcm",
+        "ecoute": {
+          "cible": "shlon il-jaww?",
+          "ecriture": "شلون الجو؟"
+        },
+        "question": "On te demande le temps qu'il fait. Il fait très chaud : que dis-tu ?",
+        "options": [
+          {"cible": "il-jaww 7aar jiddan", "ecriture": "الجو حار جداً"},
+          {"cible": "il-jaww baarid", "ecriture": "الجو بارد"},
+          {"cible": "fi matar", "ecriture": "في مطر"}
+        ],
+        "reponse": 0
+      },
+      {"id": "ar11.m2", "type": "qcm", "ecoute": {"cible": "bukra fi shams", "ecriture": "بكرة في شمس"}, "question": "Que comprends-tu ?", "options": ["Demain il y a du soleil", "Demain il pleut", "Demain il fait froid"], "reponse": 0},
+      {"id": "ar11.m3", "type": "qcm", "question": "Tu veux savoir s'il pleuvra demain. Que demandes-tu ?", "options": [{"cible": "bukra fi matar?", "ecriture": "بكرة في مطر؟"}, {"cible": "bukra bikam?", "ecriture": "بكرة بكم؟"}, {"cible": "bukra ila wein?", "ecriture": "بكرة الى وين؟"}], "reponse": 0},
+      {"id": "ar11.m4", "type": "qcm", "question": "Que signifie « ma fi ghaym » ?", "options": ["Il n'y a pas de nuages", "Il y a beaucoup de nuages", "Il pleut"], "reponse": 0},
+      {"id": "ar11.m5", "type": "qcm", "question": "Tu veux dire que l'été est très chaud. Que dis-tu ?", "options": [{"cible": "is-seef 7aar jiddan", "ecriture": "الصيف حار جداً"}, {"cible": "ish-shita 7aar jiddan", "ecriture": "الشتاء حار جداً"}, {"cible": "is-seef baarid jiddan", "ecriture": "الصيف بارد جداً"}], "reponse": 0}
+    ]
+  }
+}

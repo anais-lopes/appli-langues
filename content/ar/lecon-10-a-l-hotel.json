@@ -1,0 +1,135 @@
+{
+  "type": "lecon",
+  "leconId": "ar.lecon.10",
+  "langue": "ar",
+  "numero": 10,
+  "titre": "À l'hôtel",
+  "resume": "Donner sa réservation, comprendre le numéro de chambre, demander le wifi et le petit-déjeuner.",
+  "niveau": "A0",
+  "version": 1,
+  "emoji": "🏨",
+  "situation": {
+    "contexte": "Sara arrive à son hôtel. À la réception, elle donne le nom de sa réservation, indique la durée du séjour, reçoit son numéro de chambre et se renseigne sur le wifi et le petit-déjeuner.",
+    "objectif": "Savoir faire une réservation à la réception, comprendre un numéro de chambre et poser des questions pratiques."
+  },
+  "personnages": [
+    {"id": "omar", "nom": "Omar (réceptionniste)", "emoji": "👨"},
+    {"id": "sara", "nom": "Sara", "emoji": "👩"}
+  ],
+  "dialogue": [
+    {"id": "d01", "personnage": "omar", "cible": "marhaba, tfaddali", "ecriture": "مرحبا، تفضلي", "fr": "Bonjour, je t'en prie."},
+    {"id": "d02", "personnage": "sara", "cible": "marhaba. 3indi 7ajz bi-ism Sara", "ecriture": "مرحبا. عندي حجز باسم سارة", "fr": "Bonjour. J'ai une réservation au nom de Sara."},
+    {"id": "d03", "personnage": "omar", "cible": "tamaam. kam yoom?", "ecriture": "تمام. كم يوم؟", "fr": "D'accord. Combien de jours ?"},
+    {"id": "d04", "personnage": "sara", "cible": "thalaatha ayyaam", "ecriture": "ثلاثة ايام", "fr": "Trois jours."},
+    {"id": "d05", "personnage": "omar", "cible": "il-ghurfa raqam sab3a w 3ishreen", "ecriture": "الغرفة رقم سبعة وعشرين", "fr": "La chambre numéro vingt-sept."},
+    {"id": "d06", "personnage": "sara", "cible": "shukran. fi wai-fai?", "ecriture": "شكراً. في واي فاي؟", "fr": "Merci. Il y a du wifi ?"},
+    {"id": "d07", "personnage": "omar", "cible": "na3am. il-baasword hna", "ecriture": "نعم. الباسوورد هنا", "fr": "Oui. Le mot de passe est ici."},
+    {"id": "d08", "personnage": "sara", "cible": "w il-futoor? as-saa3a kam?", "ecriture": "والفطور؟ الساعة كم؟", "fr": "Et le petit-déjeuner ? À quelle heure ?"},
+    {"id": "d09", "personnage": "omar", "cible": "il-futoor as-saa3a sab3a is-sabaa7", "ecriture": "الفطور الساعة سبعة الصباح", "fr": "Le petit-déjeuner est à sept heures du matin."},
+    {"id": "d10", "personnage": "omar", "cible": "tfaddali il-miftaa7", "ecriture": "تفضلي المفتاح", "fr": "Voici la clé."},
+    {"id": "d11", "personnage": "sara", "cible": "shukran. ma3 as-salaama", "ecriture": "شكراً. مع السلامة", "fr": "Merci. Au revoir."}
+  ],
+  "expressions": [
+    {"id": "ar.vocab.hotel.0001", "cible": "7ajz", "ecriture": "حجز", "fr": "réservation", "exemple": {"cible": "3indi 7ajz", "ecriture": "عندي حجز", "fr": "J'ai une réservation."}},
+    {"id": "ar.vocab.hotel.0002", "cible": "bi-ism ...", "ecriture": "باسم ...", "fr": "au nom de ...", "note": "« bi- » se colle devant le mot : bi-ism = au nom de.", "exemple": {"cible": "bi-ism Sara", "ecriture": "باسم سارة", "fr": "Au nom de Sara."}},
+    {"id": "ar.vocab.hotel.0003", "cible": "ghurfa", "ecriture": "غرفة", "fr": "chambre"},
+    {"id": "ar.vocab.hotel.0004", "cible": "raqam", "ecriture": "رقم", "fr": "numéro", "exemple": {"cible": "il-ghurfa raqam sab3a", "ecriture": "الغرفة رقم سبعة", "fr": "La chambre numéro sept."}},
+    {"id": "ar.vocab.hotel.0005", "cible": "miftaa7", "ecriture": "مفتاح", "fr": "clé"},
+    {"id": "ar.vocab.hotel.0006", "cible": "yoom / ayyaam", "ecriture": "يوم / ايام", "fr": "jour / jours", "note": "Avec les nombres de 3 à 10, on dit « ayyaam » : thalaatha ayyaam."},
+    {"id": "ar.vocab.hotel.0007", "cible": "layla", "ecriture": "ليلة", "fr": "nuit (de séjour)", "exemple": {"cible": "layla waa7da", "ecriture": "ليلة واحدة", "fr": "Une nuit."}},
+    {"id": "ar.vocab.hotel.0008", "cible": "il-futoor", "ecriture": "الفطور", "fr": "le petit-déjeuner"},
+    {"id": "ar.vocab.hotel.0009", "cible": "wai-fai", "ecriture": "واي فاي", "fr": "wifi"},
+    {"id": "ar.vocab.hotel.0010", "cible": "il-baasword", "ecriture": "الباسوورد", "fr": "le mot de passe"},
+    {"id": "ar.vocab.hotel.0011", "cible": "kam yoom?", "ecriture": "كم يوم؟", "fr": "combien de jours ?"},
+    {"id": "ar.vocab.hotel.0012", "cible": "fi ...?", "ecriture": "في ...؟", "fr": "il y a ... ?", "note": "Déjà vu dans « fi shay thaani? ».", "exemple": {"cible": "fi wai-fai?", "ecriture": "في واي فاي؟", "fr": "Il y a du wifi ?"}}
+  ],
+  "comprehension": [
+    {"id": "ar10.q1", "type": "qcm", "ecoute": {"cible": "3indi 7ajz bi-ism Sara", "ecriture": "عندي حجز باسم سارة"}, "question": "Que dit Sara à la réception ?", "options": ["Elle a une réservation", "Elle veut un taxi", "Elle veut un café"], "reponse": 0},
+    {"id": "ar10.q2", "type": "qcm", "question": "Combien de jours Sara reste-t-elle ?", "options": ["3 jours", "2 jours", "7 jours"], "reponse": 0},
+    {"id": "ar10.q3", "type": "qcm", "question": "Quel est le numéro de la chambre ?", "options": ["27", "17", "72"], "reponse": 0, "explication": "« sab3a w 3ishreen » : sept et vingt, donc 27."},
+    {"id": "ar10.q4", "type": "qcm", "ecoute": {"cible": "fi wai-fai?", "ecriture": "في واي فاي؟"}, "question": "Que demande Sara ?", "options": ["S'il y a du wifi", "Le prix", "L'heure"], "reponse": 0},
+    {"id": "ar10.q5", "type": "qcm", "question": "À quelle heure est le petit-déjeuner ?", "options": ["7 heures du matin", "7 heures du soir", "4 heures de l'après-midi"], "reponse": 0},
+    {"id": "ar10.q6", "type": "ordre", "fr": "J'ai une réservation.", "phrase": {"cible": "3indi 7ajz", "ecriture": "عندي حجز"}},
+    {
+      "id": "ar10.q7",
+      "type": "association",
+      "paires": [
+        {"gauche": {"cible": "7ajz", "ecriture": "حجز"}, "droite": "Réservation"},
+        {"gauche": {"cible": "ghurfa", "ecriture": "غرفة"}, "droite": "Chambre"},
+        {"gauche": {"cible": "miftaa7", "ecriture": "مفتاح"}, "droite": "Clé"},
+        {"gauche": {"cible": "il-futoor", "ecriture": "الفطور"}, "droite": "Petit-déjeuner"},
+        {"gauche": {"cible": "raqam", "ecriture": "رقم"}, "droite": "Numéro"}
+      ]
+    }
+  ],
+  "lecture": {
+    "titre": "Le message de l'hôtel",
+    "texte": [
+      {"cible": "marhaba Sara!", "ecriture": "مرحبا سارة!", "fr": "Bonjour Sara !"},
+      {"cible": "il-ghurfa raqam sab3a w 3ishreen.", "ecriture": "الغرفة رقم سبعة وعشرين.", "fr": "La chambre est la numéro vingt-sept."},
+      {"cible": "il-futoor as-saa3a sab3a is-sabaa7.", "ecriture": "الفطور الساعة سبعة الصباح.", "fr": "Le petit-déjeuner est à sept heures du matin."},
+      {"cible": "fi wai-fai. il-baasword hna.", "ecriture": "في واي فاي. الباسوورد هنا.", "fr": "Il y a du wifi. Le mot de passe est ici."},
+      {"cible": "7ajzich thalaatha ayyaam.", "ecriture": "حجزج ثلاثة ايام.", "fr": "Ta réservation est de trois jours."}
+    ],
+    "questions": [
+      {"id": "ar10.l1", "type": "qcm", "question": "Quelle est la chambre de Sara ?", "options": ["27", "17", "3"], "reponse": 0},
+      {"id": "ar10.l2", "type": "qcm", "question": "À quelle heure est le petit-déjeuner ?", "options": ["7 heures du matin", "7 heures du soir", "3 heures"], "reponse": 0},
+      {"id": "ar10.l3", "type": "qcm", "question": "Y a-t-il du wifi ?", "options": ["Oui", "Non", "On ne sait pas"], "reponse": 0},
+      {"id": "ar10.l4", "type": "qcm", "question": "Combien de jours dure la réservation ?", "options": ["3 jours", "7 jours", "27 jours"], "reponse": 0}
+    ]
+  },
+  "repetition": ["ar.vocab.hotel.0001", "ar.vocab.hotel.0002", "ar.vocab.hotel.0004", "ar.vocab.hotel.0005", "ar.vocab.hotel.0008", "ar.vocab.hotel.0012"],
+  "grammaire": [
+    {
+      "titre": "« fi » = il y a",
+      "explication": "« fi » veut dire « il y a ». Avec une question, on demande si quelque chose existe. Pour dire « il n'y a pas », on dit « ma fi ».",
+      "exemples": [
+        {"cible": "fi wai-fai?", "ecriture": "في واي فاي؟", "fr": "Il y a du wifi ?"},
+        {"cible": "na3am, fi", "ecriture": "نعم، في", "fr": "Oui, il y en a."},
+        {"cible": "la, ma fi", "ecriture": "لا، ما في", "fr": "Non, il n'y en a pas."}
+      ]
+    },
+    {
+      "titre": "Les nombres composés",
+      "explication": "En arabe, on dit d'abord l'unité, puis « w » (et), puis la dizaine : sab3a w 3ishreen = « sept et vingt » = 27.",
+      "exemples": [
+        {"cible": "sab3a w 3ishreen", "ecriture": "سبعة وعشرين", "fr": "27"},
+        {"cible": "khamsa w arba3een", "ecriture": "خمسة واربعين", "fr": "45"},
+        {"cible": "thalaatha w sitteen", "ecriture": "ثلاثة وستين", "fr": "63"}
+      ]
+    },
+    {
+      "titre": "« bi- » collé devant un mot",
+      "explication": "« bi- » se colle devant le mot suivant. C'est la même lettre que dans « bikam » (bi + kam = à combien) et « bil-3arabi » (en arabe).",
+      "exemples": [
+        {"cible": "bi-ism Sara", "ecriture": "باسم سارة", "fr": "au nom de Sara"},
+        {"cible": "bikam?", "ecriture": "بكم؟", "fr": "à combien ?"},
+        {"cible": "bil-3arabi", "ecriture": "بالعربي", "fr": "en arabe"}
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "Tu arrives à ton hôtel. Choisis à chaque fois la bonne réponse, sans aide.",
+    "etapes": [
+      {
+        "id": "ar10.m1",
+        "type": "qcm",
+        "ecoute": {
+          "cible": "marhaba, tfaddali",
+          "ecriture": "مرحبا، تفضلي"
+        },
+        "question": "Tu arrives à la réception. Que dis-tu ?",
+        "options": [
+          {"cible": "3indi 7ajz bi-ism Sara", "ecriture": "عندي حجز باسم سارة"},
+          {"cible": "abi machboos dijaaj", "ecriture": "ابي مجبوس دجاج"},
+          {"cible": "bikam il-keelo?", "ecriture": "بكم الكيلو؟"}
+        ],
+        "reponse": 0
+      },
+      {"id": "ar10.m2", "type": "qcm", "ecoute": {"cible": "kam yoom?", "ecriture": "كم يوم؟"}, "question": "Que demande le réceptionniste ?", "options": ["Combien de jours", "Quelle heure il est", "Où tu vas"], "reponse": 0},
+      {"id": "ar10.m3", "type": "qcm", "question": "Tu restes trois jours. Que dis-tu ?", "options": [{"cible": "thalaatha ayyaam", "ecriture": "ثلاثة ايام"}, {"cible": "thalaatha keelo", "ecriture": "ثلاثة كيلو"}, {"cible": "thalaatha dirham", "ecriture": "ثلاثة درهم"}], "reponse": 0},
+      {"id": "ar10.m4", "type": "qcm", "question": "Tu veux savoir s'il y a du wifi. Que dis-tu ?", "options": [{"cible": "fi wai-fai?", "ecriture": "في واي فاي؟"}, {"cible": "il-7isaab, law sama7t", "ecriture": "الحساب، لو سمحت"}, {"cible": "ma3 il-asaf", "ecriture": "مع الاسف"}], "reponse": 0},
+      {"id": "ar10.m5", "type": "qcm", "ecoute": {"cible": "il-ghurfa raqam sab3a w 3ishreen", "ecriture": "الغرفة رقم سبعة وعشرين"}, "question": "Quel est ton numéro de chambre ?", "options": ["27", "7", "20"], "reponse": 0}
+    ]
+  }
+}

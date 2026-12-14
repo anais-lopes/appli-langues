@@ -1,0 +1,130 @@
+{
+  "type": "lecon",
+  "leconId": "ar.lecon.14",
+  "langue": "ar",
+  "numero": 14,
+  "titre": "Les jours et le week-end",
+  "resume": "Nommer les jours de la semaine et organiser ses sorties.",
+  "niveau": "A0",
+  "version": 1,
+  "emoji": "📅",
+  "situation": {
+    "contexte": "Maryam et Sara organisent leur week-end : la mer le vendredi, le centre commercial le samedi, et un rendez-vous lundi.",
+    "objectif": "Savoir nommer les sept jours de la semaine, dire où l'on va (nrooh) et proposer ou refuser un jour."
+  },
+  "personnages": [
+    {"id": "maryam", "nom": "Maryam", "emoji": "👩"},
+    {"id": "sara", "nom": "Sara", "emoji": "👩"}
+  ],
+  "dialogue": [
+    {"id": "d01", "personnage": "maryam", "cible": "wein nrooh il-weekend?", "ecriture": "وين نروح الويكند؟", "fr": "Où va-t-on ce week-end ?"},
+    {"id": "d02", "personnage": "sara", "cible": "il-jum3a nrooh il-ba7r", "ecriture": "الجمعة نروح البحر", "fr": "Vendredi, on va à la mer."},
+    {"id": "d03", "personnage": "maryam", "cible": "zain! w is-sabt?", "ecriture": "زين! والسبت؟", "fr": "Bien ! Et samedi ?"},
+    {"id": "d04", "personnage": "sara", "cible": "is-sabt nrooh il-mall", "ecriture": "السبت نروح المول", "fr": "Samedi, on va au centre commercial."},
+    {"id": "d05", "personnage": "maryam", "cible": "w il-a7ad?", "ecriture": "والاحد؟", "fr": "Et dimanche ?"},
+    {"id": "d06", "personnage": "sara", "cible": "il-a7ad ana mashghoola. 3indi shughul", "ecriture": "الاحد انا مشغولة. عندي شغل", "fr": "Dimanche je suis occupée. J'ai du travail."},
+    {"id": "d07", "personnage": "maryam", "cible": "il-ithneen? il-ithneen 3indi wagt", "ecriture": "الاثنين؟ الاثنين عندي وقت", "fr": "Lundi ? Lundi j'ai du temps."},
+    {"id": "d08", "personnage": "sara", "cible": "yalla, il-ithneen as-saa3a arba3a", "ecriture": "يلا، الاثنين الساعة اربعة", "fr": "Allez, lundi à quatre heures."},
+    {"id": "d09", "personnage": "maryam", "cible": "tamaam! ma3 as-salaama", "ecriture": "تمام! مع السلامة", "fr": "D'accord ! Au revoir."}
+  ],
+  "expressions": [
+    {"id": "ar.vocab.ayyaam.0001", "cible": "il-ithneen", "ecriture": "الاثنين", "fr": "lundi"},
+    {"id": "ar.vocab.ayyaam.0002", "cible": "ith-thalaatha", "ecriture": "الثلاثاء", "fr": "mardi"},
+    {"id": "ar.vocab.ayyaam.0003", "cible": "il-arba3aa", "ecriture": "الاربعاء", "fr": "mercredi"},
+    {"id": "ar.vocab.ayyaam.0004", "cible": "il-khamees", "ecriture": "الخميس", "fr": "jeudi"},
+    {"id": "ar.vocab.ayyaam.0005", "cible": "il-jum3a", "ecriture": "الجمعة", "fr": "vendredi", "note": "Jour de la grande prière collective ; jour de repos important dans le Golfe."},
+    {"id": "ar.vocab.ayyaam.0006", "cible": "is-sabt", "ecriture": "السبت", "fr": "samedi"},
+    {"id": "ar.vocab.ayyaam.0007", "cible": "il-a7ad", "ecriture": "الاحد", "fr": "dimanche"},
+    {"id": "ar.vocab.ayyaam.0008", "cible": "il-usboo3", "ecriture": "الاسبوع", "fr": "la semaine", "exemple": {"cible": "il-usboo3 il-jaay", "ecriture": "الاسبوع الجاي", "fr": "La semaine prochaine."}},
+    {"id": "ar.vocab.ayyaam.0009", "cible": "il-weekend", "ecriture": "الويكند", "fr": "le week-end", "note": "Selon les pays et les administrations, le week-end tombe le vendredi-samedi ou le samedi-dimanche."},
+    {"id": "ar.vocab.ayyaam.0010", "cible": "nrooh", "ecriture": "نروح", "fr": "nous allons", "exemple": {"cible": "nrooh il-ba7r", "ecriture": "نروح البحر", "fr": "On va à la mer."}},
+    {"id": "ar.vocab.ayyaam.0011", "cible": "il-ba7r", "ecriture": "البحر", "fr": "la mer, la plage"},
+    {"id": "ar.vocab.ayyaam.0012", "cible": "il-mall", "ecriture": "المول", "fr": "le centre commercial"},
+    {"id": "ar.vocab.ayyaam.0013", "cible": "il-jaay", "ecriture": "الجاي", "fr": "prochain, prochaine"}
+  ],
+  "comprehension": [
+    {"id": "ar14.q1", "type": "qcm", "question": "Où vont-elles vendredi ?", "options": ["À la mer", "Au centre commercial", "Au souk"], "reponse": 0},
+    {"id": "ar14.q2", "type": "qcm", "question": "Où vont-elles samedi ?", "options": ["Au centre commercial", "À la mer", "À l'hôtel"], "reponse": 0},
+    {"id": "ar14.q3", "type": "qcm", "question": "Pourquoi Sara refuse-t-elle dimanche ?", "options": ["Elle a du travail", "Elle est malade", "Elle voyage"], "reponse": 0},
+    {"id": "ar14.q4", "type": "qcm", "ecoute": {"cible": "il-ithneen", "ecriture": "الاثنين"}, "question": "Quel jour est-ce ?", "options": ["Lundi", "Mardi", "Samedi"], "reponse": 0},
+    {"id": "ar14.q5", "type": "qcm", "question": "Que signifie « nrooh » ?", "options": ["Nous allons", "Je vais", "Il va"], "reponse": 0},
+    {"id": "ar14.q6", "type": "ordre", "fr": "Vendredi, on va à la mer.", "phrase": {"cible": "il-jum3a nrooh il-ba7r", "ecriture": "الجمعة نروح البحر"}},
+    {
+      "id": "ar14.q7",
+      "type": "association",
+      "paires": [
+        {"gauche": {"cible": "il-jum3a", "ecriture": "الجمعة"}, "droite": "Vendredi"},
+        {"gauche": {"cible": "is-sabt", "ecriture": "السبت"}, "droite": "Samedi"},
+        {"gauche": {"cible": "il-a7ad", "ecriture": "الاحد"}, "droite": "Dimanche"},
+        {"gauche": {"cible": "il-ithneen", "ecriture": "الاثنين"}, "droite": "Lundi"},
+        {"gauche": {"cible": "il-khamees", "ecriture": "الخميس"}, "droite": "Jeudi"}
+      ]
+    }
+  ],
+  "lecture": {
+    "titre": "Le programme de Maryam",
+    "texte": [
+      {"cible": "il-ithneen: ish-shughul.", "ecriture": "الاثنين: الشغل.", "fr": "Lundi : le travail."},
+      {"cible": "ith-thalaatha: ish-shughul w il-ghada ma3 ummy.", "ecriture": "الثلاثاء: الشغل والغدا مع امي.", "fr": "Mardi : le travail et le déjeuner avec ma mère."},
+      {"cible": "il-khamees: as-saa3a arba3a ma3 Sara.", "ecriture": "الخميس: الساعة اربعة مع سارة.", "fr": "Jeudi : à quatre heures avec Sara."},
+      {"cible": "il-jum3a: il-ba7r ma3 il-3aayila.", "ecriture": "الجمعة: البحر مع العائلة.", "fr": "Vendredi : la mer avec la famille."},
+      {"cible": "is-sabt w il-a7ad: ma fi shughul!", "ecriture": "السبت والاحد: ما في شغل!", "fr": "Samedi et dimanche : pas de travail !"}
+    ],
+    "questions": [
+      {"id": "ar14.l1", "type": "qcm", "question": "Que fait Maryam jeudi ?", "options": ["Elle voit Sara à 4 heures", "Elle va à la mer", "Elle travaille"], "reponse": 0},
+      {"id": "ar14.l2", "type": "qcm", "question": "Avec qui va-t-elle à la mer ?", "options": ["Sa famille", "Sara", "Ses amis"], "reponse": 0},
+      {"id": "ar14.l3", "type": "qcm", "question": "Quels jours ne travaille-t-elle pas ?", "options": ["Samedi et dimanche", "Lundi et mardi", "Jeudi"], "reponse": 0},
+      {"id": "ar14.l4", "type": "qcm", "question": "Avec qui déjeune-t-elle mardi ?", "options": ["Sa mère", "Son père", "Sara"], "reponse": 0}
+    ]
+  },
+  "repetition": ["ar.vocab.ayyaam.0005", "ar.vocab.ayyaam.0006", "ar.vocab.ayyaam.0007", "ar.vocab.ayyaam.0009", "ar.vocab.ayyaam.0010", "ar.vocab.ayyaam.0011"],
+  "grammaire": [
+    {
+      "titre": "Les jours et l'article « il- »",
+      "explication": "Les jours prennent l'article « il- » (« ال »), qui se transforme devant certaines lettres : ith-thalaatha (ث), is-sabt (س). Devant les autres lettres, il reste « il- » : il-jum3a, il-khamees, il-a7ad.",
+      "exemples": [
+        {"cible": "il-jum3a", "ecriture": "الجمعة", "fr": "vendredi"},
+        {"cible": "is-sabt", "ecriture": "السبت", "fr": "samedi"},
+        {"cible": "ith-thalaatha", "ecriture": "الثلاثاء", "fr": "mardi"}
+      ]
+    },
+    {
+      "titre": "« nrooh » : nous allons",
+      "explication": "Au présent, le début « n- » veut dire « nous ». arooh (je vais) → nrooh (nous allons).",
+      "exemples": [
+        {"cible": "nrooh il-ba7r", "ecriture": "نروح البحر", "fr": "on va à la mer"},
+        {"cible": "nrooh il-mall", "ecriture": "نروح المول", "fr": "on va au centre commercial"},
+        {"cible": "nrooh is-souk", "ecriture": "نروح السوق", "fr": "on va au souk"}
+      ]
+    },
+    {
+      "titre": "Dire quand : le jour en premier",
+      "explication": "Pour situer une action, on met le jour au début de la phrase, sans mot pour « le » ou « à ».",
+      "exemples": [
+        {"cible": "il-jum3a nrooh il-ba7r", "ecriture": "الجمعة نروح البحر", "fr": "vendredi, on va à la mer"},
+        {"cible": "il-ithneen as-saa3a arba3a", "ecriture": "الاثنين الساعة اربعة", "fr": "lundi à quatre heures"},
+        {"cible": "il-a7ad ana mashghoola", "ecriture": "الاحد انا مشغولة", "fr": "dimanche, je suis occupée"}
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "Tu organises ton week-end avec une amie. Choisis à chaque fois la bonne réponse, sans aide.",
+    "etapes": [
+      {"id": "ar14.m1", "type": "qcm", "ecoute": {"cible": "wein nrooh il-weekend?", "ecriture": "وين نروح الويكند؟"}, "question": "Que demande Maryam ?", "options": ["Où on va ce week-end", "Quelle heure il est", "Combien ça coûte"], "reponse": 0},
+      {"id": "ar14.m2", "type": "qcm", "question": "Tu proposes d'aller à la mer vendredi. Que dis-tu ?", "options": [{"cible": "il-jum3a nrooh il-ba7r", "ecriture": "الجمعة نروح البحر"}, {"cible": "il-jum3a abi 3abaya", "ecriture": "الجمعة ابي عباية"}, {"cible": "il-jum3a bikam?", "ecriture": "الجمعة بكم؟"}], "reponse": 0},
+      {"id": "ar14.m3", "type": "qcm", "ecoute": {"cible": "is-sabt", "ecriture": "السبت"}, "question": "Quel jour est-ce ?", "options": ["Samedi", "Dimanche", "Jeudi"], "reponse": 0},
+      {"id": "ar14.m4", "type": "qcm", "question": "Tu es occupée dimanche. Que dis-tu ?", "options": [{"cible": "il-a7ad ana mashghoola", "ecriture": "الاحد انا مشغولة"}, {"cible": "il-a7ad bikam?", "ecriture": "الاحد بكم؟"}, {"cible": "il-a7ad ila wein?", "ecriture": "الاحد الى وين؟"}], "reponse": 0},
+      {
+        "id": "ar14.m5",
+        "type": "qcm",
+        "question": "Tu proposes lundi à quatre heures. Que dis-tu ?",
+        "options": [
+          {"cible": "il-ithneen as-saa3a arba3a", "ecriture": "الاثنين الساعة اربعة"},
+          {"cible": "il-ithneen as-saa3a kam?", "ecriture": "الاثنين الساعة كم؟"},
+          {"cible": "il-ithneen ma3 as-salaama", "ecriture": "الاثنين مع السلامة"}
+        ],
+        "reponse": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "type": "lecon",
+  "leconId": "ar.lecon.12",
+  "langue": "ar",
+  "numero": 12,
+  "titre": "Chez des amis",
+  "resume": "Être reçue chez quelqu'un : accueil, salon, toilettes, café et dattes.",
+  "niveau": "A0",
+  "version": 1,
+  "emoji": "🏠",
+  "situation": {
+    "contexte": "Maryam reçoit Sara chez elle. Elle l'accueille, l'invite à s'asseoir dans le majlis, lui indique les toilettes et lui sert du café et des dattes.",
+    "objectif": "Savoir réagir à un accueil, comprendre les consignes simples (entre, assieds-toi), demander où sont les toilettes et remercier."
+  },
+  "personnages": [
+    {"id": "maryam", "nom": "Maryam", "emoji": "👩"},
+    {"id": "sara", "nom": "Sara", "emoji": "👩"}
+  ],
+  "dialogue": [
+    {"id": "d01", "personnage": "maryam", "cible": "ahlan wa sahlan! udkhli", "ecriture": "اهلا وسهلا! ادخلي", "fr": "Bienvenue ! Entre."},
+    {"id": "d02", "personnage": "sara", "cible": "shukran. il-beit 7ilw!", "ecriture": "شكراً. البيت حلو!", "fr": "Merci. La maison est jolie !"},
+    {"id": "d03", "personnage": "maryam", "cible": "ta3aali. ijlisi fil-majlis", "ecriture": "تعالي. اجلسي في المجلس", "fr": "Viens. Assieds-toi dans le majlis."},
+    {"id": "d04", "personnage": "sara", "cible": "shukran. wein il-7ammaam, law sama7ti?", "ecriture": "شكراً. وين الحمام، لو سمحتي؟", "fr": "Merci. Où sont les toilettes, s'il te plaît ?"},
+    {"id": "d05", "personnage": "maryam", "cible": "hnaak, 3ala il-yasaar", "ecriture": "هناك، على اليسار", "fr": "Là-bas, à gauche."},
+    {"id": "d06", "personnage": "maryam", "cible": "tfaddali, gahwa w tamr", "ecriture": "تفضلي، قهوة وتمر", "fr": "Je t'en prie, du café et des dattes."},
+    {"id": "d07", "personnage": "sara", "cible": "il-gahwa laziiza!", "ecriture": "القهوة لذيذة!", "fr": "Le café est délicieux !"},
+    {"id": "d08", "personnage": "maryam", "cible": "bil-3aafya!", "ecriture": "بالعافية!", "fr": "Bon appétit ! (à ta santé)"},
+    {"id": "d09", "personnage": "sara", "cible": "shukran 3ala kil shay", "ecriture": "شكراً على كل شي", "fr": "Merci pour tout."},
+    {"id": "d10", "personnage": "maryam", "cible": "ahlan wa sahlan fi kil wagt", "ecriture": "اهلا وسهلا في كل وقت", "fr": "Tu es toujours la bienvenue."}
+  ],
+  "expressions": [
+    {"id": "ar.vocab.beit.0001", "cible": "ahlan wa sahlan", "ecriture": "اهلا وسهلا", "fr": "bienvenue", "note": "Un peu plus formel que « ya hala »."},
+    {"id": "ar.vocab.beit.0002", "cible": "il-beit", "ecriture": "البيت", "fr": "la maison, chez soi"},
+    {"id": "ar.vocab.beit.0003", "cible": "il-majlis", "ecriture": "المجلس", "fr": "le majlis (salon où l'on reçoit les invités)", "note": "Pièce traditionnelle du Golfe, souvent meublée de coussins et de banquettes basses."},
+    {"id": "ar.vocab.beit.0004", "cible": "il-matbakh", "ecriture": "المطبخ", "fr": "la cuisine"},
+    {"id": "ar.vocab.beit.0005", "cible": "il-7ammaam", "ecriture": "الحمام", "fr": "la salle de bain ; les toilettes"},
+    {"id": "ar.vocab.beit.0006", "cible": "wein?", "ecriture": "وين؟", "fr": "où ?", "exemple": {"cible": "wein il-7ammaam?", "ecriture": "وين الحمام؟", "fr": "Où sont les toilettes ?"}},
+    {"id": "ar.vocab.beit.0007", "cible": "hnaak", "ecriture": "هناك", "fr": "là-bas"},
+    {"id": "ar.vocab.beit.0008", "cible": "3ala il-yameen / 3ala il-yasaar", "ecriture": "على اليمين / على اليسار", "fr": "à droite / à gauche"},
+    {"id": "ar.vocab.beit.0009", "cible": "udkhul / udkhli", "ecriture": "ادخل / ادخلي", "fr": "entre (homme / femme)"},
+    {"id": "ar.vocab.beit.0010", "cible": "ijlis / ijlisi", "ecriture": "اجلس / اجلسي", "fr": "assieds-toi (homme / femme)"},
+    {"id": "ar.vocab.beit.0011", "cible": "ta3aal / ta3aali", "ecriture": "تعال / تعالي", "fr": "viens (homme / femme)"},
+    {"id": "ar.vocab.beit.0012", "cible": "bil-3aafya", "ecriture": "بالعافية", "fr": "bon appétit ; à ta santé", "note": "On le dit à quelqu'un qui mange ou qui boit."},
+    {"id": "ar.vocab.beit.0013", "cible": "shukran 3ala kil shay", "ecriture": "شكراً على كل شي", "fr": "merci pour tout"}
+  ],
+  "comprehension": [
+    {"id": "ar12.q1", "type": "qcm", "ecoute": {"cible": "ahlan wa sahlan! udkhli", "ecriture": "اهلا وسهلا! ادخلي"}, "question": "Que dit Maryam ?", "options": ["Bienvenue ! Entre.", "Au revoir !", "C'est combien ?"], "reponse": 0},
+    {"id": "ar12.q2", "type": "qcm", "question": "Où Sara doit-elle s'asseoir ?", "options": ["Dans le majlis", "Dans la cuisine", "Dans le taxi"], "reponse": 0},
+    {"id": "ar12.q3", "type": "qcm", "ecoute": {"cible": "wein il-7ammaam?", "ecriture": "وين الحمام؟"}, "question": "Que demande Sara ?", "options": ["Où sont les toilettes", "Où est le café", "Quelle heure il est"], "reponse": 0},
+    {"id": "ar12.q4", "type": "qcm", "question": "Où sont les toilettes ?", "options": ["Là-bas, à gauche", "Là-bas, à droite", "Dans la cuisine"], "reponse": 0},
+    {"id": "ar12.q5", "type": "qcm", "question": "Que sert Maryam ?", "options": ["Du café et des dattes", "Du thé et du pain", "Du poisson"], "reponse": 0},
+    {"id": "ar12.q6", "type": "ordre", "fr": "Assieds-toi dans le majlis.", "phrase": {"cible": "ijlisi fil-majlis", "ecriture": "اجلسي في المجلس"}},
+    {
+      "id": "ar12.q7",
+      "type": "association",
+      "paires": [
+        {"gauche": {"cible": "il-beit", "ecriture": "البيت"}, "droite": "La maison"},
+        {"gauche": {"cible": "il-majlis", "ecriture": "المجلس"}, "droite": "Le majlis (salon)"},
+        {"gauche": {"cible": "il-matbakh", "ecriture": "المطبخ"}, "droite": "La cuisine"},
+        {"gauche": {"cible": "il-7ammaam", "ecriture": "الحمام"}, "droite": "Les toilettes"},
+        {"gauche": {"cible": "hnaak", "ecriture": "هناك"}, "droite": "Là-bas"}
+      ]
+    }
+  ],
+  "lecture": {
+    "titre": "Une invitation",
+    "texte": [
+      {"cible": "marhaba Sara!", "ecriture": "مرحبا سارة!", "fr": "Bonjour Sara !"},
+      {"cible": "ta3aali il-beit bukra.", "ecriture": "تعالي البيت بكرة.", "fr": "Viens à la maison demain."},
+      {"cible": "as-saa3a arba3a ba3d idh-dhuhr.", "ecriture": "الساعة اربعة بعد الظهر.", "fr": "À quatre heures de l'après-midi."},
+      {"cible": "fil-majlis gahwa w tamr.", "ecriture": "في المجلس قهوة وتمر.", "fr": "Dans le majlis, il y aura du café et des dattes."},
+      {"cible": "il-beit gareeb min is-souk.", "ecriture": "البيت قريب من السوق.", "fr": "La maison est près du souk."},
+      {"cible": "ahlan wa sahlan!", "ecriture": "اهلا وسهلا!", "fr": "Bienvenue !"}
+    ],
+    "questions": [
+      {"id": "ar12.l1", "type": "qcm", "question": "Que propose Maryam ?", "options": ["De venir chez elle demain", "D'aller au souk", "De prendre un taxi"], "reponse": 0},
+      {"id": "ar12.l2", "type": "qcm", "question": "À quelle heure ?", "options": ["4 heures de l'après-midi", "4 heures du matin", "6 heures du soir"], "reponse": 0},
+      {"id": "ar12.l3", "type": "qcm", "question": "Qu'y aura-t-il dans le majlis ?", "options": ["Du café et des dattes", "Du poisson", "Du thé seulement"], "reponse": 0},
+      {"id": "ar12.l4", "type": "qcm", "question": "Où est la maison ?", "options": ["Près du souk", "Près de l'aéroport", "Loin de tout"], "reponse": 0}
+    ]
+  },
+  "repetition": ["ar.vocab.beit.0001", "ar.vocab.beit.0005", "ar.vocab.beit.0006", "ar.vocab.beit.0010", "ar.vocab.beit.0012", "ar.vocab.beit.0013"],
+  "grammaire": [
+    {
+      "titre": "L'impératif : homme / femme",
+      "explication": "Pour donner une consigne, on utilise l'impératif. À une femme, on ajoute « -i » à la fin : ijlis → ijlisi, udkhul → udkhli, ta3aal → ta3aali.",
+      "exemples": [
+        {"cible": "ijlis / ijlisi", "ecriture": "اجلس / اجلسي", "fr": "assieds-toi (homme / femme)"},
+        {"cible": "udkhul / udkhli", "ecriture": "ادخل / ادخلي", "fr": "entre (homme / femme)"},
+        {"cible": "ta3aal / ta3aali", "ecriture": "تعال / تعالي", "fr": "viens (homme / femme)"}
+      ]
+    },
+    {
+      "titre": "« fi » = dans",
+      "explication": "« fi » veut aussi dire « dans » ou « à ». Devant « il- », on le colle : fi + il-majlis → fil-majlis.",
+      "exemples": [
+        {"cible": "fil-majlis", "ecriture": "في المجلس", "fr": "dans le majlis"},
+        {"cible": "fil-beit", "ecriture": "في البيت", "fr": "à la maison"},
+        {"cible": "fil-matbakh", "ecriture": "في المطبخ", "fr": "dans la cuisine"}
+      ]
+    },
+    {
+      "titre": "« 3ala » pour la position",
+      "explication": "« 3ala » veut dire « sur » ou « à ». Avec yameen et yasaar, il indique le côté.",
+      "exemples": [
+        {"cible": "3ala il-yameen", "ecriture": "على اليمين", "fr": "à droite"},
+        {"cible": "3ala il-yasaar", "ecriture": "على اليسار", "fr": "à gauche"},
+        {"cible": "hnaak 3ala il-yameen", "ecriture": "هناك على اليمين", "fr": "là-bas, à droite"}
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "Tu es invitée chez une amie. Choisis à chaque fois la bonne réponse, sans aide.",
+    "etapes": [
+      {
+        "id": "ar12.m1",
+        "type": "qcm",
+        "ecoute": {
+          "cible": "ahlan wa sahlan! udkhli",
+          "ecriture": "اهلا وسهلا! ادخلي"
+        },
+        "question": "Tu arrives chez une amie. Que dis-tu ?",
+        "options": [
+          {"cible": "shukran. il-beit 7ilw!", "ecriture": "شكراً. البيت حلو!"},
+          {"cible": "il-7isaab, law sama7t", "ecriture": "الحساب، لو سمحت"},
+          {"cible": "waggif hna", "ecriture": "وقف هنا"}
+        ],
+        "reponse": 0
+      },
+      {"id": "ar12.m2", "type": "qcm", "ecoute": {"cible": "ijlisi fil-majlis", "ecriture": "اجلسي في المجلس"}, "question": "Que fais-tu ?", "options": ["Tu t'assois dans le majlis", "Tu pars", "Tu paies"], "reponse": 0},
+      {"id": "ar12.m3", "type": "qcm", "question": "Tu cherches les toilettes. Que demandes-tu ?", "options": [{"cible": "wein il-7ammaam, law sama7ti?", "ecriture": "وين الحمام، لو سمحتي؟"}, {"cible": "bikam il-7ammaam?", "ecriture": "بكم الحمام؟"}, {"cible": "ila wein?", "ecriture": "الى وين؟"}], "reponse": 0},
+      {"id": "ar12.m4", "type": "qcm", "ecoute": {"cible": "hnaak, 3ala il-yameen", "ecriture": "هناك، على اليمين"}, "question": "Où sont-elles ?", "options": ["Là-bas, à droite", "Ici, à gauche", "Tout droit"], "reponse": 0},
+      {"id": "ar12.m5", "type": "qcm", "question": "Tu veux la remercier pour tout. Que dis-tu ?", "options": [{"cible": "shukran 3ala kil shay", "ecriture": "شكراً على كل شي"}, {"cible": "ma3 il-asaf", "ecriture": "مع الاسف"}, {"cible": "shu ya3ni?", "ecriture": "شو يعني؟"}], "reponse": 0}
+    ]
+  }
+}
