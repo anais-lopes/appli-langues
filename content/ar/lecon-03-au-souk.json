@@ -1,0 +1,160 @@
+{
+  "type": "lecon",
+  "leconId": "ar.lecon.03",
+  "langue": "ar",
+  "numero": 3,
+  "titre": "Au souk",
+  "resume": "Compter jusqu'à dix, demander un prix, marchander poliment.",
+  "niveau": "A0",
+  "version": 1,
+  "emoji": "🛍️",
+  "situation": {
+    "contexte": "Sara visite le souk d'Abou Dhabi. Elle veut acheter des dattes : elle demande le prix, trouve que c'est un peu cher et négocie avec le vendeur.",
+    "objectif": "Savoir compter jusqu'à dix, comprendre les dizaines et les prix, et marchander poliment."
+  },
+  "personnages": [
+    {"id": "rashid", "nom": "Rashid (vendeur)", "emoji": "👨"},
+    {"id": "sara", "nom": "Sara", "emoji": "👩"}
+  ],
+  "dialogue": [
+    {"id": "d01", "personnage": "rashid", "cible": "ya hala! tfaddali", "ecriture": "يا هلا! تفضلي", "fr": "Bienvenue ! Je t'en prie (entre)."},
+    {"id": "d02", "personnage": "sara", "cible": "marhaba. bikam il-keelo?", "ecriture": "مرحبا. بكم الكيلو؟", "fr": "Bonjour. C'est combien le kilo ?"},
+    {"id": "d03", "personnage": "rashid", "cible": "il-keelo khamseen dirham", "ecriture": "الكيلو خمسين درهم", "fr": "Le kilo coûte cinquante dirhams."},
+    {"id": "d04", "personnage": "sara", "cible": "ghaali shwayy!", "ecriture": "غالي شوي!", "fr": "C'est un peu cher !"},
+    {"id": "d05", "personnage": "rashid", "cible": "yalla, arba3een dirham bas", "ecriture": "يلا، اربعين درهم بس", "fr": "D'accord, quarante dirhams seulement."},
+    {"id": "d06", "personnage": "sara", "cible": "tamaam. abi keelo w nuss", "ecriture": "تمام. ابي كيلو ونص", "fr": "D'accord. Je voudrais un kilo et demi."},
+    {"id": "d07", "personnage": "rashid", "cible": "keelo w nuss, sitteen dirham", "ecriture": "كيلو ونص، ستين درهم", "fr": "Un kilo et demi : soixante dirhams."},
+    {"id": "d08", "personnage": "sara", "cible": "tfaddal. shukran", "ecriture": "تفضل. شكراً", "fr": "Voilà. Merci."},
+    {"id": "d09", "personnage": "rashid", "cible": "il-3afw. ma3 as-salaama", "ecriture": "العفو. مع السلامة", "fr": "De rien. Au revoir."}
+  ],
+  "expressions": [
+    {"id": "ar.vocab.souk.0001", "cible": "is-souk", "ecriture": "السوق", "fr": "le souk, le marché", "note": "Le « l » de « il- » se prononce « s » devant la lettre س : on dit is-souk, pas il-souk."},
+    {"id": "ar.vocab.souk.0002", "cible": "bikam il-keelo?", "ecriture": "بكم الكيلو؟", "fr": "c'est combien le kilo ?"},
+    {"id": "ar.vocab.souk.0003", "cible": "keelo", "ecriture": "كيلو", "fr": "kilo"},
+    {"id": "ar.vocab.souk.0004", "cible": "tamr", "ecriture": "تمر", "fr": "dattes", "note": "Les dattes sont un symbole d'hospitalité dans le Golfe."},
+    {"id": "ar.vocab.souk.0005", "cible": "ghaali", "ecriture": "غالي", "fr": "cher (prix élevé)", "exemple": {"cible": "ghaali shwayy!", "ecriture": "غالي شوي!", "fr": "C'est un peu cher !"}},
+    {"id": "ar.vocab.souk.0006", "cible": "shwayy", "ecriture": "شوي", "fr": "un peu", "note": "En arabe standard : « qaliilan »."},
+    {"id": "ar.vocab.souk.0007", "cible": "nuss", "ecriture": "نص", "fr": "demi, moitié", "exemple": {"cible": "keelo w nuss", "ecriture": "كيلو ونص", "fr": "Un kilo et demi."}},
+    {"id": "ar.vocab.souk.0008", "cible": "yalla", "ecriture": "يلا", "fr": "allez ! d'accord !", "note": "Sert à encourager, à accepter ou à presser quelqu'un."},
+    {"id": "ar.vocab.souk.0009", "cible": "tamaam", "ecriture": "تمام", "fr": "d'accord, parfait"},
+    {"id": "ar.vocab.souk.0010", "cible": "bas", "ecriture": "بس", "fr": "seulement ; ça suffit", "exemple": {"cible": "arba3een dirham bas", "ecriture": "اربعين درهم بس", "fr": "Quarante dirhams seulement."}},
+    {"id": "ar.vocab.souk.0011", "cible": "waahid", "ecriture": "واحد", "fr": "un (1)"},
+    {"id": "ar.vocab.souk.0012", "cible": "ithneen", "ecriture": "اثنين", "fr": "deux (2)"},
+    {"id": "ar.vocab.souk.0013", "cible": "thalaatha", "ecriture": "ثلاثة", "fr": "trois (3)"},
+    {"id": "ar.vocab.souk.0014", "cible": "arba3a", "ecriture": "اربعة", "fr": "quatre (4)"},
+    {"id": "ar.vocab.souk.0015", "cible": "khamsa", "ecriture": "خمسة", "fr": "cinq (5)"},
+    {"id": "ar.vocab.souk.0016", "cible": "sitta", "ecriture": "ستة", "fr": "six (6)"},
+    {"id": "ar.vocab.souk.0017", "cible": "sab3a", "ecriture": "سبعة", "fr": "sept (7)"},
+    {"id": "ar.vocab.souk.0018", "cible": "thamaanya", "ecriture": "ثمانية", "fr": "huit (8)"},
+    {"id": "ar.vocab.souk.0019", "cible": "tis3a", "ecriture": "تسعة", "fr": "neuf (9)"},
+    {"id": "ar.vocab.souk.0020", "cible": "3ashra", "ecriture": "عشرة", "fr": "dix (10)"},
+    {"id": "ar.vocab.souk.0021", "cible": "arba3een", "ecriture": "اربعين", "fr": "quarante (40)"},
+    {"id": "ar.vocab.souk.0022", "cible": "khamseen", "ecriture": "خمسين", "fr": "cinquante (50)"},
+    {"id": "ar.vocab.souk.0023", "cible": "sitteen", "ecriture": "ستين", "fr": "soixante (60)"},
+    {"id": "ar.vocab.souk.0024", "cible": "miyya", "ecriture": "مية", "fr": "cent (100)", "note": "En arabe standard : « mi'a » (مئة)."}
+  ],
+  "comprehension": [
+    {"id": "ar03.q1", "type": "qcm", "ecoute": {"cible": "bikam il-keelo?", "ecriture": "بكم الكيلو؟"}, "question": "Que demande Sara ?", "options": ["Le prix du kilo", "Le poids du sac", "L'heure"], "reponse": 0},
+    {"id": "ar03.q2", "type": "qcm", "question": "Quel est le premier prix annoncé pour un kilo ?", "options": ["50 dirhams", "40 dirhams", "60 dirhams"], "reponse": 0, "explication": "Rashid dit « khamseen dirham » : cinquante dirhams."},
+    {"id": "ar03.q3", "type": "qcm", "ecoute": {"cible": "ghaali shwayy!", "ecriture": "غالي شوي!"}, "question": "Que dit Sara ?", "options": ["C'est un peu cher", "C'est parfait", "C'est gratuit"], "reponse": 0},
+    {"id": "ar03.q4", "type": "qcm", "question": "Combien Sara paie-t-elle en tout ?", "options": ["60 dirhams", "40 dirhams", "50 dirhams"], "reponse": 0, "explication": "Un kilo et demi à 40 dirhams le kilo : 60 dirhams (« sitteen »)."},
+    {"id": "ar03.q5", "type": "qcm", "question": "Que signifie « nuss » ?", "options": ["Demi", "Deux", "Cent"], "reponse": 0},
+    {"id": "ar03.q6", "type": "ordre", "fr": "Je voudrais un kilo et demi.", "phrase": {"cible": "abi keelo w nuss", "ecriture": "ابي كيلو ونص"}},
+    {
+      "id": "ar03.q7",
+      "type": "association",
+      "paires": [
+        {"gauche": {"cible": "waahid", "ecriture": "واحد"}, "droite": "Un"},
+        {"gauche": {"cible": "ithneen", "ecriture": "اثنين"}, "droite": "Deux"},
+        {"gauche": {"cible": "khamsa", "ecriture": "خمسة"}, "droite": "Cinq"},
+        {"gauche": {"cible": "sab3a", "ecriture": "سبعة"}, "droite": "Sept"},
+        {"gauche": {"cible": "3ashra", "ecriture": "عشرة"}, "droite": "Dix"}
+      ]
+    }
+  ],
+  "lecture": {
+    "titre": "Un message de Sara",
+    "texte": [
+      {"cible": "ana fi is-souk.", "ecriture": "انا في السوق.", "fr": "Je suis au souk."},
+      {"cible": "abi tamr.", "ecriture": "ابي تمر.", "fr": "Je veux des dattes."},
+      {"cible": "il-keelo khamseen dirham. ghaali shwayy!", "ecriture": "الكيلو خمسين درهم. غالي شوي!", "fr": "Le kilo coûte cinquante dirhams. C'est un peu cher !"},
+      {"cible": "Rashid: yalla, arba3een dirham bas.", "ecriture": "راشد: يلا، اربعين درهم بس.", "fr": "Rashid : d'accord, quarante dirhams seulement."},
+      {"cible": "abi keelo w nuss.", "ecriture": "ابي كيلو ونص.", "fr": "Je veux un kilo et demi."},
+      {"cible": "sitteen dirham. tamaam!", "ecriture": "ستين درهم. تمام!", "fr": "Soixante dirhams. Parfait !"}
+    ],
+    "questions": [
+      {"id": "ar03.l1", "type": "qcm", "question": "Où est Sara ?", "options": ["Au souk", "Au café", "À l'hôtel"], "reponse": 0},
+      {"id": "ar03.l2", "type": "qcm", "question": "Que veut-elle acheter ?", "options": ["Des dattes", "Du café", "Du thé"], "reponse": 0},
+      {"id": "ar03.l3", "type": "qcm", "question": "Quel prix par kilo le vendeur accepte-t-il finalement ?", "options": ["40 dirhams", "50 dirhams", "60 dirhams"], "reponse": 0},
+      {"id": "ar03.l4", "type": "qcm", "question": "Combien Sara paie-t-elle en tout ?", "options": ["60 dirhams", "40 dirhams", "100 dirhams"], "reponse": 0}
+    ]
+  },
+  "repetition": ["ar.vocab.souk.0002", "ar.vocab.souk.0005", "ar.vocab.souk.0006", "ar.vocab.souk.0007", "ar.vocab.souk.0009", "ar.vocab.souk.0022"],
+  "grammaire": [
+    {
+      "titre": "Compter de 1 à 10",
+      "explication": "Voici les nombres de 1 à 10 : waahid (1), ithneen (2), thalaatha (3), arba3a (4), khamsa (5), sitta (6), sab3a (7), thamaanya (8), tis3a (9), 3ashra (10). Après un nombre, on dit simplement « dirham ».",
+      "exemples": [
+        {"cible": "khamsa dirham", "ecriture": "خمسة درهم", "fr": "5 dirhams"},
+        {"cible": "sab3a dirham", "ecriture": "سبعة درهم", "fr": "7 dirhams"},
+        {"cible": "3ashra dirham", "ecriture": "عشرة درهم", "fr": "10 dirhams"}
+      ]
+    },
+    {
+      "titre": "Les dizaines : la finale « -een »",
+      "explication": "Pour 20, 30, 40…, on ajoute « -een » : 3ishreen (20), arba3een (40), khamseen (50), sitteen (60). Et « miyya » veut dire 100.",
+      "exemples": [
+        {"cible": "3ishreen dirham", "ecriture": "عشرين درهم", "fr": "20 dirhams"},
+        {"cible": "khamseen dirham", "ecriture": "خمسين درهم", "fr": "50 dirhams"},
+        {"cible": "miyya dirham", "ecriture": "مية درهم", "fr": "100 dirhams"}
+      ]
+    },
+    {
+      "titre": "« w » = et",
+      "explication": "Pour dire « et », on colle « w » au mot suivant. Même chose pour les nombres composés : miyya w khamseen = 150.",
+      "exemples": [
+        {"cible": "keelo w nuss", "ecriture": "كيلو ونص", "fr": "un kilo et demi"},
+        {"cible": "miyya w khamseen", "ecriture": "مية وخمسين", "fr": "150"},
+        {"cible": "gahwa w maay", "ecriture": "قهوة وماي", "fr": "du café et de l'eau"}
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "Tu es au souk d'Abou Dhabi et tu veux acheter des dattes. Choisis à chaque fois la bonne réponse, sans aide.",
+    "etapes": [
+      {
+        "id": "ar03.m1",
+        "type": "qcm",
+        "ecoute": {
+          "cible": "ya hala! tfaddali",
+          "ecriture": "يا هلا! تفضلي"
+        },
+        "question": "Le vendeur t'accueille. Tu veux connaître le prix du kilo : que dis-tu ?",
+        "options": [
+          {"cible": "bikam il-keelo?", "ecriture": "بكم الكيلو؟"},
+          {"cible": "shukran", "ecriture": "شكراً"},
+          {"cible": "ma3 as-salaama", "ecriture": "مع السلامة"}
+        ],
+        "reponse": 0
+      },
+      {"id": "ar03.m2", "type": "qcm", "ecoute": {"cible": "il-keelo khamseen dirham", "ecriture": "الكيلو خمسين درهم"}, "question": "Que comprends-tu ?", "options": ["Le kilo coûte 50 dirhams", "Le kilo coûte 40 dirhams", "Il n'y a plus de dattes"], "reponse": 0},
+      {"id": "ar03.m3", "type": "qcm", "question": "C'est trop cher pour toi. Que dis-tu ?", "options": [{"cible": "ghaali shwayy!", "ecriture": "غالي شوي!"}, {"cible": "tamaam", "ecriture": "تمام"}, {"cible": "shukran", "ecriture": "شكراً"}], "reponse": 0},
+      {
+        "id": "ar03.m4",
+        "type": "qcm",
+        "ecoute": {
+          "cible": "arba3een dirham bas",
+          "ecriture": "اربعين درهم بس"
+        },
+        "question": "Le vendeur baisse son prix. Tu es d'accord et tu veux un kilo et demi. Que dis-tu ?",
+        "options": [
+          {"cible": "tamaam. abi keelo w nuss", "ecriture": "تمام. ابي كيلو ونص"},
+          {"cible": "ghaali shwayy", "ecriture": "غالي شوي"},
+          {"cible": "bikam il-keelo?", "ecriture": "بكم الكيلو؟"}
+        ],
+        "reponse": 0
+      },
+      {"id": "ar03.m5", "type": "qcm", "ecoute": {"cible": "sitteen dirham", "ecriture": "ستين درهم"}, "question": "Combien dois-tu payer ?", "options": ["60 dirhams", "6 dirhams", "100 dirhams"], "reponse": 0}
+    ]
+  }
+}
