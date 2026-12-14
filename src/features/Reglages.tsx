@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { db } from '../db/db';
 import { exportBackup, importBackup, parseBackup } from '../db/backup';
+import { useTheme, type Theme } from '../theme';
 import { driveConfigure, etatSynchro, synchroniser } from '../sync/googleDrive';
 
 function ilYA(ms: number): string {
@@ -12,7 +13,14 @@ function ilYA(ms: number): string {
   return rtf.format(-Math.round(s / 86400), 'day');
 }
 
+const THEMES: { code: Theme; nom: string }[] = [
+  { code: 'clair', nom: 'Clair' },
+  { code: 'sombre', nom: 'Sombre' },
+  { code: 'auto', nom: 'Auto' },
+];
+
 export function Reglages() {
+  const { theme, definir } = useTheme();
   const [message, setMessage] = useState<{ texte: string; erreur: boolean } | null>(null);
   const [enCours, setEnCours] = useState(false);
   const [etat, setEtat] = useState(etatSynchro());
@@ -78,6 +86,15 @@ export function Reglages() {
 
   return (
     <>
+      <h2>Apparence</h2>
+      <div className="segments">
+        {THEMES.map((t) => (
+          <button key={t.code} type="button" aria-pressed={theme === t.code} className={theme === t.code ? 'actif' : ''} onClick={() => definir(t.code)}>
+            {t.nom}
+          </button>
+        ))}
+      </div>
+
       <h2>Sauvegarde</h2>
 
       <section className="carte-ui">
@@ -96,7 +113,7 @@ export function Reglages() {
               le mot de passe.
             </p>
 
-            <div className="carte-ui" style={{ background: '#faf8ff', boxShadow: 'none' }}>
+            <div className="carte-ui" style={{ background: 'var(--surface-2)', boxShadow: 'none' }}>
               <div><strong>Dernière synchronisation</strong></div>
               {etat ? (
                 <>
