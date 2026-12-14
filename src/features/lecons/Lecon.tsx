@@ -5,6 +5,7 @@ import type { Lecon as LeconT } from '../../content/lecon';
 import { activitesDe, idProgress, validerActivite, type CleActivite } from '../../progression';
 import { Dialogue, Expressions, Grammaire, Repetition } from './Activites';
 import { Exercices } from './Exercices';
+import { Lecture } from './Lecture';
 
 interface Props {
   lecon: LeconT;
@@ -51,6 +52,9 @@ export function Lecon({ lecon, onSegment, segmentId }: Props) {
             segmentId={segmentId}
             onTermine={fin}
           />
+        )}
+        {cle === 'lecture' && lecon.lecture && (
+          <Lecture lecon={lecon} lecture={lecon.lecture} segmentId={segmentId} onTermine={fin} />
         )}
         {cle === 'situation' && lecon.miseEnSituation && (
           <>
