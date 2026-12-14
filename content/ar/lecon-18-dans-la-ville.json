@@ -1,0 +1,138 @@
+{
+  "type": "lecon",
+  "leconId": "ar.lecon.18",
+  "langue": "ar",
+  "numero": 18,
+  "titre": "Dans la ville",
+  "resume": "Demander son chemin avec des repères : feu, rond-point, mosquée, banque.",
+  "niveau": "A0",
+  "version": 1,
+  "emoji": "🏙️",
+  "situation": {
+    "contexte": "Sara cherche une banque en ville. Un passant lui indique le chemin avec des repères (après le feu, devant la mosquée) et lui dit combien de minutes il faut à pied.",
+    "objectif": "Savoir demander et comprendre un itinéraire avec des repères, et dire devant, derrière et à côté."
+  },
+  "personnages": [
+    {"id": "ali", "nom": "Ali (passant)", "emoji": "👨"},
+    {"id": "sara", "nom": "Sara", "emoji": "👩"}
+  ],
+  "dialogue": [
+    {"id": "d01", "personnage": "sara", "cible": "law sama7t, wein il-bank?", "ecriture": "لو سمحت، وين البنك؟", "fr": "Excusez-moi, où est la banque ?"},
+    {"id": "d02", "personnage": "ali", "cible": "il-bank hnaak, ba3d il-ishaara", "ecriture": "البنك هناك، بعد الاشارة", "fr": "La banque est là-bas, après le feu."},
+    {"id": "d03", "personnage": "sara", "cible": "3ala il-yameen?", "ecriture": "على اليمين؟", "fr": "À droite ?"},
+    {"id": "d04", "personnage": "ali", "cible": "la, 3ala il-yasaar. gudaam il-masjid", "ecriture": "لا، على اليسار. قدام المسجد", "fr": "Non, à gauche. Devant la mosquée."},
+    {"id": "d05", "personnage": "sara", "cible": "agdar arooh 3ala rijli?", "ecriture": "اقدر اروح على رجلي؟", "fr": "Je peux y aller à pied ?"},
+    {"id": "d06", "personnage": "ali", "cible": "na3am, khamsa dagaayig bas", "ecriture": "نعم، خمسة دقايق بس", "fr": "Oui, cinq minutes seulement."},
+    {"id": "d07", "personnage": "sara", "cible": "shukran jiddan", "ecriture": "شكراً جداً", "fr": "Merci beaucoup."},
+    {"id": "d08", "personnage": "ali", "cible": "il-3afw. ya hala", "ecriture": "العفو. يا هلا", "fr": "De rien. Avec plaisir."}
+  ],
+  "expressions": [
+    {"id": "ar.vocab.madeena.0001", "cible": "il-madeena", "ecriture": "المدينة", "fr": "la ville"},
+    {"id": "ar.vocab.madeena.0002", "cible": "ish-shaari3", "ecriture": "الشارع", "fr": "la rue"},
+    {"id": "ar.vocab.madeena.0003", "cible": "il-ishaara", "ecriture": "الاشارة", "fr": "le feu de circulation"},
+    {"id": "ar.vocab.madeena.0004", "cible": "id-dawwaar", "ecriture": "الدوار", "fr": "le rond-point"},
+    {"id": "ar.vocab.madeena.0005", "cible": "il-bank", "ecriture": "البنك", "fr": "la banque"},
+    {"id": "ar.vocab.madeena.0006", "cible": "il-masjid", "ecriture": "المسجد", "fr": "la mosquée"},
+    {"id": "ar.vocab.madeena.0007", "cible": "il-mustashfa", "ecriture": "المستشفى", "fr": "l'hôpital"},
+    {"id": "ar.vocab.madeena.0008", "cible": "gudaam", "ecriture": "قدام", "fr": "devant", "note": "ق se prononce « g » dans le Golfe."},
+    {"id": "ar.vocab.madeena.0009", "cible": "wara", "ecriture": "ورا", "fr": "derrière"},
+    {"id": "ar.vocab.madeena.0010", "cible": "jamb", "ecriture": "جنب", "fr": "à côté de"},
+    {"id": "ar.vocab.madeena.0011", "cible": "3ala rijli", "ecriture": "على رجلي", "fr": "à pied", "note": "À la lettre : « sur mon pied »."},
+    {"id": "ar.vocab.madeena.0012", "cible": "is-sayyaara", "ecriture": "السيارة", "fr": "la voiture"},
+    {"id": "ar.vocab.madeena.0013", "cible": "dagaayig", "ecriture": "دقايق", "fr": "minutes (pluriel)", "exemple": {"cible": "khamsa dagaayig", "ecriture": "خمسة دقايق", "fr": "Cinq minutes."}}
+  ],
+  "comprehension": [
+    {"id": "ar18.q1", "type": "qcm", "question": "Que cherche Sara ?", "options": ["La banque", "L'hôpital", "La mosquée"], "reponse": 0},
+    {"id": "ar18.q2", "type": "qcm", "question": "Où est la banque ?", "options": ["Après le feu, à gauche", "Avant le rond-point, à droite", "Tout droit"], "reponse": 0},
+    {"id": "ar18.q3", "type": "qcm", "question": "Devant quoi est-elle ?", "options": ["La mosquée", "La pharmacie", "L'hôtel"], "reponse": 0},
+    {"id": "ar18.q4", "type": "qcm", "question": "Combien de minutes à pied ?", "options": ["5", "15", "50"], "reponse": 0},
+    {"id": "ar18.q5", "type": "qcm", "ecoute": {"cible": "gudaam", "ecriture": "قدام"}, "question": "Que signifie « gudaam » ?", "options": ["Devant", "Derrière", "À côté de"], "reponse": 0},
+    {"id": "ar18.q6", "type": "ordre", "fr": "La banque est devant la mosquée.", "phrase": {"cible": "il-bank gudaam il-masjid", "ecriture": "البنك قدام المسجد"}},
+    {
+      "id": "ar18.q7",
+      "type": "association",
+      "paires": [
+        {"gauche": {"cible": "gudaam", "ecriture": "قدام"}, "droite": "Devant"},
+        {"gauche": {"cible": "wara", "ecriture": "ورا"}, "droite": "Derrière"},
+        {"gauche": {"cible": "jamb", "ecriture": "جنب"}, "droite": "À côté de"},
+        {"gauche": {"cible": "id-dawwaar", "ecriture": "الدوار"}, "droite": "Rond-point"},
+        {"gauche": {"cible": "il-ishaara", "ecriture": "الاشارة"}, "droite": "Feu"}
+      ]
+    }
+  ],
+  "lecture": {
+    "titre": "L'itinéraire vers l'hôpital",
+    "texte": [
+      {"cible": "il-mustashfa ba3eed shwayy.", "ecriture": "المستشفى بعيد شوي.", "fr": "L'hôpital est un peu loin."},
+      {"cible": "khudh ish-shaari3 dughri.", "ecriture": "خذ الشارع دغري.", "fr": "Prends la rue tout droit."},
+      {"cible": "ba3d id-dawwaar, yameen.", "ecriture": "بعد الدوار، يمين.", "fr": "Après le rond-point, à droite."},
+      {"cible": "il-mustashfa jamb il-masjid.", "ecriture": "المستشفى جنب المسجد.", "fr": "L'hôpital est à côté de la mosquée."},
+      {"cible": "3ishreen dageega bis-sayyaara.", "ecriture": "عشرين دقيقة بالسيارة.", "fr": "Vingt minutes en voiture."}
+    ],
+    "questions": [
+      {"id": "ar18.l1", "type": "qcm", "question": "Où est l'hôpital ?", "options": ["Un peu loin", "Juste en face", "Dans le souk"], "reponse": 0},
+      {"id": "ar18.l2", "type": "qcm", "question": "Que faut-il faire après le rond-point ?", "options": ["Tourner à droite", "Tourner à gauche", "S'arrêter"], "reponse": 0},
+      {"id": "ar18.l3", "type": "qcm", "question": "À côté de quoi est l'hôpital ?", "options": ["La mosquée", "La banque", "Le musée"], "reponse": 0},
+      {"id": "ar18.l4", "type": "qcm", "question": "Combien de temps en voiture ?", "options": ["20 minutes", "2 minutes", "12 minutes"], "reponse": 0}
+    ]
+  },
+  "repetition": ["ar.vocab.madeena.0003", "ar.vocab.madeena.0005", "ar.vocab.madeena.0008", "ar.vocab.madeena.0010", "ar.vocab.madeena.0011", "ar.vocab.madeena.0013"],
+  "grammaire": [
+    {
+      "titre": "gudaam, wara, jamb : devant, derrière, à côté",
+      "explication": "Ces mots se placent avant le lieu, comme des prépositions en français.",
+      "exemples": [
+        {"cible": "il-bank gudaam il-masjid", "ecriture": "البنك قدام المسجد", "fr": "La banque est devant la mosquée."},
+        {"cible": "il-mat3am wara il-funduq", "ecriture": "المطعم ورا الفندق", "fr": "Le restaurant est derrière l'hôtel."},
+        {"cible": "il-mustashfa jamb il-bank", "ecriture": "المستشفى جنب البنك", "fr": "L'hôpital est à côté de la banque."}
+      ]
+    },
+    {
+      "titre": "ba3d et gabl : des repères",
+      "explication": "« ba3d » (après) et « gabl » (avant) servent à situer un lieu par rapport à un repère.",
+      "exemples": [
+        {"cible": "ba3d il-ishaara", "ecriture": "بعد الاشارة", "fr": "après le feu"},
+        {"cible": "gabl id-dawwaar", "ecriture": "قبل الدوار", "fr": "avant le rond-point"},
+        {"cible": "ba3d il-masjid yameen", "ecriture": "بعد المسجد يمين", "fr": "après la mosquée, à droite"}
+      ]
+    },
+    {
+      "titre": "Les minutes : pluriel de 3 à 10",
+      "explication": "De 3 à 10, on dit « dagaayig » (pluriel). À partir de 11, on garde « dageega » (singulier).",
+      "exemples": [
+        {"cible": "khamsa dagaayig", "ecriture": "خمسة دقايق", "fr": "cinq minutes"},
+        {"cible": "3ashra dagaayig", "ecriture": "عشرة دقايق", "fr": "dix minutes"},
+        {"cible": "3ishreen dageega", "ecriture": "عشرين دقيقة", "fr": "vingt minutes"}
+      ]
+    },
+    {
+      "titre": "« bi- » + moyen de transport",
+      "explication": "On colle « bi- » devant le moyen de transport : bis-sayyaara (en voiture), bit-taksi (en taxi). À pied se dit « 3ala rijli ».",
+      "exemples": [
+        {"cible": "bis-sayyaara", "ecriture": "بالسيارة", "fr": "en voiture"},
+        {"cible": "bit-taksi", "ecriture": "بالتاكسي", "fr": "en taxi"},
+        {"cible": "3ala rijli", "ecriture": "على رجلي", "fr": "à pied"}
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "Tu cherches ton chemin en ville. Choisis à chaque fois la bonne réponse, sans aide.",
+    "etapes": [
+      {"id": "ar18.m1", "type": "qcm", "question": "Tu cherches la banque. Que demandes-tu ?", "options": [{"cible": "wein il-bank, law sama7t?", "ecriture": "وين البنك، لو سمحت؟"}, {"cible": "bikam il-bank?", "ecriture": "بكم البنك؟"}, {"cible": "mita il-bank?", "ecriture": "متى البنك؟"}], "reponse": 0},
+      {"id": "ar18.m2", "type": "qcm", "ecoute": {"cible": "ba3d il-ishaara, 3ala il-yasaar", "ecriture": "بعد الاشارة، على اليسار"}, "question": "Que comprends-tu ?", "options": ["Après le feu, à gauche", "Avant le feu, à droite", "Tout droit"], "reponse": 0},
+      {"id": "ar18.m3", "type": "qcm", "question": "Tu veux savoir si tu peux y aller à pied. Que dis-tu ?", "options": [{"cible": "agdar arooh 3ala rijli?", "ecriture": "اقدر اروح على رجلي؟"}, {"cible": "agdar ajarrib?", "ecriture": "اقدر اجرب؟"}, {"cible": "abi a7jiz tawla", "ecriture": "ابي احجز طاولة"}], "reponse": 0},
+      {"id": "ar18.m4", "type": "qcm", "ecoute": {"cible": "khamsa dagaayig bas", "ecriture": "خمسة دقايق بس"}, "question": "Que comprends-tu ?", "options": ["Cinq minutes seulement", "Quinze minutes", "Cinq heures"], "reponse": 0},
+      {
+        "id": "ar18.m5",
+        "type": "qcm",
+        "question": "Tu veux dire que la banque est derrière la mosquée. Que dis-tu ?",
+        "options": [
+          {"cible": "il-bank wara il-masjid", "ecriture": "البنك ورا المسجد"},
+          {"cible": "il-bank gudaam il-masjid", "ecriture": "البنك قدام المسجد"},
+          {"cible": "il-bank jamb il-masjid", "ecriture": "البنك جنب المسجد"}
+        ],
+        "reponse": 0
+      }
+    ]
+  }
+}

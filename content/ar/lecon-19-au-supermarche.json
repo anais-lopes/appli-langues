@@ -1,0 +1,122 @@
+{
+  "type": "lecon",
+  "leconId": "ar.lecon.19",
+  "langue": "ar",
+  "numero": 19,
+  "titre": "Au supermarché",
+  "resume": "Demander où trouver un produit, nommer des fruits et des aliments, payer.",
+  "niveau": "A0",
+  "version": 1,
+  "emoji": "🛒",
+  "situation": {
+    "contexte": "Sara fait ses courses. Elle demande où est le lait, trouve les fruits, passe à la caisse et paie par carte.",
+    "objectif": "Savoir nommer des produits courants, demander où ils sont et choisir entre espèces et carte."
+  },
+  "personnages": [
+    {"id": "yusuf", "nom": "Youssef (employé)", "emoji": "👨"},
+    {"id": "kaashir", "nom": "Caissier", "emoji": "🧑‍💼"},
+    {"id": "sara", "nom": "Sara", "emoji": "👩"}
+  ],
+  "dialogue": [
+    {"id": "d01", "personnage": "sara", "cible": "law sama7t, wein il-7aleeb?", "ecriture": "لو سمحت، وين الحليب؟", "fr": "Excusez-moi, où est le lait ?"},
+    {"id": "d02", "personnage": "yusuf", "cible": "il-7aleeb hnaak, jamb il-jibn", "ecriture": "الحليب هناك، جنب الجبن", "fr": "Le lait est là-bas, à côté du fromage."},
+    {"id": "d03", "personnage": "sara", "cible": "shukran. wein il-fawaakih?", "ecriture": "شكراً. وين الفواكه؟", "fr": "Merci. Où sont les fruits ?"},
+    {"id": "d04", "personnage": "yusuf", "cible": "gudaam, 3ala il-yameen", "ecriture": "قدام، على اليمين", "fr": "Devant, à droite."},
+    {"id": "d05", "personnage": "sara", "cible": "abi tuffaa7, moz w burtugaal", "ecriture": "ابي تفاح، موز وبرتقال", "fr": "Je voudrais des pommes, des bananes et des oranges."},
+    {"id": "d06", "personnage": "kaashir", "cible": "sab3a w arba3een dirham. kash wala kart?", "ecriture": "سبعة واربعين درهم. كاش ولا كرت؟", "fr": "Quarante-sept dirhams. Espèces ou carte ?"},
+    {"id": "d07", "personnage": "sara", "cible": "kart, law sama7t", "ecriture": "كرت، لو سمحت", "fr": "Carte, s'il vous plaît."},
+    {"id": "d08", "personnage": "kaashir", "cible": "tfaddali il-kees. shukran", "ecriture": "تفضلي الكيس. شكراً", "fr": "Voici le sac. Merci."},
+    {"id": "d09", "personnage": "sara", "cible": "ma3 as-salaama", "ecriture": "مع السلامة", "fr": "Au revoir."}
+  ],
+  "expressions": [
+    {"id": "ar.vocab.bagaala.0001", "cible": "il-bagaala", "ecriture": "البقالة", "fr": "l'épicerie, le petit supermarché", "note": "ق se prononce « g » dans le Golfe."},
+    {"id": "ar.vocab.bagaala.0002", "cible": "il-7aleeb", "ecriture": "الحليب", "fr": "le lait"},
+    {"id": "ar.vocab.bagaala.0003", "cible": "il-jibn", "ecriture": "الجبن", "fr": "le fromage"},
+    {"id": "ar.vocab.bagaala.0004", "cible": "il-3aseer", "ecriture": "العصير", "fr": "le jus"},
+    {"id": "ar.vocab.bagaala.0005", "cible": "il-fawaakih", "ecriture": "الفواكه", "fr": "les fruits"},
+    {"id": "ar.vocab.bagaala.0006", "cible": "tuffaa7", "ecriture": "تفاح", "fr": "pomme(s)"},
+    {"id": "ar.vocab.bagaala.0007", "cible": "moz", "ecriture": "موز", "fr": "banane(s)"},
+    {"id": "ar.vocab.bagaala.0008", "cible": "burtugaal", "ecriture": "برتقال", "fr": "orange(s)"},
+    {"id": "ar.vocab.bagaala.0009", "cible": "il-khudhaar", "ecriture": "الخضار", "fr": "les légumes"},
+    {"id": "ar.vocab.bagaala.0010", "cible": "kees", "ecriture": "كيس", "fr": "sac"},
+    {"id": "ar.vocab.bagaala.0011", "cible": "kash", "ecriture": "كاش", "fr": "espèces (argent liquide)"},
+    {"id": "ar.vocab.bagaala.0012", "cible": "kart", "ecriture": "كرت", "fr": "carte bancaire"},
+    {"id": "ar.vocab.bagaala.0013", "cible": "il-baagi", "ecriture": "الباقي", "fr": "la monnaie, le reste"}
+  ],
+  "comprehension": [
+    {"id": "ar19.q1", "type": "qcm", "question": "Que cherche Sara d'abord ?", "options": ["Du lait", "Du fromage", "Du jus"], "reponse": 0},
+    {"id": "ar19.q2", "type": "qcm", "question": "Où est le lait ?", "options": ["À côté du fromage", "Derrière le café", "Près de l'entrée"], "reponse": 0},
+    {"id": "ar19.q3", "type": "qcm", "question": "Qu'achète-t-elle ?", "options": ["Des pommes, des bananes et des oranges", "Du poisson", "Des légumes"], "reponse": 0},
+    {"id": "ar19.q4", "type": "qcm", "question": "Combien paie-t-elle ?", "options": ["47 dirhams", "74 dirhams", "40 dirhams"], "reponse": 0, "explication": "« sab3a w arba3een » : sept et quarante, donc 47."},
+    {"id": "ar19.q5", "type": "qcm", "ecoute": {"cible": "kart, law sama7t", "ecriture": "كرت، لو سمحت"}, "question": "Comment paie-t-elle ?", "options": ["Par carte", "En espèces", "Elle ne paie pas"], "reponse": 0},
+    {"id": "ar19.q6", "type": "ordre", "fr": "Espèces ou carte ?", "phrase": {"cible": "kash wala kart", "ecriture": "كاش ولا كرت"}},
+    {
+      "id": "ar19.q7",
+      "type": "association",
+      "paires": [
+        {"gauche": {"cible": "il-7aleeb", "ecriture": "الحليب"}, "droite": "Lait"},
+        {"gauche": {"cible": "il-jibn", "ecriture": "الجبن"}, "droite": "Fromage"},
+        {"gauche": {"cible": "tuffaa7", "ecriture": "تفاح"}, "droite": "Pomme"},
+        {"gauche": {"cible": "moz", "ecriture": "موز"}, "droite": "Banane"},
+        {"gauche": {"cible": "burtugaal", "ecriture": "برتقال"}, "droite": "Orange"},
+        {"gauche": {"cible": "il-khudhaar", "ecriture": "الخضار"}, "droite": "Légumes"}
+      ]
+    }
+  ],
+  "lecture": {
+    "titre": "La liste de courses",
+    "texte": [
+      {"cible": "il-7aleeb w il-jibn.", "ecriture": "الحليب والجبن.", "fr": "Le lait et le fromage."},
+      {"cible": "tuffaa7, moz w burtugaal.", "ecriture": "تفاح، موز وبرتقال.", "fr": "Des pommes, des bananes et des oranges."},
+      {"cible": "il-khudhaar wayid.", "ecriture": "الخضار وايد.", "fr": "Beaucoup de légumes."},
+      {"cible": "il-3aseer w il-maay.", "ecriture": "العصير والماي.", "fr": "Le jus et l'eau."},
+      {"cible": "il-7isaab bil-kart.", "ecriture": "الحساب بالكرت.", "fr": "Je paie par carte."}
+    ],
+    "questions": [
+      {"id": "ar19.l1", "type": "qcm", "question": "Quels produits laitiers sont sur la liste ?", "options": ["Le lait et le fromage", "Seulement du lait", "Du yaourt"], "reponse": 0},
+      {"id": "ar19.l2", "type": "qcm", "question": "Quels fruits ?", "options": ["Pommes, bananes, oranges", "Dattes", "Raisins"], "reponse": 0},
+      {"id": "ar19.l3", "type": "qcm", "question": "Quelle quantité de légumes ?", "options": ["Beaucoup", "Un peu", "Aucun"], "reponse": 0},
+      {"id": "ar19.l4", "type": "qcm", "question": "Comment paiera-t-elle ?", "options": ["Par carte", "En espèces", "Par chèque"], "reponse": 0}
+    ]
+  },
+  "repetition": ["ar.vocab.bagaala.0002", "ar.vocab.bagaala.0003", "ar.vocab.bagaala.0005", "ar.vocab.bagaala.0006", "ar.vocab.bagaala.0011", "ar.vocab.bagaala.0012"],
+  "grammaire": [
+    {
+      "titre": "« wala » : ou",
+      "explication": "Dans une question, « wala » veut dire « ou » : kash wala kart ? (espèces ou carte ?). On l'a déjà vu dans « gahwa wala shaay ? ».",
+      "exemples": [
+        {"cible": "kash wala kart?", "ecriture": "كاش ولا كرت؟", "fr": "Espèces ou carte ?"},
+        {"cible": "gahwa wala shaay?", "ecriture": "قهوة ولا شاي؟", "fr": "Café ou thé ?"},
+        {"cible": "il-yoom wala bukra?", "ecriture": "اليوم ولا بكرة؟", "fr": "Aujourd'hui ou demain ?"}
+      ]
+    },
+    {
+      "titre": "« bil- » : par, avec",
+      "explication": "« bi- » + « il- » donne « bil- » : bil-kart (par carte), bil-kash (en espèces), bil-3arabi (en arabe).",
+      "exemples": [
+        {"cible": "bil-kart", "ecriture": "بالكرت", "fr": "par carte"},
+        {"cible": "bil-kash", "ecriture": "بالكاش", "fr": "en espèces"},
+        {"cible": "bil-3arabi", "ecriture": "بالعربي", "fr": "en arabe"}
+      ]
+    },
+    {
+      "titre": "Fruits et légumes : mots collectifs",
+      "explication": "« tuffaa7 » veut dire « une pomme » ou « des pommes » : on ne met pas de pluriel. Pour la quantité, on utilise « keelo » ou un nombre.",
+      "exemples": [
+        {"cible": "abi tuffaa7", "ecriture": "ابي تفاح", "fr": "Je veux des pommes."},
+        {"cible": "keelo tuffaa7", "ecriture": "كيلو تفاح", "fr": "un kilo de pommes"},
+        {"cible": "ithneen keelo moz", "ecriture": "اثنين كيلو موز", "fr": "deux kilos de bananes"}
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "Tu fais tes courses au supermarché. Choisis à chaque fois la bonne réponse, sans aide.",
+    "etapes": [
+      {"id": "ar19.m1", "type": "qcm", "question": "Tu cherches le lait. Que demandes-tu ?", "options": [{"cible": "wein il-7aleeb, law sama7t?", "ecriture": "وين الحليب، لو سمحت؟"}, {"cible": "bikam il-funduq?", "ecriture": "بكم الفندق؟"}, {"cible": "wein il-mataar?", "ecriture": "وين المطار؟"}], "reponse": 0},
+      {"id": "ar19.m2", "type": "qcm", "ecoute": {"cible": "il-fawaakih gudaam, 3ala il-yameen", "ecriture": "الفواكه قدام، على اليمين"}, "question": "Où sont les fruits ?", "options": ["Devant, à droite", "Derrière, à gauche", "Tout droit"], "reponse": 0},
+      {"id": "ar19.m3", "type": "qcm", "question": "Tu veux des pommes et des bananes. Que dis-tu ?", "options": [{"cible": "abi tuffaa7 w moz", "ecriture": "ابي تفاح وموز"}, {"cible": "abi 7aleeb w jibn", "ecriture": "ابي حليب وجبن"}, {"cible": "abi tawla", "ecriture": "ابي طاولة"}], "reponse": 0},
+      {"id": "ar19.m4", "type": "qcm", "ecoute": {"cible": "kash wala kart?", "ecriture": "كاش ولا كرت؟"}, "question": "Que demande le caissier ?", "options": ["Espèces ou carte", "L'heure", "Ton nom"], "reponse": 0},
+      {"id": "ar19.m5", "type": "qcm", "question": "Tu paies par carte. Que dis-tu ?", "options": [{"cible": "kart, law sama7t", "ecriture": "كرت، لو سمحت"}, {"cible": "kash, law sama7t", "ecriture": "كاش، لو سمحت"}, {"cible": "la, shukran", "ecriture": "لا، شكراً"}], "reponse": 0}
+    ]
+  }
+}

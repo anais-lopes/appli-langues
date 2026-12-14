@@ -1,0 +1,135 @@
+{
+  "type": "lecon",
+  "leconId": "ar.lecon.17",
+  "langue": "ar",
+  "numero": 17,
+  "titre": "Réserver une table",
+  "resume": "Téléphoner à un restaurant : réserver, donner un nombre de personnes, un nom et un numéro.",
+  "niveau": "A0",
+  "version": 1,
+  "emoji": "📞",
+  "situation": {
+    "contexte": "Sara téléphone à un restaurant pour réserver une table pour quatre personnes. Elle donne l'heure, le nom de la réservation et son numéro de portable.",
+    "objectif": "Savoir réserver au téléphone, dire un nombre de personnes, épeler un numéro chiffre par chiffre et donner le nom d'une réservation."
+  },
+  "personnages": [
+    {"id": "hamad", "nom": "Hamad (restaurant)", "emoji": "👨"},
+    {"id": "sara", "nom": "Sara", "emoji": "👩"}
+  ],
+  "dialogue": [
+    {"id": "d01", "personnage": "hamad", "cible": "alo, il-mat3am, tfaddal", "ecriture": "ألو، المطعم، تفضل", "fr": "Allô, le restaurant, je vous écoute."},
+    {"id": "d02", "personnage": "sara", "cible": "marhaba. abi a7jiz tawla, law sama7t", "ecriture": "مرحبا. ابي احجز طاولة، لو سمحت", "fr": "Bonjour. Je voudrais réserver une table, s'il vous plaît."},
+    {"id": "d03", "personnage": "hamad", "cible": "tamaam. il-leila?", "ecriture": "تمام. الليلة؟", "fr": "D'accord. Ce soir ?"},
+    {"id": "d04", "personnage": "sara", "cible": "la, bukra. as-saa3a sab3a il-masaa", "ecriture": "لا، بكرة. الساعة سبعة المساء", "fr": "Non, demain. À sept heures du soir."},
+    {"id": "d05", "personnage": "hamad", "cible": "kam shakhs?", "ecriture": "كم شخص؟", "fr": "Combien de personnes ?"},
+    {"id": "d06", "personnage": "sara", "cible": "arba3a ashkhaas", "ecriture": "اربعة اشخاص", "fr": "Quatre personnes."},
+    {"id": "d07", "personnage": "hamad", "cible": "bi-ism min?", "ecriture": "باسم من؟", "fr": "Au nom de qui ?"},
+    {"id": "d08", "personnage": "sara", "cible": "bi-ism Sara", "ecriture": "باسم سارة", "fr": "Au nom de Sara."},
+    {"id": "d09", "personnage": "hamad", "cible": "raqam il-mobail, law sama7ti?", "ecriture": "رقم الموبايل، لو سمحتي؟", "fr": "Votre numéro de portable, s'il vous plaît ?"},
+    {"id": "d10", "personnage": "sara", "cible": "khamsa sitta sab3a thamaanya", "ecriture": "خمسة ستة سبعة ثمانية", "fr": "Cinq, six, sept, huit."},
+    {"id": "d11", "personnage": "hamad", "cible": "tamaam. ma fi mushkila. bukra as-saa3a sab3a", "ecriture": "تمام. ما في مشكلة. بكرة الساعة سبعة", "fr": "D'accord. Pas de problème. Demain à sept heures."}
+  ],
+  "expressions": [
+    {"id": "ar.vocab.telefon.0001", "cible": "alo", "ecriture": "ألو", "fr": "allô"},
+    {"id": "ar.vocab.telefon.0002", "cible": "il-mat3am", "ecriture": "المطعم", "fr": "le restaurant"},
+    {"id": "ar.vocab.telefon.0003", "cible": "abi a7jiz ...", "ecriture": "ابي احجز ...", "fr": "je voudrais réserver ...", "note": "« a7jiz » = je réserve (même racine que « 7ajz »).", "exemple": {"cible": "abi a7jiz tawla", "ecriture": "ابي احجز طاولة", "fr": "Je voudrais réserver une table."}},
+    {"id": "ar.vocab.telefon.0004", "cible": "tawla", "ecriture": "طاولة", "fr": "table"},
+    {"id": "ar.vocab.telefon.0005", "cible": "shakhs / ashkhaas", "ecriture": "شخص / اشخاص", "fr": "personne / personnes", "note": "De 3 à 10, on emploie « ashkhaas »."},
+    {"id": "ar.vocab.telefon.0006", "cible": "kam shakhs?", "ecriture": "كم شخص؟", "fr": "combien de personnes ?"},
+    {"id": "ar.vocab.telefon.0007", "cible": "il-leila", "ecriture": "الليلة", "fr": "ce soir, cette nuit"},
+    {"id": "ar.vocab.telefon.0008", "cible": "il-mobail", "ecriture": "الموبايل", "fr": "le téléphone portable"},
+    {"id": "ar.vocab.telefon.0009", "cible": "raqam il-mobail", "ecriture": "رقم الموبايل", "fr": "le numéro de portable"},
+    {"id": "ar.vocab.telefon.0010", "cible": "bi-ism min?", "ecriture": "باسم من؟", "fr": "au nom de qui ?"},
+    {"id": "ar.vocab.telefon.0011", "cible": "sifr", "ecriture": "صفر", "fr": "zéro"},
+    {"id": "ar.vocab.telefon.0012", "cible": "mumkin", "ecriture": "ممكن", "fr": "possible ; est-ce que je peux ?", "exemple": {"cible": "mumkin tawla?", "ecriture": "ممكن طاولة؟", "fr": "Une table, c'est possible ?"}}
+  ],
+  "comprehension": [
+    {"id": "ar17.q1", "type": "qcm", "ecoute": {"cible": "abi a7jiz tawla", "ecriture": "ابي احجز طاولة"}, "question": "Que veut Sara ?", "options": ["Réserver une table", "Commander un taxi", "Annuler une réservation"], "reponse": 0},
+    {"id": "ar17.q2", "type": "qcm", "question": "Pour quand réserve-t-elle ?", "options": ["Demain à 19 h", "Ce soir à 19 h", "Après-demain à 19 h"], "reponse": 0},
+    {"id": "ar17.q3", "type": "qcm", "question": "Pour combien de personnes ?", "options": ["4", "2", "7"], "reponse": 0},
+    {"id": "ar17.q4", "type": "qcm", "question": "Que demande l'employé avec « bi-ism min? » ?", "options": ["Le nom de la réservation", "L'âge", "L'adresse"], "reponse": 0},
+    {"id": "ar17.q5", "type": "qcm", "question": "Que signifie « sifr » ?", "options": ["Zéro", "Un", "Dix"], "reponse": 0},
+    {"id": "ar17.q6", "type": "ordre", "fr": "Je voudrais réserver une table.", "phrase": {"cible": "abi a7jiz tawla", "ecriture": "ابي احجز طاولة"}},
+    {
+      "id": "ar17.q7",
+      "type": "association",
+      "paires": [
+        {"gauche": {"cible": "alo", "ecriture": "ألو"}, "droite": "Allô"},
+        {"gauche": {"cible": "tawla", "ecriture": "طاولة"}, "droite": "Table"},
+        {"gauche": {"cible": "il-mat3am", "ecriture": "المطعم"}, "droite": "Restaurant"},
+        {"gauche": {"cible": "shakhs", "ecriture": "شخص"}, "droite": "Personne"},
+        {"gauche": {"cible": "il-mobail", "ecriture": "الموبايل"}, "droite": "Portable"}
+      ]
+    }
+  ],
+  "lecture": {
+    "titre": "La confirmation du restaurant",
+    "texte": [
+      {"cible": "marhaba Sara!", "ecriture": "مرحبا سارة!", "fr": "Bonjour Sara !"},
+      {"cible": "7ajzich tawla li-arba3a ashkhaas.", "ecriture": "حجزج طاولة لاربعة اشخاص.", "fr": "Ta réservation : une table pour quatre personnes."},
+      {"cible": "bukra as-saa3a sab3a il-masaa.", "ecriture": "بكرة الساعة سبعة المساء.", "fr": "Demain à sept heures du soir."},
+      {"cible": "il-mat3am gareeb min il-funduq.", "ecriture": "المطعم قريب من الفندق.", "fr": "Le restaurant est près de l'hôtel."},
+      {"cible": "ahlan wa sahlan!", "ecriture": "اهلا وسهلا!", "fr": "Bienvenue !"}
+    ],
+    "questions": [
+      {"id": "ar17.l1", "type": "qcm", "question": "Pour combien de personnes est la table ?", "options": ["4", "2", "7"], "reponse": 0},
+      {"id": "ar17.l2", "type": "qcm", "question": "Quand est la réservation ?", "options": ["Demain à 19 h", "Ce soir à 19 h", "Demain à 7 h du matin"], "reponse": 0},
+      {"id": "ar17.l3", "type": "qcm", "question": "Où est le restaurant ?", "options": ["Près de l'hôtel", "Près du souk", "Loin de l'hôtel"], "reponse": 0},
+      {"id": "ar17.l4", "type": "qcm", "question": "Que signifie « ahlan wa sahlan » ?", "options": ["Bienvenue", "Au revoir", "Désolé"], "reponse": 0}
+    ]
+  },
+  "repetition": ["ar.vocab.telefon.0003", "ar.vocab.telefon.0004", "ar.vocab.telefon.0005", "ar.vocab.telefon.0006", "ar.vocab.telefon.0010", "ar.vocab.telefon.0012"],
+  "grammaire": [
+    {
+      "titre": "« abi » + verbe",
+      "explication": "Après « abi » (je veux), on peut mettre un nom (abi gahwa) ou un verbe au présent (abi a7jiz, abi arooh).",
+      "exemples": [
+        {"cible": "abi a7jiz tawla", "ecriture": "ابي احجز طاولة", "fr": "Je veux réserver une table."},
+        {"cible": "abi arooh il-mat3am", "ecriture": "ابي اروح المطعم", "fr": "Je veux aller au restaurant."},
+        {"cible": "abi ashrab maay", "ecriture": "ابي اشرب ماي", "fr": "Je veux boire de l'eau."}
+      ]
+    },
+    {
+      "titre": "« kam » + nom au singulier",
+      "explication": "Après « kam » (combien), le nom reste au singulier : kam shakhs ? kam yoom ? En réponse, de 3 à 10 on emploie le pluriel : arba3a ashkhaas, thalaatha ayyaam.",
+      "exemples": [
+        {"cible": "kam shakhs?", "ecriture": "كم شخص؟", "fr": "Combien de personnes ?"},
+        {"cible": "arba3a ashkhaas", "ecriture": "اربعة اشخاص", "fr": "Quatre personnes."},
+        {"cible": "kam yoom?", "ecriture": "كم يوم؟", "fr": "Combien de jours ?"}
+      ]
+    },
+    {
+      "titre": "Dire un numéro de téléphone",
+      "explication": "On dit les chiffres un par un, de sifr (0) à tis3a (9). On marque une courte pause entre les groupes.",
+      "exemples": [
+        {"cible": "khamsa sitta sab3a thamaanya", "ecriture": "خمسة ستة سبعة ثمانية", "fr": "5 6 7 8"},
+        {"cible": "sifr waahid ithneen thalaatha", "ecriture": "صفر واحد اثنين ثلاثة", "fr": "0 1 2 3"},
+        {"cible": "arba3a tis3a sifr khamsa", "ecriture": "اربعة تسعة صفر خمسة", "fr": "4 9 0 5"}
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "Tu appelles un restaurant pour réserver. Choisis à chaque fois la bonne réponse, sans aide.",
+    "etapes": [
+      {
+        "id": "ar17.m1",
+        "type": "qcm",
+        "ecoute": {
+          "cible": "alo, il-mat3am, tfaddal",
+          "ecriture": "ألو، المطعم، تفضل"
+        },
+        "question": "Tu veux réserver une table. Que dis-tu ?",
+        "options": [
+          {"cible": "abi a7jiz tawla, law sama7t", "ecriture": "ابي احجز طاولة، لو سمحت"},
+          {"cible": "abi arooh il-mataar", "ecriture": "ابي اروح المطار"},
+          {"cible": "il-7isaab, law sama7t", "ecriture": "الحساب، لو سمحت"}
+        ],
+        "reponse": 0
+      },
+      {"id": "ar17.m2", "type": "qcm", "ecoute": {"cible": "kam shakhs?", "ecriture": "كم شخص؟"}, "question": "Que demande l'employé ?", "options": ["Combien de personnes", "Quelle heure", "Quel jour"], "reponse": 0},
+      {"id": "ar17.m3", "type": "qcm", "question": "Vous êtes quatre. Que réponds-tu ?", "options": [{"cible": "arba3a ashkhaas", "ecriture": "اربعة اشخاص"}, {"cible": "arba3a dirham", "ecriture": "اربعة درهم"}, {"cible": "arba3a keelo", "ecriture": "اربعة كيلو"}], "reponse": 0},
+      {"id": "ar17.m4", "type": "qcm", "ecoute": {"cible": "bi-ism min?", "ecriture": "باسم من؟"}, "question": "Que demande-t-il ?", "options": ["Le nom de la réservation", "Ton âge", "Ton adresse"], "reponse": 0},
+      {"id": "ar17.m5", "type": "qcm", "question": "Tu donnes le nom Sara. Que dis-tu ?", "options": [{"cible": "bi-ism Sara", "ecriture": "باسم سارة"}, {"cible": "ismi tawla", "ecriture": "اسمي طاولة"}, {"cible": "3indi Sara", "ecriture": "عندي سارة"}], "reponse": 0}
+    ]
+  }
+}
