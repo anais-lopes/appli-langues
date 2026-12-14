@@ -1,0 +1,140 @@
+{
+  "type": "lecon",
+  "leconId": "ar.lecon.05",
+  "langue": "ar",
+  "numero": 5,
+  "titre": "La famille",
+  "resume": "Présenter sa famille, dire « j'ai », poser des questions sur les proches.",
+  "niveau": "A0",
+  "version": 1,
+  "emoji": "👨‍👩‍👧",
+  "situation": {
+    "contexte": "Maryam montre une photo de sa famille à Khalid. Elle présente ses parents et son frère, puis ils se demandent s'ils ont des frères et sœurs.",
+    "objectif": "Savoir nommer les membres de la famille, dire « j'ai » (3indi) et parler du nom de quelqu'un (ismah, ismha)."
+  },
+  "personnages": [
+    {"id": "maryam", "nom": "Maryam", "emoji": "👩"},
+    {"id": "khalid", "nom": "Khalid", "emoji": "👨"}
+  ],
+  "dialogue": [
+    {"id": "d01", "personnage": "maryam", "cible": "hadhi soora 3aaylti", "ecriture": "هذي صورة عائلتي", "fr": "Voici une photo de ma famille."},
+    {"id": "d02", "personnage": "khalid", "cible": "mashaallah! min hadha?", "ecriture": "ما شاء الله! من هذا؟", "fr": "Machallah ! Qui est-ce ?"},
+    {"id": "d03", "personnage": "maryam", "cible": "hadha abuy, w hadhi ummy", "ecriture": "هذا ابوي، وهذي امي", "fr": "Voici mon père, et voici ma mère."},
+    {"id": "d04", "personnage": "khalid", "cible": "w hadha?", "ecriture": "وهذا؟", "fr": "Et lui ?"},
+    {"id": "d05", "personnage": "maryam", "cible": "hadha akhoy. ismah Sultan", "ecriture": "هذا اخوي. اسمه سلطان", "fr": "Voici mon frère. Il s'appelle Sultan."},
+    {"id": "d06", "personnage": "maryam", "cible": "w inta? 3indak ikhwaan?", "ecriture": "وانت؟ عندك اخوان؟", "fr": "Et toi ? Tu as des frères et sœurs ?"},
+    {"id": "d07", "personnage": "khalid", "cible": "3indi ukht bas", "ecriture": "عندي اخت بس", "fr": "J'ai seulement une sœur."},
+    {"id": "d08", "personnage": "maryam", "cible": "mashaallah! shu ismha?", "ecriture": "ما شاء الله! شو اسمها؟", "fr": "Machallah ! Comment elle s'appelle ?"},
+    {"id": "d09", "personnage": "khalid", "cible": "ismha Noura", "ecriture": "اسمها نورة", "fr": "Elle s'appelle Noura."}
+  ],
+  "expressions": [
+    {"id": "ar.vocab.famille.0001", "cible": "3aayila", "ecriture": "عائلة", "fr": "famille", "note": "Ma famille : 3aaylti (عائلتي).", "exemple": {"cible": "hadhi soora 3aaylti", "ecriture": "هذي صورة عائلتي", "fr": "Voici une photo de ma famille."}},
+    {"id": "ar.vocab.famille.0002", "cible": "soora", "ecriture": "صورة", "fr": "photo, image"},
+    {"id": "ar.vocab.famille.0003", "cible": "hadha", "ecriture": "هذا", "fr": "voici, celui-ci (masculin)"},
+    {"id": "ar.vocab.famille.0004", "cible": "hadhi", "ecriture": "هذي", "fr": "voici, celle-ci (féminin)", "note": "En arabe standard : hadhihi (هذه)."},
+    {"id": "ar.vocab.famille.0005", "cible": "abuy", "ecriture": "ابوي", "fr": "mon père", "note": "« abu » = père ; on ajoute « -y » pour « mon »."},
+    {"id": "ar.vocab.famille.0006", "cible": "ummy", "ecriture": "امي", "fr": "ma mère"},
+    {"id": "ar.vocab.famille.0007", "cible": "akhoy", "ecriture": "اخوي", "fr": "mon frère"},
+    {"id": "ar.vocab.famille.0008", "cible": "ukhti", "ecriture": "اختي", "fr": "ma sœur"},
+    {"id": "ar.vocab.famille.0009", "cible": "akh", "ecriture": "اخ", "fr": "un frère"},
+    {"id": "ar.vocab.famille.0010", "cible": "ukht", "ecriture": "اخت", "fr": "une sœur"},
+    {"id": "ar.vocab.famille.0011", "cible": "ikhwaan", "ecriture": "اخوان", "fr": "frères et sœurs", "note": "À la lettre « les frères » ; on l'emploie souvent pour dire « frères et sœurs »."},
+    {"id": "ar.vocab.famille.0012", "cible": "3indi", "ecriture": "عندي", "fr": "j'ai", "note": "À la lettre : « chez moi ».", "exemple": {"cible": "3indi akh", "ecriture": "عندي اخ", "fr": "J'ai un frère."}},
+    {"id": "ar.vocab.famille.0013", "cible": "3indak / 3indich", "ecriture": "عندك / عندج", "fr": "tu as (homme / femme)"},
+    {"id": "ar.vocab.famille.0014", "cible": "ismah / ismha", "ecriture": "اسمه / اسمها", "fr": "son nom (lui / elle)", "exemple": {"cible": "ismha Noura", "ecriture": "اسمها نورة", "fr": "Elle s'appelle Noura."}},
+    {"id": "ar.vocab.famille.0015", "cible": "min hadha?", "ecriture": "من هذا؟", "fr": "qui est-ce ?", "note": "« min » veut dire « qui » ici, mais aussi « de » (ana min dubai)."},
+    {"id": "ar.vocab.famille.0016", "cible": "mashaallah", "ecriture": "ما شاء الله", "fr": "formule d'admiration (bravo, quelle belle…)", "note": "On l'emploie pour admirer quelqu'un ou quelque chose avec bienveillance."},
+    {"id": "ar.vocab.famille.0017", "cible": "walad", "ecriture": "ولد", "fr": "garçon, fils"},
+    {"id": "ar.vocab.famille.0018", "cible": "bint", "ecriture": "بنت", "fr": "fille"}
+  ],
+  "comprehension": [
+    {"id": "ar05.q1", "type": "qcm", "question": "De quoi parle Maryam au début ?", "options": ["D'une photo de sa famille", "De son travail", "De son café"], "reponse": 0},
+    {"id": "ar05.q2", "type": "qcm", "ecoute": {"cible": "hadha abuy", "ecriture": "هذا ابوي"}, "question": "Qui est-ce ?", "options": ["Son père", "Sa mère", "Son frère"], "reponse": 0},
+    {"id": "ar05.q3", "type": "qcm", "question": "Comment s'appelle le frère de Maryam ?", "options": ["Sultan", "Khalid", "Noura"], "reponse": 0},
+    {"id": "ar05.q4", "type": "qcm", "question": "Combien de frères et sœurs Khalid a-t-il ?", "options": ["Une sœur", "Un frère", "Deux sœurs"], "reponse": 0, "explication": "Khalid dit « 3indi ukht bas » : j'ai seulement une sœur."},
+    {"id": "ar05.q5", "type": "qcm", "question": "Que signifie « 3indi » ?", "options": ["J'ai", "Je suis", "Je veux"], "reponse": 0},
+    {"id": "ar05.q6", "type": "ordre", "fr": "J'ai un frère et une sœur.", "phrase": {"cible": "3indi akh w ukht", "ecriture": "عندي اخ واخت"}},
+    {
+      "id": "ar05.q7",
+      "type": "association",
+      "paires": [
+        {"gauche": {"cible": "abuy", "ecriture": "ابوي"}, "droite": "Mon père"},
+        {"gauche": {"cible": "ummy", "ecriture": "امي"}, "droite": "Ma mère"},
+        {"gauche": {"cible": "akhoy", "ecriture": "اخوي"}, "droite": "Mon frère"},
+        {"gauche": {"cible": "ukhti", "ecriture": "اختي"}, "droite": "Ma sœur"},
+        {"gauche": {"cible": "soora", "ecriture": "صورة"}, "droite": "Photo"}
+      ]
+    }
+  ],
+  "lecture": {
+    "titre": "Ma famille",
+    "texte": [
+      {"cible": "ana Maryam. ana min dubai.", "ecriture": "انا مريم. انا من دبي.", "fr": "Je suis Maryam. Je viens de Dubaï."},
+      {"cible": "hadhi 3aaylti.", "ecriture": "هذي عائلتي.", "fr": "Voici ma famille."},
+      {"cible": "abuy w ummy min dubai.", "ecriture": "ابوي وامي من دبي.", "fr": "Mon père et ma mère viennent de Dubaï."},
+      {"cible": "3indi akh w ukht.", "ecriture": "عندي اخ واخت.", "fr": "J'ai un frère et une sœur."},
+      {"cible": "akhoy ismah Sultan.", "ecriture": "اخوي اسمه سلطان.", "fr": "Mon frère s'appelle Sultan."},
+      {"cible": "ukhti ismha Fatima.", "ecriture": "اختي اسمها فاطمة.", "fr": "Ma sœur s'appelle Fatima."}
+    ],
+    "questions": [
+      {"id": "ar05.l1", "type": "qcm", "question": "D'où vient la famille de Maryam ?", "options": ["De Dubaï", "D'Abou Dhabi", "De France"], "reponse": 0},
+      {"id": "ar05.l2", "type": "qcm", "question": "Combien de frères et sœurs Maryam a-t-elle ?", "options": ["Deux : un frère et une sœur", "Un seul frère", "Trois sœurs"], "reponse": 0},
+      {"id": "ar05.l3", "type": "qcm", "question": "Comment s'appelle sa sœur ?", "options": ["Fatima", "Noura", "Sultan"], "reponse": 0},
+      {"id": "ar05.l4", "type": "qcm", "question": "Qui s'appelle Sultan ?", "options": ["Son frère", "Son père", "Son ami"], "reponse": 0}
+    ]
+  },
+  "repetition": ["ar.vocab.famille.0001", "ar.vocab.famille.0003", "ar.vocab.famille.0012", "ar.vocab.famille.0013", "ar.vocab.famille.0014", "ar.vocab.famille.0016"],
+  "grammaire": [
+    {
+      "titre": "hadha / hadhi : voici",
+      "explication": "« hadha » (هذا) s'emploie pour un nom masculin, « hadhi » (هذي) pour un nom féminin. Ils servent à présenter quelqu'un ou quelque chose.",
+      "exemples": [
+        {"cible": "hadha abuy", "ecriture": "هذا ابوي", "fr": "Voici mon père."},
+        {"cible": "hadhi ummy", "ecriture": "هذي امي", "fr": "Voici ma mère."},
+        {"cible": "hadhi soora", "ecriture": "هذي صورة", "fr": "Voici une photo."}
+      ]
+    },
+    {
+      "titre": "Pas de verbe « avoir » : 3indi",
+      "explication": "L'arabe n'a pas de verbe « avoir » : on dit « chez moi ». 3indi = j'ai, 3indak = tu as (à un homme), 3indich = tu as (à une femme).",
+      "exemples": [
+        {"cible": "3indi akh", "ecriture": "عندي اخ", "fr": "J'ai un frère."},
+        {"cible": "3indak ikhwaan?", "ecriture": "عندك اخوان؟", "fr": "Tu as des frères et sœurs ? (à un homme)"},
+        {"cible": "3indich ikhwaan?", "ecriture": "عندج اخوان؟", "fr": "Tu as des frères et sœurs ? (à une femme)"}
+      ]
+    },
+    {
+      "titre": "« mon », « ton », « son » : les finales",
+      "explication": "On colle une finale au nom : -i = mon / ma, -ak = ton (homme), -ich = ton (femme), -ah = son (celui d'un homme), -ha = son (celui d'une femme).",
+      "exemples": [
+        {"cible": "ismi", "ecriture": "اسمي", "fr": "mon nom"},
+        {"cible": "ismah", "ecriture": "اسمه", "fr": "son nom (à lui)"},
+        {"cible": "ismha", "ecriture": "اسمها", "fr": "son nom (à elle)"}
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "Une amie te montre une photo de sa famille. Choisis à chaque fois la bonne réponse, sans aide.",
+    "etapes": [
+      {
+        "id": "ar05.m1",
+        "type": "qcm",
+        "ecoute": {
+          "cible": "hadhi soora 3aaylti",
+          "ecriture": "هذي صورة عائلتي"
+        },
+        "question": "Ton amie te montre une photo de sa famille. Que dis-tu pour réagir ?",
+        "options": [
+          {"cible": "mashaallah! min hadha?", "ecriture": "ما شاء الله! من هذا؟"},
+          {"cible": "ma3 as-salaama", "ecriture": "مع السلامة"},
+          {"cible": "bikam?", "ecriture": "بكم؟"}
+        ],
+        "reponse": 0
+      },
+      {"id": "ar05.m2", "type": "qcm", "ecoute": {"cible": "hadha abuy", "ecriture": "هذا ابوي"}, "question": "Qui est-ce ?", "options": ["Son père", "Son frère", "Sa mère"], "reponse": 0},
+      {"id": "ar05.m3", "type": "qcm", "question": "Tu veux savoir si ton amie (une femme) a des frères et sœurs. Que demandes-tu ?", "options": [{"cible": "3indich ikhwaan?", "ecriture": "عندج اخوان؟"}, {"cible": "3indak ikhwaan?", "ecriture": "عندك اخوان؟"}, {"cible": "shlonich?", "ecriture": "شلونج؟"}], "reponse": 0},
+      {"id": "ar05.m4", "type": "qcm", "question": "Tu as un frère. Comment le dis-tu ?", "options": [{"cible": "3indi akh", "ecriture": "عندي اخ"}, {"cible": "hadha abuy", "ecriture": "هذا ابوي"}, {"cible": "ismi akh", "ecriture": "اسمي اخ"}], "reponse": 0},
+      {"id": "ar05.m5", "type": "qcm", "ecoute": {"cible": "ismha Noura", "ecriture": "اسمها نورة"}, "question": "Que comprends-tu ?", "options": ["Elle s'appelle Noura", "Il s'appelle Noura", "Je m'appelle Noura"], "reponse": 0}
+    ]
+  }
+}

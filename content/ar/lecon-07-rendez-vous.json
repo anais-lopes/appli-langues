@@ -1,0 +1,138 @@
+{
+  "type": "lecon",
+  "leconId": "ar.lecon.07",
+  "langue": "ar",
+  "numero": 7,
+  "titre": "Fixer un rendez-vous",
+  "resume": "Demander l'heure, dire aujourd'hui / demain, proposer un moment.",
+  "niveau": "A0",
+  "version": 1,
+  "emoji": "⏰",
+  "situation": {
+    "contexte": "Khalid propose à Maryam de se voir demain. Elle est occupée : ils cherchent un autre jour et fixent une heure.",
+    "objectif": "Savoir parler du temps (aujourd'hui, demain, le soir…), dire et demander l'heure, accepter ou refuser un rendez-vous poliment."
+  },
+  "personnages": [
+    {"id": "khalid", "nom": "Khalid", "emoji": "👨"},
+    {"id": "maryam", "nom": "Maryam", "emoji": "👩"}
+  ],
+  "dialogue": [
+    {"id": "d01", "personnage": "khalid", "cible": "shlonich, Maryam? 3indich wagt bukra?", "ecriture": "شلونج مريم؟ عندج وقت بكرة؟", "fr": "Comment vas-tu, Maryam ? Tu as du temps demain ?"},
+    {"id": "d02", "personnage": "maryam", "cible": "il-7amdulillah, bikhair. bukra as-saa3a kam?", "ecriture": "الحمد لله، بخير. بكرة الساعة كم؟", "fr": "Ça va bien, Dieu merci. Demain, à quelle heure ?"},
+    {"id": "d03", "personnage": "khalid", "cible": "as-saa3a arba3a ba3d idh-dhuhr", "ecriture": "الساعة اربعة بعد الظهر", "fr": "À quatre heures de l'après-midi."},
+    {"id": "d04", "personnage": "maryam", "cible": "ma3 il-asaf, ana mashghoola bukra", "ecriture": "مع الاسف، انا مشغولة بكرة", "fr": "Malheureusement, je suis occupée demain."},
+    {"id": "d05", "personnage": "maryam", "cible": "w ba3d bukra?", "ecriture": "وبعد بكرة؟", "fr": "Et après-demain ?"},
+    {"id": "d06", "personnage": "khalid", "cible": "ba3d bukra tamaam. as-saa3a arba3a?", "ecriture": "بعد بكرة تمام. الساعة اربعة؟", "fr": "Après-demain, parfait. À quatre heures ?"},
+    {"id": "d07", "personnage": "maryam", "cible": "la, as-saa3a sitta il-masaa", "ecriture": "لا، الساعة ستة المساء", "fr": "Non, à six heures du soir."},
+    {"id": "d08", "personnage": "khalid", "cible": "tamaam. yalla, ma3 as-salaama", "ecriture": "تمام. يلا، مع السلامة", "fr": "D'accord. Allez, au revoir."},
+    {"id": "d09", "personnage": "maryam", "cible": "fi amaan illah", "ecriture": "في امان الله", "fr": "Au revoir (que Dieu te protège)."}
+  ],
+  "expressions": [
+    {"id": "ar.vocab.temps.0001", "cible": "as-saa3a kam?", "ecriture": "الساعة كم؟", "fr": "à quelle heure ?", "note": "On entend aussi « kam as-saa3a ? » pour « quelle heure est-il ? »."},
+    {"id": "ar.vocab.temps.0002", "cible": "as-saa3a ...", "ecriture": "الساعة ...", "fr": "il est ... heure(s) ; à ... heure(s)", "exemple": {"cible": "as-saa3a arba3a", "ecriture": "الساعة اربعة", "fr": "Il est quatre heures. / À quatre heures."}},
+    {"id": "ar.vocab.temps.0003", "cible": "il-yoom", "ecriture": "اليوم", "fr": "aujourd'hui"},
+    {"id": "ar.vocab.temps.0004", "cible": "bukra", "ecriture": "بكرة", "fr": "demain"},
+    {"id": "ar.vocab.temps.0005", "cible": "ba3d bukra", "ecriture": "بعد بكرة", "fr": "après-demain"},
+    {"id": "ar.vocab.temps.0006", "cible": "ams", "ecriture": "امس", "fr": "hier"},
+    {"id": "ar.vocab.temps.0007", "cible": "is-sabaa7", "ecriture": "الصباح", "fr": "le matin"},
+    {"id": "ar.vocab.temps.0008", "cible": "idh-dhuhr", "ecriture": "الظهر", "fr": "midi"},
+    {"id": "ar.vocab.temps.0009", "cible": "ba3d idh-dhuhr", "ecriture": "بعد الظهر", "fr": "l'après-midi (après midi)"},
+    {"id": "ar.vocab.temps.0010", "cible": "il-masaa", "ecriture": "المساء", "fr": "le soir"},
+    {"id": "ar.vocab.temps.0011", "cible": "il-leil", "ecriture": "الليل", "fr": "la nuit"},
+    {"id": "ar.vocab.temps.0012", "cible": "wagt", "ecriture": "وقت", "fr": "temps ; moment", "note": "ق se prononce « g » dans le Golfe : wagt.", "exemple": {"cible": "3indich wagt?", "ecriture": "عندج وقت؟", "fr": "Tu as du temps ? (à une femme)"}},
+    {"id": "ar.vocab.temps.0013", "cible": "mashghool / mashghoola", "ecriture": "مشغول / مشغولة", "fr": "occupé(e) (homme / femme)"},
+    {"id": "ar.vocab.temps.0014", "cible": "ma3 il-asaf", "ecriture": "مع الاسف", "fr": "malheureusement ; désolé"},
+    {"id": "ar.vocab.temps.0015", "cible": "ba3d", "ecriture": "بعد", "fr": "après"},
+    {"id": "ar.vocab.temps.0016", "cible": "gabl", "ecriture": "قبل", "fr": "avant", "exemple": {"cible": "gabl idh-dhuhr", "ecriture": "قبل الظهر", "fr": "Avant midi."}}
+  ],
+  "comprehension": [
+    {"id": "ar07.q1", "type": "qcm", "ecoute": {"cible": "3indich wagt bukra?", "ecriture": "عندج وقت بكرة؟"}, "question": "Que demande Khalid ?", "options": ["Si elle a du temps demain", "L'heure qu'il est", "Où elle habite"], "reponse": 0},
+    {"id": "ar07.q2", "type": "qcm", "question": "Pourquoi Maryam refuse-t-elle pour demain ?", "options": ["Elle est occupée", "Elle est malade", "Elle est en voyage"], "reponse": 0},
+    {"id": "ar07.q3", "type": "qcm", "ecoute": {"cible": "ba3d bukra", "ecriture": "بعد بكرة"}, "question": "Que signifie « ba3d bukra » ?", "options": ["Après-demain", "Demain matin", "Hier"], "reponse": 0},
+    {"id": "ar07.q4", "type": "qcm", "question": "À quelle heure se retrouvent-ils finalement ?", "options": ["À 6 heures du soir", "À 4 heures de l'après-midi", "À 6 heures du matin"], "reponse": 0},
+    {"id": "ar07.q5", "type": "qcm", "question": "Que signifie « ma3 il-asaf » ?", "options": ["Malheureusement", "Merci beaucoup", "Bienvenue"], "reponse": 0},
+    {"id": "ar07.q6", "type": "ordre", "fr": "Tu as du temps demain ?", "phrase": {"cible": "3indich wagt bukra", "ecriture": "عندج وقت بكرة"}},
+    {
+      "id": "ar07.q7",
+      "type": "association",
+      "paires": [
+        {"gauche": {"cible": "il-yoom", "ecriture": "اليوم"}, "droite": "Aujourd'hui"},
+        {"gauche": {"cible": "bukra", "ecriture": "بكرة"}, "droite": "Demain"},
+        {"gauche": {"cible": "ba3d bukra", "ecriture": "بعد بكرة"}, "droite": "Après-demain"},
+        {"gauche": {"cible": "ams", "ecriture": "امس"}, "droite": "Hier"},
+        {"gauche": {"cible": "il-masaa", "ecriture": "المساء"}, "droite": "Le soir"},
+        {"gauche": {"cible": "is-sabaa7", "ecriture": "الصباح"}, "droite": "Le matin"}
+      ]
+    }
+  ],
+  "lecture": {
+    "titre": "Un message de Maryam",
+    "texte": [
+      {"cible": "marhaba Khalid!", "ecriture": "مرحبا خالد!", "fr": "Bonjour Khalid !"},
+      {"cible": "ma3 il-asaf, ana mashghoola bukra.", "ecriture": "مع الاسف، انا مشغولة بكرة.", "fr": "Malheureusement, je suis occupée demain."},
+      {"cible": "ba3d bukra 3indi wagt.", "ecriture": "بعد بكرة عندي وقت.", "fr": "Après-demain, j'ai du temps."},
+      {"cible": "as-saa3a sitta il-masaa tamaam?", "ecriture": "الساعة ستة المساء تمام؟", "fr": "Six heures du soir, ça te va ?"},
+      {"cible": "yalla, ma3 as-salaama!", "ecriture": "يلا، مع السلامة!", "fr": "Allez, au revoir !"}
+    ],
+    "questions": [
+      {"id": "ar07.l1", "type": "qcm", "question": "Quand Maryam est-elle occupée ?", "options": ["Demain", "Après-demain", "Aujourd'hui"], "reponse": 0},
+      {"id": "ar07.l2", "type": "qcm", "question": "Quand a-t-elle du temps ?", "options": ["Après-demain", "Demain matin", "Hier"], "reponse": 0},
+      {"id": "ar07.l3", "type": "qcm", "question": "Quelle heure propose-t-elle ?", "options": ["6 heures du soir", "4 heures de l'après-midi", "6 heures du matin"], "reponse": 0},
+      {"id": "ar07.l4", "type": "qcm", "question": "Qui écrit le message ?", "options": ["Maryam", "Khalid", "Sara"], "reponse": 0}
+    ]
+  },
+  "repetition": ["ar.vocab.temps.0001", "ar.vocab.temps.0004", "ar.vocab.temps.0005", "ar.vocab.temps.0012", "ar.vocab.temps.0013", "ar.vocab.temps.0014"],
+  "grammaire": [
+    {
+      "titre": "Dire l'heure : as-saa3a + nombre",
+      "explication": "Pour dire l'heure, on dit « as-saa3a » (l'heure) suivi du nombre. « kam as-saa3a ? » = quelle heure est-il ? ; « as-saa3a kam ? » = à quelle heure ?",
+      "exemples": [
+        {"cible": "as-saa3a arba3a", "ecriture": "الساعة اربعة", "fr": "Il est quatre heures. / À quatre heures."},
+        {"cible": "as-saa3a sitta", "ecriture": "الساعة ستة", "fr": "Il est six heures. / À six heures."},
+        {"cible": "as-saa3a kam?", "ecriture": "الساعة كم؟", "fr": "À quelle heure ?"}
+      ]
+    },
+    {
+      "titre": "Les moments de la journée",
+      "explication": "On précise le moment après l'heure : is-sabaa7 (le matin), ba3d idh-dhuhr (l'après-midi), il-masaa (le soir), il-leil (la nuit). « ba3d » = après, « gabl » = avant.",
+      "exemples": [
+        {"cible": "as-saa3a sitta il-masaa", "ecriture": "الساعة ستة المساء", "fr": "Six heures du soir."},
+        {"cible": "as-saa3a arba3a ba3d idh-dhuhr", "ecriture": "الساعة اربعة بعد الظهر", "fr": "Quatre heures de l'après-midi."},
+        {"cible": "gabl idh-dhuhr", "ecriture": "قبل الظهر", "fr": "Avant midi."}
+      ]
+    },
+    {
+      "titre": "mashghool / mashghoola",
+      "explication": "Comme ju3aan / ju3aana, l'adjectif prend « -a » quand c'est une femme qui parle d'elle-même.",
+      "exemples": [
+        {"cible": "ana mashghool", "ecriture": "انا مشغول", "fr": "Je suis occupé. (homme)"},
+        {"cible": "ana mashghoola", "ecriture": "انا مشغولة", "fr": "Je suis occupée. (femme)"},
+        {"cible": "ma3 il-asaf", "ecriture": "مع الاسف", "fr": "Malheureusement."}
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "Un ami te propose un rendez-vous. Choisis à chaque fois la bonne réponse, sans aide.",
+    "etapes": [
+      {
+        "id": "ar07.m1",
+        "type": "qcm",
+        "ecoute": {
+          "cible": "3indich wagt bukra?",
+          "ecriture": "عندج وقت بكرة؟"
+        },
+        "question": "Un ami te propose un rendez-vous demain, mais tu es occupée. Que réponds-tu ?",
+        "options": [
+          {"cible": "ma3 il-asaf, ana mashghoola bukra", "ecriture": "مع الاسف، انا مشغولة بكرة"},
+          {"cible": "il-7isaab, law sama7t", "ecriture": "الحساب، لو سمحت"},
+          {"cible": "abi arooh il-funduq", "ecriture": "ابي اروح الفندق"}
+        ],
+        "reponse": 0
+      },
+      {"id": "ar07.m2", "type": "qcm", "question": "Tu proposes après-demain. Que dis-tu ?", "options": [{"cible": "w ba3d bukra?", "ecriture": "وبعد بكرة؟"}, {"cible": "w ams?", "ecriture": "وامس؟"}, {"cible": "w il-leil?", "ecriture": "والليل؟"}], "reponse": 0},
+      {"id": "ar07.m3", "type": "qcm", "ecoute": {"cible": "as-saa3a sitta il-masaa", "ecriture": "الساعة ستة المساء"}, "question": "Quelle heure comprends-tu ?", "options": ["6 heures du soir", "6 heures du matin", "4 heures du soir"], "reponse": 0},
+      {"id": "ar07.m4", "type": "qcm", "question": "Tu veux demander à quelle heure. Que dis-tu ?", "options": [{"cible": "as-saa3a kam?", "ecriture": "الساعة كم؟"}, {"cible": "bikam?", "ecriture": "بكم؟"}, {"cible": "ila wein?", "ecriture": "الى وين؟"}], "reponse": 0},
+      {"id": "ar07.m5", "type": "qcm", "question": "C'est d'accord. Que dis-tu pour conclure ?", "options": [{"cible": "tamaam. yalla, ma3 as-salaama", "ecriture": "تمام. يلا، مع السلامة"}, {"cible": "ma3 il-asaf", "ecriture": "مع الاسف"}, {"cible": "bikam il-keelo?", "ecriture": "بكم الكيلو؟"}], "reponse": 0}
+    ]
+  }
+}

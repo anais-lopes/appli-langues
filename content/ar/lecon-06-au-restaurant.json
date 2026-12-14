@@ -1,0 +1,140 @@
+{
+  "type": "lecon",
+  "leconId": "ar.lecon.06",
+  "langue": "ar",
+  "numero": 6,
+  "titre": "Au restaurant",
+  "resume": "Commander un plat, dire qu'on a faim, demander l'addition.",
+  "niveau": "A0",
+  "version": 1,
+  "emoji": "🍽️",
+  "situation": {
+    "contexte": "Sara a faim. Elle s'installe dans un restaurant d'Abou Dhabi, découvre le menu, commande un machboos au poulet, puis demande l'addition.",
+    "objectif": "Savoir dire que tu as faim ou soif, commander un plat et une boisson, lire un petit menu et demander l'addition."
+  },
+  "personnages": [
+    {"id": "hamad", "nom": "Hamad (serveur)", "emoji": "👨"},
+    {"id": "sara", "nom": "Sara", "emoji": "👩"}
+  ],
+  "dialogue": [
+    {"id": "d01", "personnage": "hamad", "cible": "marhaba, tfaddali. hadha il-menu", "ecriture": "مرحبا، تفضلي. هذا المنيو", "fr": "Bonjour, installe-toi. Voici le menu."},
+    {"id": "d02", "personnage": "sara", "cible": "shukran. ana ju3aana. shu 3indkum?", "ecriture": "شكراً. انا جوعانة. شو عندكم؟", "fr": "Merci. J'ai faim. Qu'est-ce que vous avez ?"},
+    {"id": "d03", "personnage": "hamad", "cible": "3indna machboos dijaaj w machboos la7am", "ecriture": "عندنا مجبوس دجاج ومجبوس لحم", "fr": "Nous avons du machboos au poulet et du machboos à la viande."},
+    {"id": "d04", "personnage": "sara", "cible": "abi machboos dijaaj, law sama7t", "ecriture": "ابي مجبوس دجاج، لو سمحت", "fr": "Je voudrais du machboos au poulet, s'il vous plaît."},
+    {"id": "d05", "personnage": "hamad", "cible": "tamaam. w maay baarid?", "ecriture": "تمام. وماي بارد؟", "fr": "D'accord. Et de l'eau fraîche ?"},
+    {"id": "d06", "personnage": "sara", "cible": "na3am, abi maay baarid w salaata", "ecriture": "نعم، ابي ماي بارد وسلطة", "fr": "Oui, je voudrais de l'eau fraîche et une salade."},
+    {"id": "d07", "personnage": "sara", "cible": "il-akil laziiz!", "ecriture": "الاكل لذيذ!", "fr": "La nourriture est délicieuse !"},
+    {"id": "d08", "personnage": "sara", "cible": "il-7isaab, law sama7t", "ecriture": "الحساب، لو سمحت", "fr": "L'addition, s'il vous plaît."},
+    {"id": "d09", "personnage": "hamad", "cible": "tfaddali. sitteen dirham", "ecriture": "تفضلي. ستين درهم", "fr": "Voilà. Soixante dirhams."},
+    {"id": "d10", "personnage": "sara", "cible": "tfaddal. shukran", "ecriture": "تفضل. شكراً", "fr": "Voilà. Merci."},
+    {"id": "d11", "personnage": "hamad", "cible": "il-3afw. ma3 as-salaama", "ecriture": "العفو. مع السلامة", "fr": "De rien. Au revoir."}
+  ],
+  "expressions": [
+    {"id": "ar.vocab.restaurant.0001", "cible": "il-menu", "ecriture": "المنيو", "fr": "le menu, la carte"},
+    {"id": "ar.vocab.restaurant.0002", "cible": "ju3aan / ju3aana", "ecriture": "جوعان / جوعانة", "fr": "j'ai faim (homme / femme)", "exemple": {"cible": "ana ju3aana", "ecriture": "انا جوعانة", "fr": "J'ai faim. (femme)"}},
+    {"id": "ar.vocab.restaurant.0003", "cible": "3atshaan / 3atshaana", "ecriture": "عطشان / عطشانة", "fr": "j'ai soif (homme / femme)"},
+    {"id": "ar.vocab.restaurant.0004", "cible": "shu 3indkum?", "ecriture": "شو عندكم؟", "fr": "qu'est-ce que vous avez ?"},
+    {"id": "ar.vocab.restaurant.0005", "cible": "3indna", "ecriture": "عندنا", "fr": "nous avons"},
+    {"id": "ar.vocab.restaurant.0006", "cible": "machboos", "ecriture": "مجبوس", "fr": "machboos (riz épicé avec viande)", "note": "Plat emblématique des Émirats. En Arabie saoudite, on dit plutôt « kabsa »."},
+    {"id": "ar.vocab.restaurant.0007", "cible": "dijaaj", "ecriture": "دجاج", "fr": "poulet"},
+    {"id": "ar.vocab.restaurant.0008", "cible": "la7am", "ecriture": "لحم", "fr": "viande"},
+    {"id": "ar.vocab.restaurant.0009", "cible": "samak", "ecriture": "سمك", "fr": "poisson"},
+    {"id": "ar.vocab.restaurant.0010", "cible": "rizz", "ecriture": "رز", "fr": "riz", "note": "En arabe standard : « aruzz »."},
+    {"id": "ar.vocab.restaurant.0011", "cible": "khubz", "ecriture": "خبز", "fr": "pain"},
+    {"id": "ar.vocab.restaurant.0012", "cible": "salaata", "ecriture": "سلطة", "fr": "salade"},
+    {"id": "ar.vocab.restaurant.0013", "cible": "il-akil", "ecriture": "الاكل", "fr": "la nourriture, le repas"},
+    {"id": "ar.vocab.restaurant.0014", "cible": "laziiz", "ecriture": "لذيذ", "fr": "délicieux"},
+    {"id": "ar.vocab.restaurant.0015", "cible": "il-7isaab", "ecriture": "الحساب", "fr": "l'addition, la note"}
+  ],
+  "comprehension": [
+    {"id": "ar06.q1", "type": "qcm", "ecoute": {"cible": "ana ju3aana", "ecriture": "انا جوعانة"}, "question": "Que dit Sara ?", "options": ["J'ai faim", "J'ai soif", "Je suis fatiguée"], "reponse": 0},
+    {"id": "ar06.q2", "type": "qcm", "question": "Que propose le serveur ?", "options": ["Machboos au poulet et à la viande", "Poisson et riz", "Thé et café"], "reponse": 0},
+    {"id": "ar06.q3", "type": "qcm", "question": "Quel plat Sara commande-t-elle ?", "options": ["Machboos au poulet", "Machboos à la viande", "Du poisson"], "reponse": 0},
+    {"id": "ar06.q4", "type": "qcm", "ecoute": {"cible": "il-7isaab, law sama7t", "ecriture": "الحساب، لو سمحت"}, "question": "Que demande Sara ?", "options": ["L'addition", "Le menu", "De l'eau"], "reponse": 0},
+    {"id": "ar06.q5", "type": "qcm", "question": "Combien Sara paie-t-elle ?", "options": ["60 dirhams", "40 dirhams", "100 dirhams"], "reponse": 0},
+    {"id": "ar06.q6", "type": "ordre", "fr": "Je voudrais du machboos au poulet.", "phrase": {"cible": "abi machboos dijaaj", "ecriture": "ابي مجبوس دجاج"}},
+    {
+      "id": "ar06.q7",
+      "type": "association",
+      "paires": [
+        {"gauche": {"cible": "dijaaj", "ecriture": "دجاج"}, "droite": "Poulet"},
+        {"gauche": {"cible": "la7am", "ecriture": "لحم"}, "droite": "Viande"},
+        {"gauche": {"cible": "samak", "ecriture": "سمك"}, "droite": "Poisson"},
+        {"gauche": {"cible": "khubz", "ecriture": "خبز"}, "droite": "Pain"},
+        {"gauche": {"cible": "salaata", "ecriture": "سلطة"}, "droite": "Salade"},
+        {"gauche": {"cible": "rizz", "ecriture": "رز"}, "droite": "Riz"}
+      ]
+    }
+  ],
+  "lecture": {
+    "titre": "Le menu du restaurant",
+    "texte": [
+      {"cible": "il-menu", "ecriture": "المنيو", "fr": "Le menu"},
+      {"cible": "machboos dijaaj: arba3een dirham", "ecriture": "مجبوس دجاج: اربعين درهم", "fr": "Machboos au poulet : 40 dirhams"},
+      {"cible": "machboos la7am: khamseen dirham", "ecriture": "مجبوس لحم: خمسين درهم", "fr": "Machboos à la viande : 50 dirhams"},
+      {"cible": "samak w rizz: sitteen dirham", "ecriture": "سمك ورز: ستين درهم", "fr": "Poisson et riz : 60 dirhams"},
+      {"cible": "salaata: 3ashra dirham", "ecriture": "سلطة: عشرة درهم", "fr": "Salade : 10 dirhams"},
+      {"cible": "khubz: khamsa dirham", "ecriture": "خبز: خمسة درهم", "fr": "Pain : 5 dirhams"}
+    ],
+    "questions": [
+      {"id": "ar06.l1", "type": "qcm", "question": "Combien coûte le machboos au poulet ?", "options": ["40 dirhams", "50 dirhams", "60 dirhams"], "reponse": 0},
+      {"id": "ar06.l2", "type": "qcm", "question": "Quel plat coûte 60 dirhams ?", "options": ["Le poisson et le riz", "Le machboos à la viande", "La salade"], "reponse": 0},
+      {"id": "ar06.l3", "type": "qcm", "question": "Combien coûte la salade ?", "options": ["10 dirhams", "5 dirhams", "20 dirhams"], "reponse": 0},
+      {"id": "ar06.l4", "type": "qcm", "question": "Qu'est-ce qui coûte le moins cher ?", "options": ["Le pain", "Le machboos au poulet", "Le machboos à la viande"], "reponse": 0}
+    ]
+  },
+  "repetition": ["ar.vocab.restaurant.0001", "ar.vocab.restaurant.0002", "ar.vocab.restaurant.0004", "ar.vocab.restaurant.0006", "ar.vocab.restaurant.0014", "ar.vocab.restaurant.0015"],
+  "grammaire": [
+    {
+      "titre": "Masculin / féminin : ju3aan, ju3aana",
+      "explication": "Quand une femme parle d'elle, l'adjectif prend un « -a » à la fin : ju3aan (homme) → ju3aana (femme) ; 3atshaan → 3atshaana.",
+      "exemples": [
+        {"cible": "ana ju3aan", "ecriture": "انا جوعان", "fr": "J'ai faim. (homme)"},
+        {"cible": "ana ju3aana", "ecriture": "انا جوعانة", "fr": "J'ai faim. (femme)"},
+        {"cible": "ana 3atshaana", "ecriture": "انا عطشانة", "fr": "J'ai soif. (femme)"}
+      ]
+    },
+    {
+      "titre": "3indi, 3indak, 3indna, 3indkum",
+      "explication": "Suite de la leçon 5 : 3indna = nous avons, 3indkum = vous avez. Pour demander ce qu'il y a : « shu 3indkum ? ».",
+      "exemples": [
+        {"cible": "shu 3indkum?", "ecriture": "شو عندكم؟", "fr": "Qu'est-ce que vous avez ?"},
+        {"cible": "3indna machboos", "ecriture": "عندنا مجبوس", "fr": "Nous avons du machboos."},
+        {"cible": "3indi akh", "ecriture": "عندي اخ", "fr": "J'ai un frère."}
+      ]
+    },
+    {
+      "titre": "Deux noms côte à côte",
+      "explication": "Pour dire « du machboos au poulet », on met simplement les deux noms l'un après l'autre : machboos dijaaj. Pas de « de » ni de « du ».",
+      "exemples": [
+        {"cible": "machboos dijaaj", "ecriture": "مجبوس دجاج", "fr": "machboos au poulet"},
+        {"cible": "machboos la7am", "ecriture": "مجبوس لحم", "fr": "machboos à la viande"},
+        {"cible": "samak w rizz", "ecriture": "سمك ورز", "fr": "poisson et riz"}
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "Tu entres dans un restaurant à Abou Dhabi. Choisis à chaque fois la bonne réponse, sans aide.",
+    "etapes": [
+      {
+        "id": "ar06.m1",
+        "type": "qcm",
+        "ecoute": {
+          "cible": "marhaba, tfaddali",
+          "ecriture": "مرحبا، تفضلي"
+        },
+        "question": "Tu as faim. Que dis-tu au serveur ?",
+        "options": [
+          {"cible": "ana ju3aana. shu 3indkum?", "ecriture": "انا جوعانة. شو عندكم؟"},
+          {"cible": "bikam il-keelo?", "ecriture": "بكم الكيلو؟"},
+          {"cible": "waggif hna", "ecriture": "وقف هنا"}
+        ],
+        "reponse": 0
+      },
+      {"id": "ar06.m2", "type": "qcm", "ecoute": {"cible": "3indna machboos dijaaj w machboos la7am", "ecriture": "عندنا مجبوس دجاج ومجبوس لحم"}, "question": "Que propose le serveur ?", "options": ["Du machboos au poulet et à la viande", "Du poisson et du riz", "Du pain et de la salade"], "reponse": 0},
+      {"id": "ar06.m3", "type": "qcm", "question": "Tu veux du machboos au poulet. Que dis-tu ?", "options": [{"cible": "abi machboos dijaaj, law sama7t", "ecriture": "ابي مجبوس دجاج، لو سمحت"}, {"cible": "il-7isaab, law sama7t", "ecriture": "الحساب، لو سمحت"}, {"cible": "ma3 as-salaama", "ecriture": "مع السلامة"}], "reponse": 0},
+      {"id": "ar06.m4", "type": "qcm", "question": "Le plat est très bon. Que dis-tu ?", "options": [{"cible": "il-akil laziiz!", "ecriture": "الاكل لذيذ!"}, {"cible": "ana 3atshaana", "ecriture": "انا عطشانة"}, {"cible": "il-akil ba3eed", "ecriture": "الاكل بعيد"}], "reponse": 0},
+      {"id": "ar06.m5", "type": "qcm", "question": "Tu as fini. Tu veux payer. Que dis-tu ?", "options": [{"cible": "il-7isaab, law sama7t", "ecriture": "الحساب، لو سمحت"}, {"cible": "shu 3indkum?", "ecriture": "شو عندكم؟"}, {"cible": "ya hala", "ecriture": "يا هلا"}], "reponse": 0}
+    ]
+  }
+}

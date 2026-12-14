@@ -1,0 +1,138 @@
+{
+  "type": "lecon",
+  "leconId": "ar.lecon.04",
+  "langue": "ar",
+  "numero": 4,
+  "titre": "En taxi",
+  "resume": "Dire où l'on va, demander la durée et le prix, guider le chauffeur.",
+  "niveau": "A0",
+  "version": 1,
+  "emoji": "🚕",
+  "situation": {
+    "contexte": "Sara prend un taxi pour aller à son hôtel. Elle dit sa destination, demande la durée et le prix, puis guide le chauffeur jusqu'à l'arrivée.",
+    "objectif": "Savoir dire où tu veux aller, comprendre la durée et le prix, et donner des indications simples (tout droit, à droite, ici)."
+  },
+  "personnages": [
+    {"id": "faisal", "nom": "Faisal (chauffeur)", "emoji": "👨"},
+    {"id": "sara", "nom": "Sara", "emoji": "👩"}
+  ],
+  "dialogue": [
+    {"id": "d01", "personnage": "faisal", "cible": "ya hala! ila wein?", "ecriture": "يا هلا! الى وين؟", "fr": "Bienvenue ! Vers où ?"},
+    {"id": "d02", "personnage": "sara", "cible": "abi arooh il-funduq, law sama7t", "ecriture": "ابي اروح الفندق، لو سمحت", "fr": "Je voudrais aller à l'hôtel, s'il vous plaît."},
+    {"id": "d03", "personnage": "faisal", "cible": "tamaam. il-funduq ba3eed shwayy", "ecriture": "تمام. الفندق بعيد شوي", "fr": "D'accord. L'hôtel est un peu loin."},
+    {"id": "d04", "personnage": "sara", "cible": "kam dageega?", "ecriture": "كم دقيقة؟", "fr": "Combien de minutes ?"},
+    {"id": "d05", "personnage": "faisal", "cible": "3ishreen dageega", "ecriture": "عشرين دقيقة", "fr": "Vingt minutes."},
+    {"id": "d06", "personnage": "sara", "cible": "bikam?", "ecriture": "بكم؟", "fr": "C'est combien ?"},
+    {"id": "d07", "personnage": "faisal", "cible": "miyya dirham", "ecriture": "مية درهم", "fr": "Cent dirhams."},
+    {"id": "d08", "personnage": "sara", "cible": "yalla. dughri, ba3dein yameen", "ecriture": "يلا. دغري، بعدين يمين", "fr": "D'accord. Tout droit, puis à droite."},
+    {"id": "d09", "personnage": "faisal", "cible": "hna?", "ecriture": "هنا؟", "fr": "Ici ?"},
+    {"id": "d10", "personnage": "sara", "cible": "na3am, waggif hna, law sama7t. shukran", "ecriture": "نعم، وقف هنا، لو سمحت. شكراً", "fr": "Oui, arrête-toi ici, s'il vous plaît. Merci."},
+    {"id": "d11", "personnage": "faisal", "cible": "il-3afw. ma3 as-salaama", "ecriture": "العفو. مع السلامة", "fr": "De rien. Au revoir."}
+  ],
+  "expressions": [
+    {"id": "ar.vocab.taxi.0001", "cible": "abi arooh ...", "ecriture": "ابي اروح ...", "fr": "je veux aller à ...", "note": "« arooh » = aller (je vais). Autre forme courante : abgha arooh.", "exemple": {"cible": "abi arooh il-funduq", "ecriture": "ابي اروح الفندق", "fr": "Je veux aller à l'hôtel."}},
+    {"id": "ar.vocab.taxi.0002", "cible": "ila wein?", "ecriture": "الى وين؟", "fr": "vers où ? (où allez-vous ?)"},
+    {"id": "ar.vocab.taxi.0003", "cible": "il-funduq", "ecriture": "الفندق", "fr": "l'hôtel"},
+    {"id": "ar.vocab.taxi.0004", "cible": "il-mataar", "ecriture": "المطار", "fr": "l'aéroport"},
+    {"id": "ar.vocab.taxi.0005", "cible": "yameen", "ecriture": "يمين", "fr": "à droite"},
+    {"id": "ar.vocab.taxi.0006", "cible": "yasaar", "ecriture": "يسار", "fr": "à gauche"},
+    {"id": "ar.vocab.taxi.0007", "cible": "dughri", "ecriture": "دغري", "fr": "tout droit"},
+    {"id": "ar.vocab.taxi.0008", "cible": "ba3dein", "ecriture": "بعدين", "fr": "ensuite ; plus tard"},
+    {"id": "ar.vocab.taxi.0009", "cible": "hna", "ecriture": "هنا", "fr": "ici"},
+    {"id": "ar.vocab.taxi.0010", "cible": "waggif hna", "ecriture": "وقف هنا", "fr": "arrête-toi ici", "note": "Dans le Golfe, la lettre ق se prononce « g » : waggif (en arabe standard : qif)."},
+    {"id": "ar.vocab.taxi.0011", "cible": "gareeb", "ecriture": "قريب", "fr": "proche", "note": "Là aussi ق se prononce « g » dans le Golfe."},
+    {"id": "ar.vocab.taxi.0012", "cible": "ba3eed", "ecriture": "بعيد", "fr": "loin"},
+    {"id": "ar.vocab.taxi.0013", "cible": "kam?", "ecriture": "كم؟", "fr": "combien (de) ?", "exemple": {"cible": "kam dageega?", "ecriture": "كم دقيقة؟", "fr": "Combien de minutes ?"}},
+    {"id": "ar.vocab.taxi.0014", "cible": "dageega", "ecriture": "دقيقة", "fr": "minute", "exemple": {"cible": "3ishreen dageega", "ecriture": "عشرين دقيقة", "fr": "Vingt minutes."}}
+  ],
+  "comprehension": [
+    {"id": "ar04.q1", "type": "qcm", "ecoute": {"cible": "ila wein?", "ecriture": "الى وين؟"}, "question": "Que demande le chauffeur ?", "options": ["Où elle veut aller", "Combien elle paie", "Quelle heure il est"], "reponse": 0},
+    {"id": "ar04.q2", "type": "qcm", "question": "Où Sara veut-elle aller ?", "options": ["À l'hôtel", "À l'aéroport", "Au souk"], "reponse": 0},
+    {"id": "ar04.q3", "type": "qcm", "question": "Combien de temps dure la course ?", "options": ["20 minutes", "10 minutes", "2 minutes"], "reponse": 0, "explication": "Le chauffeur dit « 3ishreen dageega » : vingt minutes."},
+    {"id": "ar04.q4", "type": "qcm", "ecoute": {"cible": "dughri", "ecriture": "دغري"}, "question": "Que signifie « dughri » ?", "options": ["Tout droit", "À gauche", "Ici"], "reponse": 0},
+    {"id": "ar04.q5", "type": "qcm", "question": "Quelle phrase dit au chauffeur de s'arrêter ?", "options": [{"cible": "waggif hna, law sama7t", "ecriture": "وقف هنا، لو سمحت"}, {"cible": "yameen", "ecriture": "يمين"}, {"cible": "bikam?", "ecriture": "بكم؟"}], "reponse": 0},
+    {"id": "ar04.q6", "type": "ordre", "fr": "Je veux aller à l'hôtel.", "phrase": {"cible": "abi arooh il-funduq", "ecriture": "ابي اروح الفندق"}},
+    {
+      "id": "ar04.q7",
+      "type": "association",
+      "paires": [
+        {"gauche": {"cible": "yameen", "ecriture": "يمين"}, "droite": "À droite"},
+        {"gauche": {"cible": "yasaar", "ecriture": "يسار"}, "droite": "À gauche"},
+        {"gauche": {"cible": "hna", "ecriture": "هنا"}, "droite": "Ici"},
+        {"gauche": {"cible": "gareeb", "ecriture": "قريب"}, "droite": "Proche"},
+        {"gauche": {"cible": "ba3eed", "ecriture": "بعيد"}, "droite": "Loin"}
+      ]
+    }
+  ],
+  "lecture": {
+    "titre": "Les indications de Khalid",
+    "texte": [
+      {"cible": "marhaba Sara!", "ecriture": "مرحبا سارة!", "fr": "Bonjour Sara !"},
+      {"cible": "il-funduq ba3eed shwayy min il-mataar.", "ecriture": "الفندق بعيد شوي من المطار.", "fr": "L'hôtel est un peu loin de l'aéroport."},
+      {"cible": "3ishreen dageega.", "ecriture": "عشرين دقيقة.", "fr": "Vingt minutes."},
+      {"cible": "dughri, ba3dein yameen.", "ecriture": "دغري، بعدين يمين.", "fr": "Tout droit, puis à droite."},
+      {"cible": "il-funduq gareeb min is-souk.", "ecriture": "الفندق قريب من السوق.", "fr": "L'hôtel est près du souk."},
+      {"cible": "ma3 as-salaama!", "ecriture": "مع السلامة!", "fr": "Au revoir !"}
+    ],
+    "questions": [
+      {"id": "ar04.l1", "type": "qcm", "question": "Où est l'hôtel par rapport à l'aéroport ?", "options": ["Un peu loin", "Juste à côté", "Dans l'aéroport"], "reponse": 0},
+      {"id": "ar04.l2", "type": "qcm", "question": "Combien de temps faut-il ?", "options": ["20 minutes", "2 minutes", "12 minutes"], "reponse": 0},
+      {"id": "ar04.l3", "type": "qcm", "question": "Quel chemin faut-il suivre ?", "options": ["Tout droit, puis à droite", "À gauche, puis tout droit", "Il ne faut pas tourner"], "reponse": 0},
+      {"id": "ar04.l4", "type": "qcm", "question": "L'hôtel est près de quoi ?", "options": ["Du souk", "Du café", "De l'aéroport"], "reponse": 0}
+    ]
+  },
+  "repetition": ["ar.vocab.taxi.0001", "ar.vocab.taxi.0002", "ar.vocab.taxi.0007", "ar.vocab.taxi.0008", "ar.vocab.taxi.0010", "ar.vocab.taxi.0013"],
+  "grammaire": [
+    {
+      "titre": "abi arooh + lieu",
+      "explication": "Pour dire où l'on veut aller, on dit « abi arooh » (je veux aller) suivi directement du lieu. Pas de mot pour « à ».",
+      "exemples": [
+        {"cible": "abi arooh il-funduq", "ecriture": "ابي اروح الفندق", "fr": "Je veux aller à l'hôtel."},
+        {"cible": "abi arooh il-mataar", "ecriture": "ابي اروح المطار", "fr": "Je veux aller à l'aéroport."},
+        {"cible": "abi arooh is-souk", "ecriture": "ابي اروح السوق", "fr": "Je veux aller au souk."}
+      ]
+    },
+    {
+      "titre": "« il- » devant un lieu",
+      "explication": "À l'écrit, l'article est toujours « ال ». À l'oral, le « l » se change parfois en la consonne qui suit : on dit is-souk (et non il-souk), mais il-funduq et il-mataar.",
+      "exemples": [
+        {"cible": "il-funduq", "ecriture": "الفندق", "fr": "l'hôtel"},
+        {"cible": "il-mataar", "ecriture": "المطار", "fr": "l'aéroport"},
+        {"cible": "is-souk", "ecriture": "السوق", "fr": "le souk"}
+      ]
+    },
+    {
+      "titre": "« shwayy » après un adjectif",
+      "explication": "Pour nuancer, on ajoute « shwayy » (un peu) après l'adjectif.",
+      "exemples": [
+        {"cible": "ba3eed shwayy", "ecriture": "بعيد شوي", "fr": "un peu loin"},
+        {"cible": "ghaali shwayy", "ecriture": "غالي شوي", "fr": "un peu cher"},
+        {"cible": "gareeb", "ecriture": "قريب", "fr": "proche"}
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "Tu prends un taxi à Abou Dhabi pour aller à ton hôtel. Choisis à chaque fois la bonne réponse, sans aide.",
+    "etapes": [
+      {
+        "id": "ar04.m1",
+        "type": "qcm",
+        "ecoute": {
+          "cible": "ya hala! ila wein?",
+          "ecriture": "يا هلا! الى وين؟"
+        },
+        "question": "Le chauffeur te demande ta destination. Tu vas à l'hôtel : que dis-tu ?",
+        "options": [
+          {"cible": "abi arooh il-funduq, law sama7t", "ecriture": "ابي اروح الفندق، لو سمحت"},
+          {"cible": "bikam?", "ecriture": "بكم؟"},
+          {"cible": "dughri", "ecriture": "دغري"}
+        ],
+        "reponse": 0
+      },
+      {"id": "ar04.m2", "type": "qcm", "ecoute": {"cible": "il-funduq ba3eed shwayy", "ecriture": "الفندق بعيد شوي"}, "question": "Que dit le chauffeur ?", "options": ["L'hôtel est un peu loin", "L'hôtel est tout près", "L'hôtel est fermé"], "reponse": 0},
+      {"id": "ar04.m3", "type": "qcm", "question": "Tu veux savoir combien de minutes dure le trajet. Que demandes-tu ?", "options": [{"cible": "kam dageega?", "ecriture": "كم دقيقة؟"}, {"cible": "ila wein?", "ecriture": "الى وين؟"}, {"cible": "waggif hna", "ecriture": "وقف هنا"}], "reponse": 0},
+      {"id": "ar04.m4", "type": "qcm", "ecoute": {"cible": "dughri, ba3dein yameen", "ecriture": "دغري، بعدين يمين"}, "question": "Tu écoutes l'itinéraire. Que dois-tu faire ?", "options": ["Aller tout droit, puis tourner à droite", "Tourner à gauche, puis aller tout droit", "Tourner à droite, puis à gauche"], "reponse": 0},
+      {"id": "ar04.m5", "type": "qcm", "question": "Tu es arrivée. Que dis-tu au chauffeur ?", "options": [{"cible": "waggif hna, law sama7t", "ecriture": "وقف هنا، لو سمحت"}, {"cible": "ila wein?", "ecriture": "الى وين؟"}, {"cible": "bikam il-keelo?", "ecriture": "بكم الكيلو؟"}], "reponse": 0}
+    ]
+  }
+}
