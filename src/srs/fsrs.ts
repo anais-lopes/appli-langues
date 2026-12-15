@@ -2,6 +2,8 @@ import { createEmptyCard, fsrs, generatorParameters, type Card as FsrsCard, type
 import type { LanguesDB } from '../db/db';
 import { uuid } from '../db/db';
 import type { Card, FsrsState, Langue, ReviewLog } from '../db/schema';
+import type { Lecon } from '../content/lecon';
+import { elementsDeLecon, sensGrammaire } from '../grammaire';
 
 // Réglages de l'espacement (adaptés à l'apprentissage d'une langue) :
 //  - enable_short_term: false -> pas de petites étapes de quelques minutes : une carte revient
@@ -80,6 +82,26 @@ export async function creerCartesManquantes(
   for (const itemId of itemIds) {
     for (const sens of ['cible-fr', 'fr-cible'] as const) {
       if (!cles.has(`${itemId}|${sens}`)) aCreer.push(nouvelleCarte(langue, itemId, sens, now));
+    }
+  }
+  if (aCreer.length) await db.cards.bulkPut(aCreer);
+  return aCreer.length;
+}
+
+/** Crée les cartes de grammaire manquantes (règles et phrases types) des leçons données. */
+export async function creerCartesGrammaire(
+  db: LanguesDB,
+  langue: Langue,
+  lecons: readonly Lecon[],
+  now = Date.now(),
+): Promise<number> {
+  const existantes = await db.cards.where('langue').equals(langue).toArray();
+  const cles = new Set(existantes.map((c) => `${c.itemId}|${c.sens}`));
+  const aCreer: Card[] = [];
+  for (const l of lecons) {
+    for (const e of elementsDeLecon(l)) {
+      const sens = sensGrammaire(e);
+      if (!cles.has(`${e.id}|${sens}`)) aCreer.push(nouvelleCarte(langue, e.id, sens, now));
     }
   }
   if (aCreer.length) await db.cards.bulkPut(aCreer);
