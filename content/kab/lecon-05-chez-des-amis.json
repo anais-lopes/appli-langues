@@ -1,0 +1,443 @@
+{
+  "type": "lecon",
+  "leconId": "kab.lecon.05",
+  "langue": "kab",
+  "numero": 5,
+  "titre": "Chez des amis",
+  "resume": "Accueillir, inviter à entrer, parler du repas.",
+  "niveau": "A0",
+  "version": 1,
+  "emoji": "🏠",
+  "situation": {
+    "contexte": "Lounis invite Yasmina chez lui pour le dîner. Il l'accueille, lui propose à boire et annonce le couscous.",
+    "objectif": "Savoir accueillir quelqu'un, l'inviter à entrer et à s'asseoir, proposer à boire et complimenter la maison."
+  },
+  "personnages": [
+    {
+      "id": "lounis",
+      "nom": "Lounis",
+      "emoji": "👨"
+    },
+    {
+      "id": "yasmina",
+      "nom": "Yasmina",
+      "emoji": "👩"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "d01",
+      "personnage": "lounis",
+      "cible": "Azul! Ansuf deg wexxam-nneɣ!",
+      "fr": "Bonjour ! Bienvenue chez nous !"
+    },
+    {
+      "id": "d02",
+      "personnage": "yasmina",
+      "cible": "Tanemmirt. Axxam-nwen yelha aṭas!",
+      "fr": "Merci. Votre maison est très bien !"
+    },
+    {
+      "id": "d03",
+      "personnage": "lounis",
+      "cible": "Kcem. Qqim, ma ulac aɣilif.",
+      "fr": "Entre. Assieds-toi, je t'en prie."
+    },
+    {
+      "id": "d04",
+      "personnage": "yasmina",
+      "cible": "Tanemmirt.",
+      "fr": "Merci."
+    },
+    {
+      "id": "d05",
+      "personnage": "lounis",
+      "cible": "Tebɣiḍ atay neɣ aman?",
+      "fr": "Tu veux du thé ou de l'eau ?"
+    },
+    {
+      "id": "d06",
+      "personnage": "yasmina",
+      "cible": "Bɣiɣ atay.",
+      "fr": "Je voudrais du thé."
+    },
+    {
+      "id": "d07",
+      "personnage": "lounis",
+      "cible": "Imensi: seksu!",
+      "fr": "Au dîner : du couscous !"
+    },
+    {
+      "id": "d08",
+      "personnage": "yasmina",
+      "cible": "Seksu! Yelha aṭas!",
+      "fr": "Du couscous ! C'est très bien !"
+    },
+    {
+      "id": "d09",
+      "personnage": "lounis",
+      "cible": "Ṣaḥḥa!",
+      "fr": "Bon appétit !"
+    },
+    {
+      "id": "d10",
+      "personnage": "yasmina",
+      "cible": "Ṣaḥḥa! Tanemmirt aṭas.",
+      "fr": "Bon appétit ! Merci beaucoup."
+    }
+  ],
+  "expressions": [
+    {
+      "id": "kab.vocab.maison.0001",
+      "cible": "Ansuf",
+      "fr": "bienvenue"
+    },
+    {
+      "id": "kab.vocab.maison.0002",
+      "cible": "axxam",
+      "fr": "maison",
+      "note": "Après « deg » (dans), on dit wexxam : deg wexxam = dans la maison."
+    },
+    {
+      "id": "kab.vocab.maison.0003",
+      "cible": "axxam-nneɣ / axxam-nwen",
+      "fr": "notre maison / votre maison",
+      "note": "-nneɣ = notre, -nwen = votre."
+    },
+    {
+      "id": "kab.vocab.maison.0004",
+      "cible": "deg",
+      "fr": "dans, à",
+      "exemple": {
+        "cible": "deg wexxam-nneɣ",
+        "fr": "chez nous (dans notre maison)"
+      }
+    },
+    {
+      "id": "kab.vocab.maison.0005",
+      "cible": "Kcem",
+      "fr": "entre",
+      "note": "Même forme pour un homme et pour une femme."
+    },
+    {
+      "id": "kab.vocab.maison.0006",
+      "cible": "Qqim",
+      "fr": "assieds-toi",
+      "note": "Même forme pour un homme et pour une femme."
+    },
+    {
+      "id": "kab.vocab.maison.0007",
+      "cible": "Tebɣiḍ ...?",
+      "fr": "tu veux ... ?",
+      "note": "Même forme pour un homme et pour une femme.",
+      "exemple": {
+        "cible": "Tebɣiḍ atay?",
+        "fr": "Tu veux du thé ?"
+      }
+    },
+    {
+      "id": "kab.vocab.maison.0008",
+      "cible": "imensi",
+      "fr": "dîner, repas du soir"
+    },
+    {
+      "id": "kab.vocab.maison.0009",
+      "cible": "seksu",
+      "fr": "couscous"
+    },
+    {
+      "id": "kab.vocab.maison.0010",
+      "cible": "tameddit",
+      "fr": "soir, fin d'après-midi"
+    },
+    {
+      "id": "kab.vocab.maison.0011",
+      "cible": "Ṣaḥḥa",
+      "fr": "bon appétit ; à ta santé",
+      "note": "On l'emploie aussi pour remercier ou féliciter."
+    },
+    {
+      "id": "kab.vocab.maison.0012",
+      "cible": "Tanemmirt aṭas",
+      "fr": "merci beaucoup"
+    },
+    {
+      "id": "kab.vocab.maison.0013",
+      "cible": "Yelha aṭas",
+      "fr": "très bien, très bon"
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "kab05.q1",
+      "type": "qcm",
+      "question": "Que signifie « Ansuf » ?",
+      "options": [
+        "Bienvenue",
+        "Au revoir",
+        "Merci"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab05.q2",
+      "type": "qcm",
+      "question": "Que dit Lounis avec « Kcem. Qqim » ?",
+      "options": [
+        "Entre et assieds-toi",
+        "Sors et pars",
+        "Mange et bois"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab05.q3",
+      "type": "qcm",
+      "question": "Que propose Lounis à boire ?",
+      "options": [
+        "Du thé ou de l'eau",
+        "Du café ou du lait",
+        "Du lait ou du miel"
+      ],
+      "reponse": 0,
+      "explication": "Il dit « Tebɣiḍ atay neɣ aman ? »."
+    },
+    {
+      "id": "kab05.q4",
+      "type": "qcm",
+      "question": "Qu'y a-t-il au dîner ?",
+      "options": [
+        "Du couscous",
+        "Du pain",
+        "De la viande"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab05.q5",
+      "type": "qcm",
+      "question": "Que signifie « axxam-nwen » ?",
+      "options": [
+        "Votre maison",
+        "Notre maison",
+        "Ma maison"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab05.q6",
+      "type": "ordre",
+      "fr": "Bienvenue chez nous !",
+      "phrase": {
+        "cible": "Ansuf deg wexxam-nneɣ"
+      }
+    },
+    {
+      "id": "kab05.q7",
+      "type": "association",
+      "paires": [
+        {
+          "gauche": "Ansuf",
+          "droite": "Bienvenue"
+        },
+        {
+          "gauche": "axxam",
+          "droite": "Maison"
+        },
+        {
+          "gauche": "seksu",
+          "droite": "Couscous"
+        },
+        {
+          "gauche": "imensi",
+          "droite": "Dîner"
+        },
+        {
+          "gauche": "Ṣaḥḥa",
+          "droite": "Bon appétit"
+        }
+      ]
+    }
+  ],
+  "lecture": {
+    "titre": "Une invitation",
+    "texte": [
+      {
+        "cible": "Azul Yasmina!",
+        "fr": "Bonjour Yasmina !"
+      },
+      {
+        "cible": "Tameddit-a, imensi deg wexxam-nneɣ.",
+        "fr": "Ce soir, dîner chez nous."
+      },
+      {
+        "cible": "Imensi: seksu!",
+        "fr": "Au dîner : du couscous !"
+      },
+      {
+        "cible": "Ansuf!",
+        "fr": "Bienvenue !"
+      },
+      {
+        "cible": "Lounis",
+        "fr": "Lounis"
+      }
+    ],
+    "questions": [
+      {
+        "id": "kab05.l1",
+        "type": "qcm",
+        "question": "Quand a lieu le dîner ?",
+        "options": [
+          "Ce soir",
+          "Demain matin",
+          "Hier"
+        ],
+        "reponse": 0,
+        "explication": "« tameddit-a » = ce soir."
+      },
+      {
+        "id": "kab05.l2",
+        "type": "qcm",
+        "question": "Qu'y a-t-il à manger ?",
+        "options": [
+          "Du couscous",
+          "Du pain",
+          "Du miel"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab05.l3",
+        "type": "qcm",
+        "question": "Qui écrit ce message ?",
+        "options": [
+          "Lounis",
+          "Yasmina",
+          "Yidir"
+        ],
+        "reponse": 0
+      }
+    ]
+  },
+  "repetition": [
+    "kab.vocab.maison.0001",
+    "kab.vocab.maison.0005",
+    "kab.vocab.maison.0006",
+    "kab.vocab.maison.0007",
+    "kab.vocab.maison.0011",
+    "kab.vocab.maison.0012"
+  ],
+  "grammaire": [
+    {
+      "titre": "« -nneɣ » et « -nwen » : notre, votre",
+      "explication": "On colle « -nneɣ » (notre) ou « -nwen » (votre) au nom, comme les autres finales vues dans la leçon 4.",
+      "exemples": [
+        {
+          "cible": "axxam-nneɣ",
+          "fr": "notre maison"
+        },
+        {
+          "cible": "axxam-nwen",
+          "fr": "votre maison"
+        },
+        {
+          "cible": "tawacult-nneɣ",
+          "fr": "notre famille"
+        }
+      ]
+    },
+    {
+      "titre": "Inviter : « kcem », « qqim »",
+      "explication": "Pour inviter quelqu'un, le kabyle emploie une forme courte du verbe, la même pour un homme et pour une femme.",
+      "exemples": [
+        {
+          "cible": "Kcem!",
+          "fr": "Entre !"
+        },
+        {
+          "cible": "Qqim!",
+          "fr": "Assieds-toi !"
+        }
+      ]
+    },
+    {
+      "titre": "« Tebɣiḍ » : tu veux",
+      "explication": "« tebɣiḍ » veut dire « tu veux » (même forme à un homme ou à une femme), comme « bɣiɣ » veut dire « je veux ».",
+      "exemples": [
+        {
+          "cible": "Tebɣiḍ atay?",
+          "fr": "Tu veux du thé ?"
+        },
+        {
+          "cible": "Bɣiɣ atay.",
+          "fr": "Je veux du thé."
+        },
+        {
+          "cible": "Tebɣiḍ aman?",
+          "fr": "Tu veux de l'eau ?"
+        }
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "Tu es invité(e) chez des amis à Tizi Ouzou. Choisis à chaque fois la bonne réponse, sans aide.",
+    "etapes": [
+      {
+        "id": "kab05.m1",
+        "type": "qcm",
+        "question": "On t'accueille : « Ansuf deg wexxam-nneɣ ! ». Que réponds-tu ?",
+        "options": [
+          "Tanemmirt!",
+          "Acḥal?",
+          "Ur bɣiɣ ara"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab05.m2",
+        "type": "qcm",
+        "question": "Ton hôte dit « Kcem, qqim ». Que veut-il ?",
+        "options": [
+          "Que tu entres et t'assoies",
+          "Savoir le prix",
+          "Te dire au revoir"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab05.m3",
+        "type": "qcm",
+        "question": "Il te demande « Tebɣiḍ atay neɣ aman ? ». Tu veux de l'eau.",
+        "options": [
+          "Bɣiɣ aman",
+          "Bɣiɣ atay",
+          "Ar tufat"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab05.m4",
+        "type": "qcm",
+        "question": "Le repas est servi. Que se dit-on ?",
+        "options": [
+          "Ṣaḥḥa!",
+          "Azul!",
+          "Ar tufat!"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab05.m5",
+        "type": "qcm",
+        "question": "Tu complimentes la maison de tes hôtes.",
+        "options": [
+          "Axxam-nwen yelha aṭas!",
+          "Yeɣla aṭas!",
+          "Uhu"
+        ],
+        "reponse": 0
+      }
+    ]
+  }
+}

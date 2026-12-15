@@ -1,0 +1,389 @@
+{
+  "type": "lecon",
+  "leconId": "kab.lecon.02",
+  "langue": "kab",
+  "numero": 2,
+  "titre": "Au café",
+  "resume": "Commander une boisson, demander le prix, remercier.",
+  "niveau": "A0",
+  "version": 1,
+  "emoji": "☕",
+  "situation": {
+    "contexte": "Dihya entre dans un café à Tizi Ouzou. Elle commande un café au lait et de l'eau, demande le prix et paie.",
+    "objectif": "Savoir commander poliment, demander « c'est combien ? » et remercier."
+  },
+  "personnages": [
+    {
+      "id": "kamel",
+      "nom": "Kamel (serveur)",
+      "emoji": "👨"
+    },
+    {
+      "id": "dihya",
+      "nom": "Dihya",
+      "emoji": "👩"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "d01",
+      "personnage": "kamel",
+      "cible": "Azul fell-am! Acu tebɣiḍ? Atay neɣ lqahwa?",
+      "fr": "Bonjour ! Que désires-tu ? Du thé ou du café ?"
+    },
+    {
+      "id": "d02",
+      "personnage": "dihya",
+      "cible": "Azul. Bɣiɣ lqahwa s ayefki, ma ulac aɣilif.",
+      "fr": "Bonjour. Je voudrais un café au lait, s'il vous plaît."
+    },
+    {
+      "id": "d03",
+      "personnage": "kamel",
+      "cible": "Ih. Kra nniḍen?",
+      "fr": "D'accord. Autre chose ?"
+    },
+    {
+      "id": "d04",
+      "personnage": "dihya",
+      "cible": "Ih, bɣiɣ aman daɣen. Acḥal?",
+      "fr": "Oui, je voudrais aussi de l'eau. C'est combien ?"
+    },
+    {
+      "id": "d05",
+      "personnage": "kamel",
+      "cible": "Ɛecrin dinar.",
+      "fr": "Vingt dinars."
+    },
+    {
+      "id": "d06",
+      "personnage": "dihya",
+      "cible": "Tanemmirt.",
+      "fr": "Merci."
+    },
+    {
+      "id": "d07",
+      "personnage": "kamel",
+      "cible": "Ulac aɣilif.",
+      "fr": "De rien."
+    },
+    {
+      "id": "d08",
+      "personnage": "kamel",
+      "cible": "Ar tufat!",
+      "fr": "À demain !"
+    },
+    {
+      "id": "d09",
+      "personnage": "dihya",
+      "cible": "Ar tufat!",
+      "fr": "À demain !"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "kab.vocab.cafe.0001",
+      "cible": "Bɣiɣ ...",
+      "fr": "je voudrais ...",
+      "note": "Littéralement « je veux ». On le fait suivre directement du nom.",
+      "exemple": {
+        "cible": "Bɣiɣ atay.",
+        "fr": "Je voudrais un thé."
+      }
+    },
+    {
+      "id": "kab.vocab.cafe.0002",
+      "cible": "Acu tebɣiḍ?",
+      "fr": "que veux-tu ? que désirez-vous ?"
+    },
+    {
+      "id": "kab.vocab.cafe.0003",
+      "cible": "atay",
+      "fr": "thé"
+    },
+    {
+      "id": "kab.vocab.cafe.0004",
+      "cible": "lqahwa",
+      "fr": "café",
+      "note": "Emprunté à l'arabe."
+    },
+    {
+      "id": "kab.vocab.cafe.0005",
+      "cible": "aman",
+      "fr": "eau",
+      "note": "Ce mot est toujours au pluriel en kabyle."
+    },
+    {
+      "id": "kab.vocab.cafe.0006",
+      "cible": "ayefki",
+      "fr": "lait"
+    },
+    {
+      "id": "kab.vocab.cafe.0007",
+      "cible": "s",
+      "fr": "avec",
+      "exemple": {
+        "cible": "lqahwa s ayefki",
+        "fr": "un café au lait (litt. café avec du lait)"
+      }
+    },
+    {
+      "id": "kab.vocab.cafe.0008",
+      "cible": "neɣ",
+      "fr": "ou",
+      "exemple": {
+        "cible": "Atay neɣ lqahwa?",
+        "fr": "Du thé ou du café ?"
+      }
+    },
+    {
+      "id": "kab.vocab.cafe.0009",
+      "cible": "ma ulac aɣilif",
+      "fr": "s'il vous plaît",
+      "note": "Littéralement « s'il n'y a pas de gêne »."
+    },
+    {
+      "id": "kab.vocab.cafe.0010",
+      "cible": "Ulac aɣilif",
+      "fr": "de rien, pas de souci"
+    },
+    {
+      "id": "kab.vocab.cafe.0011",
+      "cible": "Kra nniḍen?",
+      "fr": "autre chose ?"
+    },
+    {
+      "id": "kab.vocab.cafe.0012",
+      "cible": "Acḥal?",
+      "fr": "combien ?",
+      "exemple": {
+        "cible": "Acḥal?",
+        "fr": "C'est combien ?"
+      }
+    },
+    {
+      "id": "kab.vocab.cafe.0013",
+      "cible": "ɛecrin dinar",
+      "fr": "vingt dinars",
+      "note": "Pour les prix, on emploie souvent les nombres empruntés à l'arabe."
+    },
+    {
+      "id": "kab.vocab.cafe.0014",
+      "cible": "Tanemmirt",
+      "fr": "merci"
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "kab02.q1",
+      "type": "qcm",
+      "question": "Que commande Dihya en premier ?",
+      "options": [
+        "Un café au lait",
+        "Un thé",
+        "De l'eau"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab02.q2",
+      "type": "qcm",
+      "question": "Que signifie « Bɣiɣ aman » ?",
+      "options": [
+        "Je voudrais de l'eau",
+        "Je voudrais du lait",
+        "Je voudrais un thé"
+      ],
+      "reponse": 0,
+      "explication": "« aman » = eau (toujours au pluriel en kabyle)."
+    },
+    {
+      "id": "kab02.q3",
+      "type": "qcm",
+      "question": "Que demande Dihya avec « Acḥal ? » ?",
+      "options": [
+        "Le prix",
+        "L'heure",
+        "Le nom du café"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab02.q4",
+      "type": "qcm",
+      "question": "Combien Dihya doit-elle payer ?",
+      "options": [
+        "20 dinars",
+        "10 dinars",
+        "30 dinars"
+      ],
+      "reponse": 0,
+      "explication": "Kamel dit « ɛecrin dinar » : vingt dinars."
+    },
+    {
+      "id": "kab02.q5",
+      "type": "qcm",
+      "question": "Quelle formule ajoute-t-on pour être poli en commandant ?",
+      "options": [
+        "ma ulac aɣilif",
+        "Uhu",
+        "Acḥal?"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab02.q6",
+      "type": "ordre",
+      "fr": "Je voudrais un thé, s'il vous plaît.",
+      "phrase": {
+        "cible": "Bɣiɣ atay ma ulac aɣilif"
+      }
+    },
+    {
+      "id": "kab02.q7",
+      "type": "association",
+      "paires": [
+        {
+          "gauche": "atay",
+          "droite": "Thé"
+        },
+        {
+          "gauche": "lqahwa",
+          "droite": "Café"
+        },
+        {
+          "gauche": "aman",
+          "droite": "Eau"
+        },
+        {
+          "gauche": "ayefki",
+          "droite": "Lait"
+        },
+        {
+          "gauche": "Tanemmirt",
+          "droite": "Merci"
+        }
+      ]
+    }
+  ],
+  "repetition": [
+    "kab.vocab.cafe.0001",
+    "kab.vocab.cafe.0002",
+    "kab.vocab.cafe.0007",
+    "kab.vocab.cafe.0009",
+    "kab.vocab.cafe.0012",
+    "kab.vocab.cafe.0011"
+  ],
+  "grammaire": [
+    {
+      "titre": "« Bɣiɣ » + nom : je voudrais",
+      "explication": "Pour demander quelque chose, on dit « bɣiɣ » (je veux) suivi directement du nom. Pas besoin d'autre verbe.",
+      "exemples": [
+        {
+          "cible": "Bɣiɣ atay.",
+          "fr": "Je voudrais un thé."
+        },
+        {
+          "cible": "Bɣiɣ lqahwa.",
+          "fr": "Je voudrais un café."
+        },
+        {
+          "cible": "Bɣiɣ aman.",
+          "fr": "Je voudrais de l'eau."
+        }
+      ]
+    },
+    {
+      "titre": "« neɣ » = ou ; « s » = avec",
+      "explication": "« neɣ » sert à proposer un choix. « s » veut dire « avec » : lqahwa s ayefki, c'est du café avec du lait.",
+      "exemples": [
+        {
+          "cible": "Atay neɣ lqahwa?",
+          "fr": "Du thé ou du café ?"
+        },
+        {
+          "cible": "lqahwa s ayefki",
+          "fr": "un café au lait"
+        }
+      ]
+    },
+    {
+      "titre": "Pas de « un » ni de « du »",
+      "explication": "Le kabyle n'a pas de petit mot pour « un », « une » ou « du ». « atay » veut dire « un thé » ou « du thé », selon la situation.",
+      "exemples": [
+        {
+          "cible": "atay",
+          "fr": "(un) thé"
+        },
+        {
+          "cible": "lqahwa",
+          "fr": "(un) café"
+        },
+        {
+          "cible": "aman",
+          "fr": "(de) l'eau"
+        }
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "Tu es dans un café à Tizi Ouzou. Le serveur te parle : choisis à chaque fois la bonne réponse, sans aide.",
+    "etapes": [
+      {
+        "id": "kab02.m1",
+        "type": "qcm",
+        "question": "Le serveur te demande « Acu tebɣiḍ ? ». Tu veux un thé.",
+        "options": [
+          "Bɣiɣ atay, ma ulac aɣilif",
+          "Acḥal?",
+          "Ar tufat"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab02.m2",
+        "type": "qcm",
+        "question": "Il demande « Kra nniḍen ? ». Tu veux aussi de l'eau.",
+        "options": [
+          "Ih, bɣiɣ aman daɣen",
+          "Ɛecrin dinar",
+          "Azul"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab02.m3",
+        "type": "qcm",
+        "question": "Tu veux connaître le prix. Que dis-tu ?",
+        "options": [
+          "Acḥal?",
+          "Acu tebɣiḍ?",
+          "Tanemmirt"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab02.m4",
+        "type": "qcm",
+        "question": "Le serveur répond « Ɛecrin dinar ». Combien dois-tu payer ?",
+        "options": [
+          "20 dinars",
+          "2 dinars",
+          "200 dinars"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab02.m5",
+        "type": "qcm",
+        "question": "Tu as payé et tu repars. Que dis-tu ?",
+        "options": [
+          "Tanemmirt. Ar tufat!",
+          "Acḥal?",
+          "Bɣiɣ atay"
+        ],
+        "reponse": 0
+      }
+    ]
+  }
+}

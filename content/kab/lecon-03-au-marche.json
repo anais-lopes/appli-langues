@@ -1,0 +1,458 @@
+{
+  "type": "lecon",
+  "leconId": "kab.lecon.03",
+  "langue": "kab",
+  "numero": 3,
+  "titre": "Au marché",
+  "resume": "Acheter, demander le prix, dire que c'est cher.",
+  "niveau": "A0",
+  "version": 1,
+  "emoji": "🛒",
+  "situation": {
+    "contexte": "Lounis fait ses courses au marché de Tizi Ouzou. Il achète des figues et du pain à Ɛemmi Ḥmed, et discute un peu le prix.",
+    "objectif": "Savoir demander un produit, comprendre un prix, dire « c'est cher » et refuser poliment."
+  },
+  "personnages": [
+    {
+      "id": "hmed",
+      "nom": "Ɛemmi Ḥmed (vendeur)",
+      "emoji": "👴"
+    },
+    {
+      "id": "lounis",
+      "nom": "Lounis",
+      "emoji": "👨"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "d01",
+      "personnage": "hmed",
+      "cible": "Azul fell-ak! Acu tebɣiḍ?",
+      "fr": "Bonjour ! Que désires-tu ?"
+    },
+    {
+      "id": "d02",
+      "personnage": "lounis",
+      "cible": "Azul, Ɛemmi. Bɣiɣ tazart, ma ulac aɣilif. Acḥal?",
+      "fr": "Bonjour, monsieur. Je voudrais des figues, s'il vous plaît. C'est combien ?"
+    },
+    {
+      "id": "d03",
+      "personnage": "hmed",
+      "cible": "Tlatin dinar.",
+      "fr": "Trente dinars."
+    },
+    {
+      "id": "d04",
+      "personnage": "lounis",
+      "cible": "Yeɣla aṭas!",
+      "fr": "C'est très cher !"
+    },
+    {
+      "id": "d05",
+      "personnage": "hmed",
+      "cible": "Uhu, yelha aṭas! Tazart n Tizi Wezzu.",
+      "fr": "Non, c'est très bon ! Des figues de Tizi Ouzou."
+    },
+    {
+      "id": "d06",
+      "personnage": "lounis",
+      "cible": "Ɛecrin dinar?",
+      "fr": "Vingt dinars ?"
+    },
+    {
+      "id": "d07",
+      "personnage": "hmed",
+      "cible": "Ih, ulac aɣilif. Ɛecrin dinar.",
+      "fr": "D'accord, pas de souci. Vingt dinars."
+    },
+    {
+      "id": "d08",
+      "personnage": "lounis",
+      "cible": "Tanemmirt, Ɛemmi. Bɣiɣ daɣen aɣrum.",
+      "fr": "Merci, monsieur. Je voudrais aussi du pain."
+    },
+    {
+      "id": "d09",
+      "personnage": "hmed",
+      "cible": "Ih. Ar tufat!",
+      "fr": "Voilà. À demain !"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "kab.vocab.marche.0001",
+      "cible": "ssuq",
+      "fr": "marché",
+      "note": "« deg ssuq » = au marché.",
+      "exemple": {
+        "cible": "Deg ssuq.",
+        "fr": "Au marché."
+      }
+    },
+    {
+      "id": "kab.vocab.marche.0002",
+      "cible": "Ɛemmi",
+      "fr": "monsieur (litt. « mon oncle »)",
+      "note": "Marque de respect envers un homme plus âgé."
+    },
+    {
+      "id": "kab.vocab.marche.0003",
+      "cible": "tazart",
+      "fr": "figue(s)"
+    },
+    {
+      "id": "kab.vocab.marche.0004",
+      "cible": "aɣrum",
+      "fr": "pain"
+    },
+    {
+      "id": "kab.vocab.marche.0005",
+      "cible": "tamment",
+      "fr": "miel"
+    },
+    {
+      "id": "kab.vocab.marche.0006",
+      "cible": "udi",
+      "fr": "beurre"
+    },
+    {
+      "id": "kab.vocab.marche.0007",
+      "cible": "zzit",
+      "fr": "huile"
+    },
+    {
+      "id": "kab.vocab.marche.0008",
+      "cible": "aksum",
+      "fr": "viande"
+    },
+    {
+      "id": "kab.vocab.marche.0009",
+      "cible": "yeɣla",
+      "fr": "c'est cher",
+      "exemple": {
+        "cible": "Yeɣla aṭas!",
+        "fr": "C'est très cher !"
+      }
+    },
+    {
+      "id": "kab.vocab.marche.0010",
+      "cible": "yerxa",
+      "fr": "c'est bon marché, ce n'est pas cher"
+    },
+    {
+      "id": "kab.vocab.marche.0011",
+      "cible": "yelha",
+      "fr": "c'est bien, c'est bon",
+      "exemple": {
+        "cible": "Yelha aṭas!",
+        "fr": "C'est très bon !"
+      }
+    },
+    {
+      "id": "kab.vocab.marche.0012",
+      "cible": "aṭas",
+      "fr": "beaucoup, très"
+    },
+    {
+      "id": "kab.vocab.marche.0013",
+      "cible": "tlatin dinar",
+      "fr": "trente dinars",
+      "note": "Nombre emprunté à l'arabe, comme ɛecrin (20) et xemsin (50)."
+    },
+    {
+      "id": "kab.vocab.marche.0014",
+      "cible": "yiwen, sin, kraḍ",
+      "fr": "un, deux, trois"
+    },
+    {
+      "id": "kab.vocab.marche.0015",
+      "cible": "ur bɣiɣ ara",
+      "fr": "je ne veux pas",
+      "exemple": {
+        "cible": "Ur bɣiɣ ara aksum.",
+        "fr": "Je ne veux pas de viande."
+      }
+    },
+    {
+      "id": "kab.vocab.marche.0016",
+      "cible": "kilu",
+      "fr": "kilo"
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "kab03.q1",
+      "type": "qcm",
+      "question": "Que veut acheter Lounis en premier ?",
+      "options": [
+        "Des figues",
+        "Du pain",
+        "Du miel"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab03.q2",
+      "type": "qcm",
+      "question": "Combien coûtent d'abord les figues ?",
+      "options": [
+        "30 dinars",
+        "20 dinars",
+        "50 dinars"
+      ],
+      "reponse": 0,
+      "explication": "Ɛemmi Ḥmed dit « tlatin dinar » : trente dinars."
+    },
+    {
+      "id": "kab03.q3",
+      "type": "qcm",
+      "question": "Que signifie « Yeɣla aṭas ! » ?",
+      "options": [
+        "C'est très cher !",
+        "C'est très bon !",
+        "C'est gratuit !"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab03.q4",
+      "type": "qcm",
+      "question": "À quel prix Lounis achète-t-il finalement les figues ?",
+      "options": [
+        "20 dinars",
+        "30 dinars",
+        "10 dinars"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab03.q5",
+      "type": "qcm",
+      "question": "Que signifie « Ur bɣiɣ ara » ?",
+      "options": [
+        "Je ne veux pas",
+        "Je veux beaucoup",
+        "Je voudrais le prix"
+      ],
+      "reponse": 0,
+      "explication": "« ur ... ara » encadre le verbe pour dire non."
+    },
+    {
+      "id": "kab03.q6",
+      "type": "ordre",
+      "fr": "Je voudrais des figues.",
+      "phrase": {
+        "cible": "Bɣiɣ tazart"
+      }
+    },
+    {
+      "id": "kab03.q7",
+      "type": "association",
+      "paires": [
+        {
+          "gauche": "aɣrum",
+          "droite": "Pain"
+        },
+        {
+          "gauche": "tamment",
+          "droite": "Miel"
+        },
+        {
+          "gauche": "udi",
+          "droite": "Beurre"
+        },
+        {
+          "gauche": "aksum",
+          "droite": "Viande"
+        },
+        {
+          "gauche": "zzit",
+          "droite": "Huile"
+        }
+      ]
+    }
+  ],
+  "lecture": {
+    "titre": "L'étal de Ɛemmi Ḥmed",
+    "texte": [
+      {
+        "cible": "Deg ssuq n Tizi Wezzu.",
+        "fr": "Au marché de Tizi Ouzou."
+      },
+      {
+        "cible": "Tazart: tlatin dinar.",
+        "fr": "Figues : trente dinars."
+      },
+      {
+        "cible": "Tamment: xemsin dinar.",
+        "fr": "Miel : cinquante dinars."
+      },
+      {
+        "cible": "Udi: ɛecrin dinar.",
+        "fr": "Beurre : vingt dinars."
+      },
+      {
+        "cible": "Yelha aṭas!",
+        "fr": "C'est très bon !"
+      }
+    ],
+    "questions": [
+      {
+        "id": "kab03.l1",
+        "type": "qcm",
+        "question": "Combien coûte la tazart ?",
+        "options": [
+          "30 dinars",
+          "20 dinars",
+          "50 dinars"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab03.l2",
+        "type": "qcm",
+        "question": "Quel produit coûte 50 dinars ?",
+        "options": [
+          "Le miel",
+          "Le beurre",
+          "Les figues"
+        ],
+        "reponse": 0,
+        "explication": "« xemsin » = cinquante."
+      },
+      {
+        "id": "kab03.l3",
+        "type": "qcm",
+        "question": "Que veut dire « Deg ssuq » ?",
+        "options": [
+          "Au marché",
+          "À la maison",
+          "Au café"
+        ],
+        "reponse": 0
+      }
+    ]
+  },
+  "repetition": [
+    "kab.vocab.marche.0001",
+    "kab.vocab.marche.0003",
+    "kab.vocab.marche.0004",
+    "kab.vocab.marche.0009",
+    "kab.vocab.marche.0011",
+    "kab.vocab.marche.0015"
+  ],
+  "grammaire": [
+    {
+      "titre": "Les nombres pour les prix",
+      "explication": "Pour les prix, le kabyle utilise souvent les nombres empruntés à l'arabe : ɛecrin (20), tlatin (30), xemsin (50). Pour compter de petits nombres, on dit yiwen (1), sin (2), kraḍ (3).",
+      "exemples": [
+        {
+          "cible": "ɛecrin dinar",
+          "fr": "vingt dinars"
+        },
+        {
+          "cible": "tlatin dinar",
+          "fr": "trente dinars"
+        },
+        {
+          "cible": "xemsin dinar",
+          "fr": "cinquante dinars"
+        }
+      ]
+    },
+    {
+      "titre": "« ur ... ara » : dire non",
+      "explication": "Pour nier, on place « ur » avant le verbe et « ara » après lui : bɣiɣ (je veux) devient ur bɣiɣ ara (je ne veux pas).",
+      "exemples": [
+        {
+          "cible": "Bɣiɣ aksum.",
+          "fr": "Je veux de la viande."
+        },
+        {
+          "cible": "Ur bɣiɣ ara aksum.",
+          "fr": "Je ne veux pas de viande."
+        }
+      ]
+    },
+    {
+      "titre": "yeɣla, yerxa, yelha : c'est ...",
+      "explication": "Ces petits mots se disent seuls, ou avec « aṭas » (très) derrière pour insister.",
+      "exemples": [
+        {
+          "cible": "Yeɣla aṭas!",
+          "fr": "C'est très cher !"
+        },
+        {
+          "cible": "Yerxa.",
+          "fr": "Ce n'est pas cher."
+        },
+        {
+          "cible": "Yelha!",
+          "fr": "C'est bien !"
+        }
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "Tu es au marché de Tizi Ouzou. Choisis à chaque fois la bonne réponse, sans aide.",
+    "etapes": [
+      {
+        "id": "kab03.m1",
+        "type": "qcm",
+        "question": "Tu veux acheter des figues. Que dis-tu au vendeur ?",
+        "options": [
+          "Bɣiɣ tazart, ma ulac aɣilif",
+          "Ur bɣiɣ ara",
+          "Ar tufat"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab03.m2",
+        "type": "qcm",
+        "question": "Le vendeur dit « Tlatin dinar ». Combien dois-tu payer ?",
+        "options": [
+          "30 dinars",
+          "20 dinars",
+          "50 dinars"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab03.m3",
+        "type": "qcm",
+        "question": "Tu trouves que c'est trop cher.",
+        "options": [
+          "Yeɣla aṭas!",
+          "Yelha!",
+          "Tanemmirt"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab03.m4",
+        "type": "qcm",
+        "question": "On te propose de la viande, mais tu n'en veux pas.",
+        "options": [
+          "Ur bɣiɣ ara aksum",
+          "Bɣiɣ aksum",
+          "Yerxa"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab03.m5",
+        "type": "qcm",
+        "question": "Tu as fini. Que dis-tu en partant ?",
+        "options": [
+          "Tanemmirt, Ɛemmi. Ar tufat!",
+          "Yeɣla aṭas",
+          "Ur bɣiɣ ara"
+        ],
+        "reponse": 0
+      }
+    ]
+  }
+}
