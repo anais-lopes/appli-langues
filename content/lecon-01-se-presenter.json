@@ -1,0 +1,430 @@
+{
+  "type": "lecon",
+  "leconId": "kab.lecon.01",
+  "langue": "kab",
+  "numero": 1,
+  "titre": "Se présenter",
+  "resume": "Saluer, dire son nom et d'où l'on vient.",
+  "niveau": "A0",
+  "version": 1,
+  "emoji": "🙋",
+  "situation": {
+    "contexte": "Yasmina rencontre Lounis à Tizi Ouzou. Ils se saluent, se présentent et disent d'où ils viennent.",
+    "objectif": "Savoir saluer, demander comment ça va, dire son nom et sa ville, et prendre congé."
+  },
+  "personnages": [
+    {
+      "id": "lounis",
+      "nom": "Lounis",
+      "emoji": "👨"
+    },
+    {
+      "id": "yasmina",
+      "nom": "Yasmina",
+      "emoji": "👩"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "d01",
+      "personnage": "lounis",
+      "cible": "Azul fell-am!",
+      "fr": "Bonjour ! (à une femme)"
+    },
+    {
+      "id": "d02",
+      "personnage": "yasmina",
+      "cible": "Azul fell-ak! Amek tettiliḍ?",
+      "fr": "Bonjour ! (à un homme) Comment vas-tu ?"
+    },
+    {
+      "id": "d03",
+      "personnage": "lounis",
+      "cible": "Labas, tanemmirt. Kemm?",
+      "fr": "Ça va, merci. Et toi ?"
+    },
+    {
+      "id": "d04",
+      "personnage": "yasmina",
+      "cible": "Labas, tanemmirt. Isem-iw d Yasmina. Isem-ik d acu?",
+      "fr": "Ça va, merci. Je m'appelle Yasmina. Comment t'appelles-tu ?"
+    },
+    {
+      "id": "d05",
+      "personnage": "lounis",
+      "cible": "Isem-iw d Lounis.",
+      "fr": "Je m'appelle Lounis."
+    },
+    {
+      "id": "d06",
+      "personnage": "lounis",
+      "cible": "Nekk seg Tizi Wezzu. Kemm?",
+      "fr": "Je suis de Tizi Ouzou. Et toi ?"
+    },
+    {
+      "id": "d07",
+      "personnage": "yasmina",
+      "cible": "Nekk seg Bgayet.",
+      "fr": "Je suis de Béjaïa."
+    },
+    {
+      "id": "d08",
+      "personnage": "lounis",
+      "cible": "Ferḥeɣ aṭas.",
+      "fr": "Je suis très content."
+    },
+    {
+      "id": "d09",
+      "personnage": "yasmina",
+      "cible": "Nekk daɣen. Ar tufat!",
+      "fr": "Moi aussi. À demain !"
+    },
+    {
+      "id": "d10",
+      "personnage": "lounis",
+      "cible": "Ar tufat!",
+      "fr": "À demain !"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "kab.vocab.presenter.0001",
+      "cible": "Azul",
+      "fr": "bonjour, salut",
+      "note": "Littéralement « paix ». Se dit à toute heure de la journée."
+    },
+    {
+      "id": "kab.vocab.presenter.0002",
+      "cible": "Azul fell-ak / fell-am",
+      "fr": "bonjour (à un homme / à une femme)",
+      "note": "À plusieurs personnes : Azul fell-awen."
+    },
+    {
+      "id": "kab.vocab.presenter.0003",
+      "cible": "Amek tettiliḍ?",
+      "fr": "comment vas-tu ?"
+    },
+    {
+      "id": "kab.vocab.presenter.0004",
+      "cible": "Labas",
+      "fr": "ça va, bien",
+      "note": "Emprunté à l'arabe, très courant.",
+      "exemple": {
+        "cible": "Labas, tanemmirt.",
+        "fr": "Ça va, merci."
+      }
+    },
+    {
+      "id": "kab.vocab.presenter.0005",
+      "cible": "Tanemmirt",
+      "fr": "merci"
+    },
+    {
+      "id": "kab.vocab.presenter.0006",
+      "cible": "Isem-iw d ...",
+      "fr": "je m'appelle ...",
+      "note": "Littéralement « mon nom est ... ».",
+      "exemple": {
+        "cible": "Isem-iw d Yasmina.",
+        "fr": "Je m'appelle Yasmina."
+      }
+    },
+    {
+      "id": "kab.vocab.presenter.0007",
+      "cible": "Isem-ik d acu?",
+      "fr": "comment t'appelles-tu ? (à un homme)",
+      "note": "À une femme : Isem-im d acu ?"
+    },
+    {
+      "id": "kab.vocab.presenter.0008",
+      "cible": "Nekk",
+      "fr": "moi, je"
+    },
+    {
+      "id": "kab.vocab.presenter.0009",
+      "cible": "Kečč / Kemm",
+      "fr": "toi (homme / femme)",
+      "exemple": {
+        "cible": "Kemm?",
+        "fr": "Et toi ? (à une femme)"
+      }
+    },
+    {
+      "id": "kab.vocab.presenter.0010",
+      "cible": "Nekk seg ...",
+      "fr": "je suis de ...",
+      "note": "« seg » = de, depuis.",
+      "exemple": {
+        "cible": "Nekk seg Tizi Wezzu.",
+        "fr": "Je suis de Tizi Ouzou."
+      }
+    },
+    {
+      "id": "kab.vocab.presenter.0011",
+      "cible": "Tizi Wezzu",
+      "fr": "Tizi Ouzou"
+    },
+    {
+      "id": "kab.vocab.presenter.0012",
+      "cible": "Bgayet",
+      "fr": "Béjaïa"
+    },
+    {
+      "id": "kab.vocab.presenter.0013",
+      "cible": "Ferḥeɣ",
+      "fr": "je suis content(e)",
+      "exemple": {
+        "cible": "Ferḥeɣ aṭas.",
+        "fr": "Je suis très content(e)."
+      }
+    },
+    {
+      "id": "kab.vocab.presenter.0014",
+      "cible": "aṭas",
+      "fr": "beaucoup, très"
+    },
+    {
+      "id": "kab.vocab.presenter.0015",
+      "cible": "daɣen",
+      "fr": "aussi, encore",
+      "exemple": {
+        "cible": "Nekk daɣen.",
+        "fr": "Moi aussi."
+      }
+    },
+    {
+      "id": "kab.vocab.presenter.0016",
+      "cible": "Ih",
+      "fr": "oui"
+    },
+    {
+      "id": "kab.vocab.presenter.0017",
+      "cible": "Uhu",
+      "fr": "non"
+    },
+    {
+      "id": "kab.vocab.presenter.0018",
+      "cible": "Ar tufat",
+      "fr": "à demain, au revoir",
+      "note": "Littéralement « jusqu'à demain »."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "kab01.q1",
+      "type": "qcm",
+      "question": "Que signifie « Azul » ?",
+      "options": [
+        "Bonjour, salut",
+        "Merci",
+        "Au revoir"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab01.q2",
+      "type": "qcm",
+      "question": "Yasmina demande « Amek tettiliḍ ? ». Que veut-elle savoir ?",
+      "options": [
+        "Comment il va",
+        "Comment il s'appelle",
+        "D'où il vient"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab01.q3",
+      "type": "qcm",
+      "question": "D'où vient Lounis ?",
+      "options": [
+        "De Tizi Ouzou",
+        "De Béjaïa",
+        "D'Alger"
+      ],
+      "reponse": 0,
+      "explication": "Il dit « Nekk seg Tizi Wezzu »."
+    },
+    {
+      "id": "kab01.q4",
+      "type": "qcm",
+      "question": "D'où vient Yasmina ?",
+      "options": [
+        "De Béjaïa",
+        "De Tizi Ouzou",
+        "De Paris"
+      ],
+      "reponse": 0,
+      "explication": "Elle dit « Nekk seg Bgayet »."
+    },
+    {
+      "id": "kab01.q5",
+      "type": "qcm",
+      "question": "Quelle réponse est polie quand on te demande « Amek tettiliḍ ? » ?",
+      "options": [
+        "Labas, tanemmirt",
+        "Isem-iw d Lounis",
+        "Ar tufat"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab01.q6",
+      "type": "ordre",
+      "fr": "Je m'appelle Yasmina.",
+      "phrase": {
+        "cible": "Isem-iw d Yasmina"
+      }
+    },
+    {
+      "id": "kab01.q7",
+      "type": "association",
+      "paires": [
+        {
+          "gauche": "Azul",
+          "droite": "Bonjour"
+        },
+        {
+          "gauche": "Tanemmirt",
+          "droite": "Merci"
+        },
+        {
+          "gauche": "Ih",
+          "droite": "Oui"
+        },
+        {
+          "gauche": "Uhu",
+          "droite": "Non"
+        },
+        {
+          "gauche": "Ar tufat",
+          "droite": "À demain"
+        }
+      ]
+    }
+  ],
+  "repetition": [
+    "kab.vocab.presenter.0001",
+    "kab.vocab.presenter.0003",
+    "kab.vocab.presenter.0004",
+    "kab.vocab.presenter.0006",
+    "kab.vocab.presenter.0010",
+    "kab.vocab.presenter.0018"
+  ],
+  "grammaire": [
+    {
+      "titre": "Nekk, kečč, kemm : moi et toi",
+      "explication": "« nekk » veut dire « moi ». Pour « toi », le kabyle distingue : « kečč » à un homme, « kemm » à une femme.",
+      "exemples": [
+        {
+          "cible": "Nekk seg Tizi Wezzu.",
+          "fr": "Moi, je suis de Tizi Ouzou."
+        },
+        {
+          "cible": "Kečč?",
+          "fr": "Et toi ? (à un homme)"
+        },
+        {
+          "cible": "Kemm?",
+          "fr": "Et toi ? (à une femme)"
+        }
+      ]
+    },
+    {
+      "titre": "Azul fell-ak / fell-am / fell-awen",
+      "explication": "On ajoute à « azul fell- » une finale selon la personne : -ak à un homme, -am à une femme, -awen à plusieurs personnes.",
+      "exemples": [
+        {
+          "cible": "Azul fell-ak!",
+          "fr": "Bonjour ! (à un homme)"
+        },
+        {
+          "cible": "Azul fell-am!",
+          "fr": "Bonjour ! (à une femme)"
+        },
+        {
+          "cible": "Azul fell-awen!",
+          "fr": "Bonjour ! (à plusieurs personnes)"
+        }
+      ]
+    },
+    {
+      "titre": "« d » : c'est, je suis (devant un nom)",
+      "explication": "Pour dire qui est quelqu'un, le kabyle place « d » devant le nom : il n'y a pas de verbe « être » dans ces phrases. « Isem-iw d Lounis » = mon nom est Lounis.",
+      "exemples": [
+        {
+          "cible": "Isem-iw d Lounis.",
+          "fr": "Je m'appelle Lounis."
+        },
+        {
+          "cible": "Nekk d Yasmina.",
+          "fr": "Je suis Yasmina."
+        },
+        {
+          "cible": "Isem-ik d acu?",
+          "fr": "Comment t'appelles-tu ? (litt. ton nom est quoi ?)"
+        }
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "Tu rencontres quelqu'un à Tizi Ouzou. Choisis à chaque fois la bonne réponse, sans aide.",
+    "etapes": [
+      {
+        "id": "kab01.m1",
+        "type": "qcm",
+        "question": "Quelqu'un te salue. Que réponds-tu ?",
+        "options": [
+          "Azul! Amek tettiliḍ?",
+          "Ar tufat",
+          "Uhu"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab01.m2",
+        "type": "qcm",
+        "question": "On te demande « Amek tettiliḍ ? ». Tu vas bien.",
+        "options": [
+          "Labas, tanemmirt",
+          "Isem-iw d Lounis",
+          "Nekk seg Bgayet"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab01.m3",
+        "type": "qcm",
+        "question": "Tu veux demander son nom à un homme.",
+        "options": [
+          "Isem-ik d acu?",
+          "Isem-im d acu?",
+          "Amek tettiliḍ?"
+        ],
+        "reponse": 0,
+        "explication": "« -ik » = ton (à un homme), « -im » = ton (à une femme)."
+      },
+      {
+        "id": "kab01.m4",
+        "type": "qcm",
+        "question": "Tu viens de Tizi Ouzou. Comment le dis-tu ?",
+        "options": [
+          "Nekk seg Tizi Wezzu",
+          "Isem-iw d Tizi",
+          "Ih, tanemmirt"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab01.m5",
+        "type": "qcm",
+        "question": "Tu pars. Que dis-tu ?",
+        "options": [
+          "Ar tufat!",
+          "Azul!",
+          "Ferḥeɣ"
+        ],
+        "reponse": 0
+      }
+    ]
+  }
+}
