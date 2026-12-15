@@ -1,7 +1,9 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { db } from '../db/db';
 import type { Card, Competence, Langue } from '../db/schema';
+import type { Lecon } from '../content/lecon';
 import type { Pack, VocabItem } from '../content/schema';
+import { elementsGrammaire, type ElementGram, type Famille } from '../grammaire';
 import { noterCarte, type Note } from '../srs/fsrs';
 import { choisirCartes, type ModeRevision } from '../srs/session';
 import { Mot } from '../ui/Mot';
@@ -10,6 +12,8 @@ import { BoutonAudio } from '../ui/BoutonAudio';
 interface Props {
   langue: Langue;
   packs: Pack[];
+  lecons: Lecon[];
+  famille: Famille;
   mode: ModeRevision;
   /** Ids des mots ciblés (modes « derniere » et « lecon »). */
   itemIds: string[];
@@ -36,8 +40,18 @@ const IconeMoitie = () => (
   </svg>
 );
 
+interface Faces {
+  etiquette?: string;
+  recto: ReactNode;
+  verso: ReactNode;
+  long?: boolean;
+  audio?: { texte: string; fichier?: string };
+  details: ReactNode;
+  resume: { node: ReactNode; fr: string };
+}
+
 /** Une session de révision : au plus TAILLE_SESSION cartes, les cartes ratées reviennent dans la session. */
-export function Revision({ langue, packs, mode, itemIds, onFini, onSegment }: Props) {
+export function Revision({ langue, packs, lecons, famille, mode, itemIds, onFini, onSegment }: Props) {
   const [file, setFile] = useState<Card[] | null>(null);
   const [initial, setInitial] = useState(0);
   const [rejouees, setRejouees] = useState(0);
@@ -51,19 +65,85 @@ export function Revision({ langue, packs, mode, itemIds, onFini, onSegment }: Pr
 
   const items = new Map<string, VocabItem>();
   packs.forEach((p) => p.vocabulaire.forEach((v) => items.set(v.id, v)));
+  const gram = famille === 'grammaire' ? elementsGrammaire(lecons.filter((l) => l.langue === langue)) : new Map<string, ElementGram>();
+  const connu = (id?: string | null): boolean => Boolean(id) && (famille === 'grammaire' ? gram.has(id!) : items.has(id!));
+
+  /** Ce qu'on affiche pour une carte : recto, verso, audio éventuel, détails et résumé (liste des cartes ratées). */
+  const faces = (id: string, sens: Card['sens']): Faces | null => {
+    const g = gram.get(id);
+    if (g) {
+      const ex = g.exemple;
+      if (ex) {
+        const cible = <Mot m={ex} grand />;
+        return {
+          etiquette: sens === 'fr-cible' ? 'Traduis' : 'Que veut dire cette phrase ?',
+          recto: sens === 'fr-cible' ? ex.fr : cible,
+          verso: sens === 'fr-cible' ? cible : ex.fr,
+          long: sens === 'fr-cible',
+          audio: { texte: ex.ecriture ?? ex.cible },
+          details: (
+            <div className="detail-gram muted">
+              <strong>{g.regle}</strong>
+              <div>{g.explication}</div>
+            </div>
+          ),
+          resume: { node: <Mot m={ex} />, fr: ex.fr },
+        };
+      }
+      return {
+        etiquette: 'Rappelle la règle',
+        recto: g.regle,
+        verso: g.explication,
+        long: true,
+        details: (
+          <div className="detail-gram">
+            {g.exemples.map((x, k) => (
+              <div key={k} className="exemple">
+                <Mot m={x} />
+                <div className="muted">{x.fr}</div>
+              </div>
+            ))}
+          </div>
+        ),
+        resume: { node: <span>{g.regle}</span>, fr: '' },
+      };
+    }
+    const v = items.get(id);
+    if (!v) return null;
+    const cible = <Mot m={v} grand />;
+    return {
+      recto: sens === 'cible-fr' ? cible : v.fr,
+      verso: sens === 'cible-fr' ? v.fr : cible,
+      audio: { texte: v.ecriture ?? v.cible, fichier: v.audio },
+      details: (
+        <>
+          {v.translit && <div className="muted">{v.translit}</div>}
+          {v.note && <div className="muted">{v.note}</div>}
+          {v.exemple && (
+            <div className="muted">
+              <Mot m={v.exemple} />
+              <br />
+              {v.exemple.fr}
+            </div>
+          )}
+        </>
+      ),
+      resume: { node: <Mot m={v} />, fr: v.fr },
+    };
+  };
 
   useEffect(() => {
     void (async () => {
       await onSegment('revision');
       const toutes = await db.cards.where('langue').equals(langue).toArray();
-      const connues = toutes.filter((c) => c.itemId && items.has(c.itemId));
+      const connues = toutes.filter((c) => connu(c.itemId));
       const choisies = choisirCartes(connues, mode, new Set(itemIds), Date.now());
       setInitial(choisies.length);
       setFile(choisies);
       debut.current = Date.now();
     })();
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [langue, mode]);
+  }, [langue, mode, famille]);
 
   if (!file) return <p className="muted">Chargement…</p>;
 
@@ -87,11 +167,11 @@ export function Revision({ langue, packs, mode, itemIds, onFini, onSegment }: Pr
           <div className="liste-ratees">
             <strong>À retravailler</strong>
             {ratees.map((id) => {
-              const m = items.get(id)!;
-              return (
+              const r = faces(id, 'cible-fr')?.resume;
+              return r && (
                 <div key={id} className="ratee">
-                  <Mot m={m} />
-                  <span className="fr-ligne">{m.fr}</span>
+                  {r.node}
+                  <span className="fr-ligne">{r.fr}</span>
                 </div>
               );
             })}
@@ -106,18 +186,15 @@ export function Revision({ langue, packs, mode, itemIds, onFini, onSegment }: Pr
   }
 
   const carte = file[0];
-  const item = carte.itemId ? items.get(carte.itemId) : undefined;
-  if (!item) return null;
+  const f = carte.itemId ? faces(carte.itemId, carte.sens) : null;
+  if (!f) return null;
 
   const total = initial + rejouees;
-  const cibleNode = <Mot m={item} grand />;
-  const recto = carte.sens === 'cible-fr' ? cibleNode : item.fr;
-  const verso = carte.sens === 'cible-fr' ? item.fr : cibleNode;
 
   const noter = async (note: Note) => {
     if (enNotation.current) return; // double appui : une seule note par carte
     enNotation.current = true;
-    if (note < 3) setRatees((r) => (r.includes(item.id) ? r : [...r, item.id]));
+    if (note < 3 && carte.itemId) setRatees((r) => (r.includes(carte.itemId!) ? r : [...r, carte.itemId!]));
     const maj = await noterCarte(db, carte, note, Date.now() - debut.current);
     const premiere = !dejaNotees.current.has(carte.id);
     dejaNotees.current.add(carte.id);
@@ -144,20 +221,13 @@ export function Revision({ langue, packs, mode, itemIds, onFini, onSegment }: Pr
         <div className="muted">{vus + 1} / {total}</div>
         <div className="barre"><span style={{ width: `${(vus / total) * 100}%` }} /></div>
       </div>
-      <div className="recto">{recto}</div>
+      {f.etiquette && <div className="etiquette">{f.etiquette}</div>}
+      <div className={`recto ${f.long ? 'long' : ''}`}>{f.recto}</div>
       {retourne ? (
         <>
-          <div className="verso">{verso}</div>
-          <BoutonAudio texte={item.ecriture ?? item.cible} langue={langue} fichier={item.audio} />
-          {item.translit && <div className="muted">{item.translit}</div>}
-          {item.note && <div className="muted">{item.note}</div>}
-          {item.exemple && (
-            <div className="muted">
-              <Mot m={item.exemple} />
-              <br />
-              {item.exemple.fr}
-            </div>
-          )}
+          <div className={`verso ${f.long ? 'long' : ''}`}>{f.verso}</div>
+          {f.audio && <BoutonAudio texte={f.audio.texte} langue={langue} fichier={f.audio.fichier} />}
+          {f.details}
           <div className="notes" style={{ gridTemplateColumns: 'repeat(3, 1fr)' }}>
             <button
               className="n1"
