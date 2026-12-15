@@ -2,6 +2,7 @@ import type { Attempt, Card, Competence, Langue, Progress } from './db/schema';
 import type { Lecon } from './content/lecon';
 import type { VocabItem } from './content/schema';
 import { activitesDe } from './progression';
+import { estCarteGrammaire, type Famille } from './grammaire';
 import { estFaible, resumerRevision, type ModeRevision } from './srs/session';
 
 /**
@@ -116,7 +117,7 @@ export interface StatLecon {
 
 /* ---------- plan d'apprentissage ---------- */
 
-export type Action = { type: 'reviser'; mode: ModeRevision; ids?: string[] } | { type: 'lecon'; leconId: string };
+export type Action = { type: 'reviser'; mode: ModeRevision; ids?: string[]; famille?: Famille } | { type: 'lecon'; leconId: string };
 
 export interface Suggestion {
   id: string;
@@ -199,7 +200,7 @@ function statLecons(d: DonneesStats, attempts: readonly Attempt[], cartes: reado
     });
 }
 
-function statCompetences(d: DonneesStats, attempts: readonly Attempt[], cartes: readonly Card[]): StatCompetence[] {
+function statCompetences(d: DonneesStats, attempts: readonly Attempt[], cartes: readonly Card[], cartesGram: readonly Card[]): StatCompetence[] {
   const depuisTentatives = (competence: Competence, base: string): StatCompetence => {
     const r = attempts.filter((a) => a.competence === competence).sort((a, b) => b.date - a.date).slice(0, 60);
     const score = r.length ? pct(r.filter((a) => a.correct).length / r.length) : null;
@@ -219,17 +220,30 @@ function statCompetences(d: DonneesStats, attempts: readonly Attempt[], cartes: 
 
   const avecGrammaire = d.lecons.filter((l) => l.grammaire.length > 0);
   const gFaites = avecGrammaire.filter((l) => d.progs.get(l.leconId)?.activites?.includes('grammaire')).length;
-  const scoreGram = avecGrammaire.length ? pct(gFaites / avecGrammaire.length) : null;
   // pas d'exercice noté : on ne peut parler ni de maîtrise ni de difficulté
   const niveauGram: NiveauCompetence = gFaites > 0 ? 'en-progres' : 'non-evaluee';
-  const grammaire: StatCompetence = {
-    competence: 'grammaire',
-    libelle: LIBELLES_COMPETENCE.grammaire,
-    score: scoreGram,
-    essais: gFaites,
-    niveau: niveauGram,
-    base: 'Leçons de grammaire terminées (pas encore d\'exercice noté : ce n\'est donc pas une mesure de maîtrise).',
-  };
+  const grevues = cartesGram.filter((c) => c.fsrs.reps > 0);
+  const scoreCartesGram = grevues.length ? pct(moyenne(grevues.map(maitriseCarte))) : null;
+  const grammaire: StatCompetence =
+    scoreCartesGram !== null
+      ? {
+          competence: 'grammaire',
+          libelle: LIBELLES_COMPETENCE.grammaire,
+          score: scoreCartesGram,
+          essais: grevues.length,
+          niveau: niveauDe(scoreCartesGram, grevues.length, 8),
+          base: 'Tes cartes de grammaire et de conjugaison : une carte compte davantage à chaque révision réussie.',
+        }
+      : {
+          competence: 'grammaire',
+          libelle: LIBELLES_COMPETENCE.grammaire,
+          score: null,
+          essais: gFaites,
+          niveau: niveauGram,
+          base: gFaites > 0
+            ? 'Leçons de grammaire lues. Révise-les dans Révision > Grammaire pour mesurer ta maîtrise.'
+            : 'Pas encore de leçon de grammaire terminée.',
+        };
 
   const ecrite: StatCompetence = {
     competence: 'expression-ecrite',
@@ -282,6 +296,7 @@ function suggerer(
   competences: StatCompetence[],
   dues: number,
   nbDifficiles: number,
+  gram: { dues: number; faibles: number },
 ): Suggestion[] {
   const r: Suggestion[] = [];
   const ouvrir = (l: StatLecon): Action => ({ type: 'lecon', leconId: l.lecon.leconId });
@@ -292,6 +307,14 @@ function suggerer(
       id: 'dues', icone: '🔁', titre: `Révise tes ${dues} carte${s(dues)} du jour`,
       detail: 'Les révisions espacées fixent le vocabulaire : le mieux est de les faire chaque jour.',
       bouton: 'Réviser', action: { type: 'reviser', mode: 'tout' },
+    });
+  }
+
+  if (gram.dues > 0) {
+    r.push({
+      id: 'dues-grammaire', icone: '✏️', titre: `Révise ta grammaire : ${gram.dues} carte${s(gram.dues)}`,
+      detail: 'Règles et phrases types des leçons déjà faites.',
+      bouton: 'Réviser', action: { type: 'reviser', mode: 'tout', famille: 'grammaire' },
     });
   }
 
@@ -326,7 +349,13 @@ function suggerer(
 
   const faible = competences.filter((c) => c.niveau === 'a-travailler').sort((a, b) => (a.score ?? 0) - (b.score ?? 0))[0];
   if (faible) {
-    if (faible.competence === 'vocabulaire') {
+    if (faible.competence === 'grammaire') {
+      r.push({
+        id: 'comp-grammaire', icone: '🎯', titre: 'Travaille ta grammaire',
+        detail: `Maîtrise de tes règles et phrases types : ${faible.score} %.`,
+        bouton: 'Réviser', action: { type: 'reviser', mode: gram.faibles > 0 ? 'faibles' : 'tout', famille: 'grammaire' },
+      });
+    } else if (faible.competence === 'vocabulaire') {
       r.push({
         id: 'comp-vocabulaire', icone: '📖', titre: 'Travaille ton vocabulaire',
         detail: `Maîtrise des mots : ${faible.score} %. Les révisions régulières sont le meilleur remède.`,
@@ -378,7 +407,8 @@ export function calculerStats(d: DonneesStats): ResultatStats {
   const cartes = d.cards.filter((c) => c.langue === d.langue && actif(c) && c.itemId && d.items.has(c.itemId));
 
   const lecons = statLecons(d, attempts, cartes);
-  const competences = statCompetences(d, attempts, cartes);
+  const cartesGram = d.cards.filter((c) => c.langue === d.langue && actif(c) && estCarteGrammaire(c));
+  const competences = statCompetences(d, attempts, cartes, cartesGram);
   const { liste, total } = motsDifficiles(cartes, d.items, d.lecons);
   const dues = resumerRevision(cartes, now).dues;
 
@@ -396,5 +426,5 @@ export function calculerStats(d: DonneesStats): ResultatStats {
     cartesDues: dues,
   };
 
-  return { competences, lecons, motsDifficiles: liste, nbMotsDifficiles: total, resume, suggestions: suggerer(lecons, competences, dues, total) };
+  return { competences, lecons, motsDifficiles: liste, nbMotsDifficiles: total, resume, suggestions: suggerer(lecons, competences, dues, total, { dues: resumerRevision(cartesGram, now).dues, faibles: cartesGram.filter(estFaible).length }) };
 }
