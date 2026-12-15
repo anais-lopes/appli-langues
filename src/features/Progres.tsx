@@ -94,13 +94,14 @@ export function Progres({ packs, lecons, langue, onLangue, onAction }: Props) {
             <strong>{c.libelle}</strong>
             <span className={`puce ${NIVEAUX[c.niveau].classe}`}>{NIVEAUX[c.niveau].nom}</span>
           </div>
-          {c.competence !== 'grammaire' && c.niveau !== 'non-evaluee' && (
+          {c.score !== null && c.niveau !== 'non-evaluee' ? (
             <>
               <div className="jauge"><span style={{ width: `${c.score}%` }} /></div>
               <div className="muted">{c.score} % · {c.base}</div>
             </>
+          ) : (
+            <div className="muted">{c.base}</div>
           )}
-          {(c.competence === 'grammaire' || c.niveau === 'non-evaluee') && <div className="muted">{c.base}</div>}
         </div>
       ))}
 
