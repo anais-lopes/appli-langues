@@ -1,9 +1,11 @@
 import { useEffect, useMemo, useState } from 'react';
 import { db } from '../db/db';
 import type { Card, Competence, Langue, Progress } from '../db/schema';
+import type { Lecon } from '../content/lecon';
 import type { Pack } from '../content/schema';
+import { elementsDeLecon, type Famille } from '../grammaire';
 import { lireProgressions } from '../progression';
-import { creerCartesManquantes } from '../srs/fsrs';
+import { creerCartesGrammaire, creerCartesManquantes } from '../srs/fsrs';
 import { choisirCartes, derniereLecon, resumerRevision, TAILLE_SESSION, type ModeRevision } from '../srs/session';
 import { ChoixLangue } from '../ui/ChoixLangue';
 import { Revision } from './Revision';
@@ -11,10 +13,12 @@ import { Revision } from './Revision';
 export interface DemandeRevision {
   mode: ModeRevision;
   ids?: string[];
+  famille?: Famille;
 }
 
 interface Props {
   packs: Pack[];
+  lecons: Lecon[];
   langue: Langue;
   onLangue: (l: Langue) => void;
   /** Révision demandée depuis le plan d'apprentissage : la session démarre directement. */
@@ -30,36 +34,39 @@ function quand(ts: number, now: number): string {
   return j <= 1 ? 'demain' : `dans ${j} jours`;
 }
 
-export function RevisionHub({ packs, langue, onLangue, demande, onSegment }: Props) {
+export function RevisionHub({ packs, lecons, langue, onLangue, demande, onSegment }: Props) {
+  const [famille, setFamille] = useState<Famille>(demande?.famille ?? 'vocab');
   const [session, setSession] = useState<DemandeRevision | null>(demande);
   const [run, setRun] = useState(0);
   const [donnees, setDonnees] = useState<{ langue: Langue; cartes: Card[]; progs: Map<string, Progress> } | null>(null);
 
   const packsLangue = useMemo(() => packs.filter((p) => p.langue === langue), [packs, langue]);
+  const leconsLangue = useMemo(() => lecons.filter((l) => l.langue === langue), [lecons, langue]);
 
   // (re)charge les cartes et la progression au retour sur l'écran de choix
   useEffect(() => {
     if (session) return;
     let actif = true;
     void (async () => {
+      const progs = await lireProgressions(db, langue);
       // les packs de vocabulaire « libres » (hors leçons) ont leurs cartes créées d'office ;
       // celles des leçons sont créées quand on termine l'activité « Vocabulaire ».
       const libres = packsLangue.filter((p) => p.theme !== 'lecon').flatMap((p) => p.vocabulaire.map((v) => v.id));
       if (libres.length) await creerCartesManquantes(db, langue, libres);
-      const [cartes, progs] = await Promise.all([
-        db.cards.where('langue').equals(langue).toArray(),
-        lireProgressions(db, langue),
-      ]);
+      // la grammaire d'une leçon entre dans les révisions quand on a terminé son activité « Grammaire »
+      const faites = leconsLangue.filter((l) => progs.get(l.leconId)?.activites?.includes('grammaire'));
+      if (faites.length) await creerCartesGrammaire(db, langue, faites);
+      const cartes = await db.cards.where('langue').equals(langue).toArray();
       if (actif) setDonnees({ langue, cartes, progs });
     })();
     return () => {
       actif = false;
     };
-  }, [langue, session, packsLangue]);
+  }, [langue, session, packsLangue, leconsLangue]);
 
   const lancer = (d: DemandeRevision) => {
     setRun((r) => r + 1);
-    setSession(d);
+    setSession({ ...d, famille });
   };
 
   if (session) {
@@ -70,6 +77,8 @@ export function RevisionHub({ packs, langue, onLangue, demande, onSegment }: Pro
           key={`${langue}-${run}`}
           langue={langue}
           packs={packsLangue}
+          lecons={leconsLangue}
+          famille={session.famille ?? 'vocab'}
           mode={session.mode}
           itemIds={session.ids ?? []}
           onFini={() => setSession(null)}
@@ -82,32 +91,44 @@ export function RevisionHub({ packs, langue, onLangue, demande, onSegment }: Pro
   const choix = () => {
     if (!donnees || donnees.langue !== langue) return <p className="muted">Chargement…</p>;
     const now = Date.now();
-    const mots = new Set(packsLangue.flatMap((p) => p.vocabulaire.map((v) => v.id)));
-    const suivies = donnees.cartes.filter((c) => c.itemId && mots.has(c.itemId) && !c.suspendue && !c.deletedAt);
+    const gram = famille === 'grammaire';
+
+    // les « groupes » : thèmes de vocabulaire, ou leçons pour la grammaire
+    const groupes = gram
+      ? leconsLangue
+          .map((l) => ({ id: l.leconId, titre: `${l.numero}. ${l.titre}`, ids: elementsDeLecon(l).map((e) => e.id) }))
+          .filter((g) => g.ids.length > 0)
+      : packsLangue.map((p) => ({ id: p.packId, titre: p.titre, ids: p.vocabulaire.map((v) => v.id) }));
+    const connus = new Set(groupes.flatMap((g) => g.ids));
+    const suivies = donnees.cartes.filter((c) => c.itemId && connus.has(c.itemId) && !c.suspendue && !c.deletedAt);
     const resume = resumerRevision(suivies, now);
     const nb = (mode: ModeRevision, ids: string[] = []) =>
       choisirCartes(suivies, mode, new Set(ids), now, Number.MAX_SAFE_INTEGER).length;
 
-    const derniere = derniereLecon(donnees.progs.values());
-    const packDerniere = derniere ? packsLangue.find((p) => p.packId === derniere.uniteId) : undefined;
-    const idsDerniere = packDerniere?.vocabulaire.map((v) => v.id) ?? [];
-    const faibles = nb('faibles');
-    const themes = packsLangue
-      .map((p) => {
-        const ids = p.vocabulaire.map((v) => v.id);
-        const dues = suivies.filter((c) => ids.includes(c.itemId!) && c.fsrs.due <= now).length;
-        return { pack: p, ids, cartes: nb('lecon', ids), dues };
-      })
-      .filter((t) => t.cartes > 0);
-
     if (resume.suivies === 0) {
       return (
         <section className="carte-ui du-jour">
-          <p>Tu n'as pas encore de cartes dans cette langue.</p>
-          <p className="muted">Termine l'activité « Vocabulaire » d'une leçon pour commencer.</p>
+          <p>Tu n'as pas encore de cartes {gram ? 'de grammaire' : 'de vocabulaire'} dans cette langue.</p>
+          <p className="muted">
+            {gram
+              ? 'Termine l\'activité « Grammaire » d\'une leçon : ses règles et ses phrases types arriveront ici.'
+              : 'Termine l\'activité « Vocabulaire » d\'une leçon pour commencer.'}
+          </p>
         </section>
       );
     }
+
+    const derniere = gram ? null : derniereLecon(donnees.progs.values());
+    const packDerniere = derniere ? packsLangue.find((p) => p.packId === derniere.uniteId) : undefined;
+    const idsDerniere = packDerniere?.vocabulaire.map((v) => v.id) ?? [];
+    const faibles = nb('faibles');
+    const parGroupe = groupes
+      .map((g) => ({
+        ...g,
+        cartes: nb('lecon', g.ids),
+        dues: suivies.filter((c) => g.ids.includes(c.itemId!) && c.fsrs.due <= now).length,
+      }))
+      .filter((g) => g.cartes > 0);
 
     return (
       <>
@@ -132,7 +153,7 @@ export function RevisionHub({ packs, langue, onLangue, demande, onSegment }: Pro
         <button type="button" className="carte-ui activite" disabled={faibles === 0} style={faibles === 0 ? { opacity: 0.55 } : undefined} onClick={() => lancer({ mode: 'faibles' })}>
           <span className="ic ic-rose">💪</span>
           <span className="corps">
-            <span className="titre">Mes mots difficiles</span>
+            <span className="titre">{gram ? 'Mes points difficiles' : 'Mes mots difficiles'}</span>
             <span className="muted">{faibles > 0 ? `${faibles} carte(s) oubliée(s) ou difficile(s)` : 'Aucun pour l\'instant.'}</span>
           </span>
         </button>
@@ -146,12 +167,12 @@ export function RevisionHub({ packs, langue, onLangue, demande, onSegment }: Pro
           </button>
         )}
 
-        {themes.length > 0 && <h3>Par leçon ou thème</h3>}
-        {themes.map((t) => (
-          <button key={t.pack.packId} type="button" className="carte-ui activite" onClick={() => lancer({ mode: 'lecon', ids: t.ids })}>
+        {parGroupe.length > 0 && <h3>{gram ? 'Par leçon' : 'Par leçon ou thème'}</h3>}
+        {parGroupe.map((g) => (
+          <button key={g.id} type="button" className="carte-ui activite" onClick={() => lancer({ mode: 'lecon', ids: g.ids })}>
             <span className="corps">
-              <span className="titre">{t.pack.titre}</span>
-              <span className="muted">{t.cartes} cartes{t.dues ? ` · ${t.dues} à revoir` : ''}</span>
+              <span className="titre">{g.titre}</span>
+              <span className="muted">{g.cartes} cartes{g.dues ? ` · ${g.dues} à revoir` : ''}</span>
             </span>
           </button>
         ))}
@@ -162,6 +183,10 @@ export function RevisionHub({ packs, langue, onLangue, demande, onSegment }: Pro
   return (
     <>
       <h2>Révision</h2>
+      <div className="segments" role="tablist">
+        <button type="button" role="tab" aria-selected={famille === 'vocab'} className={famille === 'vocab' ? 'actif' : ''} onClick={() => setFamille('vocab')}>Vocabulaire</button>
+        <button type="button" role="tab" aria-selected={famille === 'grammaire'} className={famille === 'grammaire' ? 'actif' : ''} onClick={() => setFamille('grammaire')}>Grammaire</button>
+      </div>
       <ChoixLangue langue={langue} onChange={onLangue} />
       {choix()}
     </>
