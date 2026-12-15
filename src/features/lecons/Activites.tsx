@@ -36,7 +36,9 @@ export function Dialogue({ lecon, onTermine }: { lecon: Lecon; onTermine: () => 
         {erreur && <span className="muted" role="alert">{erreur}</span>}
       </div>
       <div className="filtres">
-        <button type="button" aria-pressed={translit} className={translit ? 'actif' : ''} onClick={() => setTranslit(!translit)}>Translittération</button>
+        {lecon.dialogue.some((r) => r.ecriture) && (
+          <button type="button" aria-pressed={translit} className={translit ? 'actif' : ''} onClick={() => setTranslit(!translit)}>Translittération</button>
+        )}
         <button type="button" aria-pressed={trad} className={trad ? 'actif' : ''} onClick={() => setTrad(!trad)}>Traduction</button>
       </div>
       <div className="dialogue">
