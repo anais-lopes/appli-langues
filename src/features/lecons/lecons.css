@@ -33,7 +33,7 @@ button.lecon, button.activite, button.reprendre { width: 100%; text-align: left;
 .activite, .reprendre { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; padding: 12px; }
 .reprendre { margin-top: 10px; background: linear-gradient(135deg, var(--surface-2), var(--surface)); }
 .activite .corps, .reprendre .corps { flex: 1; min-width: 0; display: flex; flex-direction: column; }
-.activite .titre, .reprendre .titre { font-weight: 800; }
+.activite .titre, .reprendre .titre { font-weight: 600; }
 .ic { width: 44px; height: 44px; border-radius: 14px; display: grid; place-items: center; font-size: 1.3rem; flex: none; }
 .ic-violet { background: var(--lavande); }
 .ic-bleu { background: var(--bleu-pale); }
