@@ -1,0 +1,560 @@
+{
+  "type": "lecon",
+  "leconId": "ar.lecon.21",
+  "langue": "ar",
+  "numero": 21,
+  "titre": "Comparer au centre commercial",
+  "resume": "Dire moins cher, plus grand, meilleur ; choisir entre deux articles.",
+  "niveau": "A1",
+  "version": 1,
+  "emoji": "⚖️",
+  "situation": {
+    "contexte": "Sara et Maryam sont au centre commercial. Elles comparent deux sacs : un noir et un blanc. Sara hésite, puis choisit le moins cher.",
+    "objectif": "Savoir comparer deux choses (moins cher, plus grand, meilleur), dire ce que l'on préfère et utiliser « le moins cher »."
+  },
+  "personnages": [
+    {
+      "id": "sara",
+      "nom": "Sara",
+      "emoji": "👩"
+    },
+    {
+      "id": "maryam",
+      "nom": "Maryam",
+      "emoji": "👩"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "d01",
+      "personnage": "sara",
+      "cible": "ish-shanta is-sooda 7ilwa! bikam?",
+      "ecriture": "الشنطة السودا حلوة! بكم؟",
+      "fr": "Le sac noir est joli ! C'est combien ?"
+    },
+    {
+      "id": "d02",
+      "personnage": "maryam",
+      "cible": "miyya w khamseen dirham. ghaalya wayid!",
+      "ecriture": "مية وخمسين درهم. غالية وايد!",
+      "fr": "Cent cinquante dirhams. Elle est très chère !"
+    },
+    {
+      "id": "d03",
+      "personnage": "sara",
+      "cible": "w il-baydha? bikam?",
+      "ecriture": "والبيضا؟ بكم؟",
+      "fr": "Et la blanche ? C'est combien ?"
+    },
+    {
+      "id": "d04",
+      "personnage": "maryam",
+      "cible": "sitteen dirham bas. arkhas min is-sooda",
+      "ecriture": "ستين درهم بس. ارخص من السودا",
+      "fr": "Soixante dirhams seulement. Elle est moins chère que la noire."
+    },
+    {
+      "id": "d05",
+      "personnage": "sara",
+      "cible": "bas is-sooda akbar w a7san",
+      "ecriture": "بس السودا اكبر واحسن",
+      "fr": "Mais la noire est plus grande et meilleure."
+    },
+    {
+      "id": "d06",
+      "personnage": "maryam",
+      "cible": "la, il-baydha khafeefa w 7ilwa",
+      "ecriture": "لا، البيضا خفيفة وحلوة",
+      "fr": "Non, la blanche est légère et jolie."
+    },
+    {
+      "id": "d07",
+      "personnage": "sara",
+      "cible": "tamaam. abi il-arkhas",
+      "ecriture": "تمام. ابي الارخص",
+      "fr": "D'accord. Je veux la moins chère."
+    },
+    {
+      "id": "d08",
+      "personnage": "maryam",
+      "cible": "yalla! mumkin nishrab gahwa?",
+      "ecriture": "يلا! ممكن نشرب قهوة؟",
+      "fr": "Allez ! On peut boire un café ?"
+    },
+    {
+      "id": "d09",
+      "personnage": "sara",
+      "cible": "akeed! a7ibb il-gahwa akthar min ish-shaay",
+      "ecriture": "اكيد! احب القهوة اكثر من الشاي",
+      "fr": "Bien sûr ! J'aime le café plus que le thé."
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ar.vocab.muqarana.0001",
+      "cible": "arkhas",
+      "ecriture": "ارخص",
+      "fr": "moins cher",
+      "note": "Invariable : il ne change pas au féminin.",
+      "exemple": {
+        "cible": "il-baydha arkhas",
+        "ecriture": "البيضا ارخص",
+        "fr": "La blanche est moins chère."
+      }
+    },
+    {
+      "id": "ar.vocab.muqarana.0002",
+      "cible": "aghla",
+      "ecriture": "اغلى",
+      "fr": "plus cher"
+    },
+    {
+      "id": "ar.vocab.muqarana.0003",
+      "cible": "akbar",
+      "ecriture": "اكبر",
+      "fr": "plus grand"
+    },
+    {
+      "id": "ar.vocab.muqarana.0004",
+      "cible": "asghar",
+      "ecriture": "اصغر",
+      "fr": "plus petit"
+    },
+    {
+      "id": "ar.vocab.muqarana.0005",
+      "cible": "a7san",
+      "ecriture": "احسن",
+      "fr": "meilleur, mieux",
+      "exemple": {
+        "cible": "hadha a7san",
+        "ecriture": "هذا احسن",
+        "fr": "Celui-ci est mieux."
+      }
+    },
+    {
+      "id": "ar.vocab.muqarana.0006",
+      "cible": "min",
+      "ecriture": "من",
+      "fr": "que (dans une comparaison)",
+      "note": "Déjà vu avec le sens « de » : ana min dubai.",
+      "exemple": {
+        "cible": "arkhas min is-sooda",
+        "ecriture": "ارخص من السودا",
+        "fr": "Moins cher que la noire."
+      }
+    },
+    {
+      "id": "ar.vocab.muqarana.0007",
+      "cible": "akthar",
+      "ecriture": "اكثر",
+      "fr": "plus"
+    },
+    {
+      "id": "ar.vocab.muqarana.0008",
+      "cible": "il-arkhas",
+      "ecriture": "الارخص",
+      "fr": "le moins cher",
+      "note": "« il- » + comparatif = le plus ... / le moins ..."
+    },
+    {
+      "id": "ar.vocab.muqarana.0009",
+      "cible": "ish-shanta",
+      "ecriture": "الشنطة",
+      "fr": "le sac",
+      "note": "Féminin : on dit ish-shanta il-baydha, is-sooda."
+    },
+    {
+      "id": "ar.vocab.muqarana.0010",
+      "cible": "khafeef / khafeefa",
+      "ecriture": "خفيف / خفيفة",
+      "fr": "léger / légère"
+    },
+    {
+      "id": "ar.vocab.muqarana.0011",
+      "cible": "thageel / thageela",
+      "ecriture": "ثقيل / ثقيلة",
+      "fr": "lourd / lourde",
+      "note": "ق se prononce « g » dans le Golfe."
+    },
+    {
+      "id": "ar.vocab.muqarana.0012",
+      "cible": "a7ibb ... akthar min ...",
+      "ecriture": "احب ... اكثر من ...",
+      "fr": "j'aime ... plus que ...",
+      "exemple": {
+        "cible": "a7ibb il-gahwa akthar min ish-shaay",
+        "ecriture": "احب القهوة اكثر من الشاي",
+        "fr": "J'aime le café plus que le thé."
+      }
+    },
+    {
+      "id": "ar.vocab.muqarana.0013",
+      "cible": "il-awwal / ith-thaani",
+      "ecriture": "الاول / الثاني",
+      "fr": "le premier / le deuxième"
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "ar21.q1",
+      "type": "qcm",
+      "question": "Que demande Sara au début ?",
+      "ecoute": {
+        "cible": "ish-shanta is-sooda 7ilwa! bikam?",
+        "ecriture": "الشنطة السودا حلوة! بكم؟"
+      },
+      "options": [
+        "Le prix du sac noir",
+        "L'heure",
+        "Où est la sortie"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "ar21.q2",
+      "type": "qcm",
+      "question": "Combien coûte le sac noir ?",
+      "options": [
+        "150 dirhams",
+        "60 dirhams",
+        "100 dirhams"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "ar21.q3",
+      "type": "qcm",
+      "question": "Combien coûte le sac blanc ?",
+      "options": [
+        "60 dirhams",
+        "150 dirhams",
+        "50 dirhams"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "ar21.q4",
+      "type": "qcm",
+      "question": "Que signifie « arkhas » ?",
+      "ecoute": {
+        "cible": "arkhas",
+        "ecriture": "ارخص"
+      },
+      "options": [
+        "Moins cher",
+        "Plus grand",
+        "Plus lourd"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "ar21.q5",
+      "type": "qcm",
+      "question": "Quel sac Sara choisit-elle ?",
+      "options": [
+        "Le blanc, le moins cher",
+        "Le noir, le plus grand",
+        "Aucun"
+      ],
+      "reponse": 0,
+      "explication": "Elle dit « abi il-arkhas » : je veux le moins cher."
+    },
+    {
+      "id": "ar21.q6",
+      "type": "ordre",
+      "fr": "Le blanc est moins cher que le noir.",
+      "phrase": {
+        "cible": "il-baydha arkhas min is-sooda",
+        "ecriture": "البيضا ارخص من السودا"
+      }
+    },
+    {
+      "id": "ar21.q7",
+      "type": "association",
+      "paires": [
+        {
+          "gauche": {
+            "cible": "arkhas",
+            "ecriture": "ارخص"
+          },
+          "droite": "Moins cher"
+        },
+        {
+          "gauche": {
+            "cible": "aghla",
+            "ecriture": "اغلى"
+          },
+          "droite": "Plus cher"
+        },
+        {
+          "gauche": {
+            "cible": "akbar",
+            "ecriture": "اكبر"
+          },
+          "droite": "Plus grand"
+        },
+        {
+          "gauche": {
+            "cible": "asghar",
+            "ecriture": "اصغر"
+          },
+          "droite": "Plus petit"
+        },
+        {
+          "gauche": {
+            "cible": "a7san",
+            "ecriture": "احسن"
+          },
+          "droite": "Meilleur"
+        },
+        {
+          "gauche": {
+            "cible": "khafeef",
+            "ecriture": "خفيف"
+          },
+          "droite": "Léger"
+        }
+      ]
+    }
+  ],
+  "lecture": {
+    "titre": "Deux restaurants",
+    "texte": [
+      {
+        "cible": "il-mat3am il-awwal kabeer w ghaali.",
+        "ecriture": "المطعم الاول كبير وغالي.",
+        "fr": "Le premier restaurant est grand et cher."
+      },
+      {
+        "cible": "il-mat3am ith-thaani saghiir w arkhas.",
+        "ecriture": "المطعم الثاني صغير وارخص.",
+        "fr": "Le deuxième restaurant est petit et moins cher."
+      },
+      {
+        "cible": "il-akil fil-awwal a7san.",
+        "ecriture": "الاكل في الاول احسن.",
+        "fr": "La nourriture est meilleure dans le premier."
+      },
+      {
+        "cible": "bas ana a7ibb ith-thaani akthar.",
+        "ecriture": "بس انا احب الثاني اكثر.",
+        "fr": "Mais moi, j'aime le deuxième davantage."
+      },
+      {
+        "cible": "w gareeb min il-beit.",
+        "ecriture": "وقريب من البيت.",
+        "fr": "Et il est près de la maison."
+      }
+    ],
+    "questions": [
+      {
+        "id": "ar21.l1",
+        "type": "qcm",
+        "question": "Quel restaurant est grand et cher ?",
+        "options": [
+          "Le premier",
+          "Le deuxième",
+          "Aucun"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "ar21.l2",
+        "type": "qcm",
+        "question": "Où la nourriture est-elle meilleure ?",
+        "options": [
+          "Dans le premier",
+          "Dans le deuxième",
+          "Dans les deux"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "ar21.l3",
+        "type": "qcm",
+        "question": "Quel restaurant l'auteur préfère-t-il ?",
+        "options": [
+          "Le deuxième",
+          "Le premier",
+          "Aucun"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "ar21.l4",
+        "type": "qcm",
+        "question": "Le deuxième restaurant est près de quoi ?",
+        "options": [
+          "De la maison",
+          "Du souk",
+          "De l'hôtel"
+        ],
+        "reponse": 0
+      }
+    ]
+  },
+  "repetition": [
+    "ar.vocab.muqarana.0001",
+    "ar.vocab.muqarana.0005",
+    "ar.vocab.muqarana.0006",
+    "ar.vocab.muqarana.0008",
+    "ar.vocab.muqarana.0012",
+    "ar.vocab.muqarana.0013"
+  ],
+  "grammaire": [
+    {
+      "titre": "Le comparatif : a- + min",
+      "explication": "Pour comparer, on utilise une forme qui commence souvent par « a- » (arkhas, akbar, a7san), suivie de « min » (que). Cette forme ne change ni au féminin ni au pluriel.",
+      "exemples": [
+        {
+          "cible": "ish-shanta il-baydha arkhas min is-sooda",
+          "ecriture": "الشنطة البيضا ارخص من السودا",
+          "fr": "Le sac blanc est moins cher que le noir."
+        },
+        {
+          "cible": "is-sooda akbar min il-baydha",
+          "ecriture": "السودا اكبر من البيضا",
+          "fr": "La noire est plus grande que la blanche."
+        },
+        {
+          "cible": "hadha a7san min hadha",
+          "ecriture": "هذا احسن من هذا",
+          "fr": "Celui-ci est mieux que celui-là."
+        }
+      ]
+    },
+    {
+      "titre": "Le superlatif : « il- » + comparatif",
+      "explication": "Pour dire « le plus ... » ou « le moins ... », on met « il- » devant le comparatif.",
+      "exemples": [
+        {
+          "cible": "abi il-arkhas",
+          "ecriture": "ابي الارخص",
+          "fr": "Je veux le moins cher."
+        },
+        {
+          "cible": "il-akbar",
+          "ecriture": "الاكبر",
+          "fr": "le plus grand"
+        },
+        {
+          "cible": "il-a7san",
+          "ecriture": "الاحسن",
+          "fr": "le meilleur"
+        }
+      ]
+    },
+    {
+      "titre": "L'adjectif s'accorde avec le nom, le comparatif non",
+      "explication": "Avec un nom féminin comme « shanta », l'adjectif prend « -a » : khafeefa, thageela, ghaalya. Mais le comparatif (arkhas, akbar) reste identique.",
+      "exemples": [
+        {
+          "cible": "ish-shanta khafeefa",
+          "ecriture": "الشنطة خفيفة",
+          "fr": "Le sac est léger."
+        },
+        {
+          "cible": "ish-shanta thageela",
+          "ecriture": "الشنطة ثقيلة",
+          "fr": "Le sac est lourd."
+        },
+        {
+          "cible": "il-kees khafeef",
+          "ecriture": "الكيس خفيف",
+          "fr": "Le sachet est léger."
+        }
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "Tu compares deux articles dans une boutique. Choisis à chaque fois la bonne réponse, sans aide.",
+    "etapes": [
+      {
+        "id": "ar21.m1",
+        "type": "qcm",
+        "question": "Tu veux dire que le sac noir est trop cher. Que dis-tu ?",
+        "options": [
+          {
+            "cible": "is-sooda ghaalya wayid",
+            "ecriture": "السودا غالية وايد"
+          },
+          {
+            "cible": "is-sooda khafeefa",
+            "ecriture": "السودا خفيفة"
+          },
+          {
+            "cible": "is-sooda a7san",
+            "ecriture": "السودا احسن"
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "ar21.m2",
+        "type": "qcm",
+        "question": "Tu veux dire que la blanche est moins chère. Que dis-tu ?",
+        "options": [
+          {
+            "cible": "il-baydha arkhas",
+            "ecriture": "البيضا ارخص"
+          },
+          {
+            "cible": "il-baydha aghla",
+            "ecriture": "البيضا اغلى"
+          },
+          {
+            "cible": "il-baydha akbar",
+            "ecriture": "البيضا اكبر"
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "ar21.m3",
+        "type": "qcm",
+        "question": "Que comprends-tu ?",
+        "ecoute": {
+          "cible": "abi il-arkhas",
+          "ecriture": "ابي الارخص"
+        },
+        "options": [
+          "Je veux le moins cher",
+          "Je veux le plus grand",
+          "Je veux le meilleur"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "ar21.m4",
+        "type": "qcm",
+        "question": "Tu aimes le café plus que le thé. Que dis-tu ?",
+        "options": [
+          {
+            "cible": "a7ibb il-gahwa akthar min ish-shaay",
+            "ecriture": "احب القهوة اكثر من الشاي"
+          },
+          {
+            "cible": "a7ibb ish-shaay akthar min il-gahwa",
+            "ecriture": "احب الشاي اكثر من القهوة"
+          },
+          {
+            "cible": "abi gahwa wala shaay",
+            "ecriture": "ابي قهوة ولا شاي"
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "ar21.m5",
+        "type": "qcm",
+        "question": "Que signifie « thageela » ?",
+        "options": [
+          "Lourde",
+          "Légère",
+          "Grande"
+        ],
+        "reponse": 0
+      }
+    ]
+  }
+}

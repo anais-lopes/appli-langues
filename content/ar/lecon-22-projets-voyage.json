@@ -1,0 +1,569 @@
+{
+  "type": "lecon",
+  "leconId": "ar.lecon.22",
+  "langue": "ar",
+  "numero": 22,
+  "titre": "Mes projets de voyage",
+  "resume": "Parler de la semaine prochaine : projets, transport, cadeau.",
+  "niveau": "A1",
+  "version": 1,
+  "emoji": "🧳",
+  "situation": {
+    "contexte": "Noura demande à Sara ce qu'elle va faire la semaine prochaine. Sara part en voiture à Oman avec sa sœur et prévoit d'acheter un cadeau pour sa mère.",
+    "objectif": "Savoir parler du futur (j'irai, j'achèterai, nous irons), dire comment on voyage et souhaiter bon voyage."
+  },
+  "personnages": [
+    {
+      "id": "noura",
+      "nom": "Noura",
+      "emoji": "👩"
+    },
+    {
+      "id": "sara",
+      "nom": "Sara",
+      "emoji": "👩"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "d01",
+      "personnage": "noura",
+      "cible": "3indich khutta il-usboo3 il-jaay?",
+      "ecriture": "عندج خطة الاسبوع الجاي؟",
+      "fr": "Tu as un projet pour la semaine prochaine ?"
+    },
+    {
+      "id": "d02",
+      "personnage": "sara",
+      "cible": "na3am, barooh 3umaan ma3 ukhti",
+      "ecriture": "نعم، باروح عمان مع اختي",
+      "fr": "Oui, j'irai à Oman avec ma sœur."
+    },
+    {
+      "id": "d03",
+      "personnage": "noura",
+      "cible": "zain! kam yoom?",
+      "ecriture": "زين! كم يوم؟",
+      "fr": "Bien ! Combien de jours ?"
+    },
+    {
+      "id": "d04",
+      "personnage": "sara",
+      "cible": "khamsa ayyaam. binrooh yoom il-khamees",
+      "ecriture": "خمسة ايام. بنروح يوم الخميس",
+      "fr": "Cinq jours. Nous irons jeudi."
+    },
+    {
+      "id": "d05",
+      "personnage": "noura",
+      "cible": "bit-tayyaara wala bis-sayyaara?",
+      "ecriture": "بالطيارة ولا بالسيارة؟",
+      "fr": "En avion ou en voiture ?"
+    },
+    {
+      "id": "d06",
+      "personnage": "sara",
+      "cible": "bis-sayyaara. il-masaafa gareeba, arba3a saa3aat bas",
+      "ecriture": "بالسيارة. المسافة قريبة، اربعة ساعات بس",
+      "fr": "En voiture. La distance est courte, quatre heures seulement."
+    },
+    {
+      "id": "d07",
+      "personnage": "noura",
+      "cible": "w il-funduq? 3indich 7ajz?",
+      "ecriture": "والفندق؟ عندج حجز؟",
+      "fr": "Et l'hôtel ? Tu as une réservation ?"
+    },
+    {
+      "id": "d08",
+      "personnage": "sara",
+      "cible": "na3am, 3indi 7ajz. bashtari hadiyya li-ummy",
+      "ecriture": "نعم، عندي حجز. باشتري هدية لامي",
+      "fr": "Oui, j'ai une réservation. J'achèterai un cadeau pour ma mère."
+    },
+    {
+      "id": "d09",
+      "personnage": "noura",
+      "cible": "mashaallah! rihla sa3eeda!",
+      "ecriture": "ما شاء الله! رحلة سعيدة!",
+      "fr": "Machallah ! Bon voyage !"
+    },
+    {
+      "id": "d10",
+      "personnage": "sara",
+      "cible": "shukran! ma3 as-salaama",
+      "ecriture": "شكراً! مع السلامة",
+      "fr": "Merci ! Au revoir."
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ar.vocab.safar.0001",
+      "cible": "khutta",
+      "ecriture": "خطة",
+      "fr": "projet, plan",
+      "exemple": {
+        "cible": "3indi khutta",
+        "ecriture": "عندي خطة",
+        "fr": "J'ai un projet."
+      }
+    },
+    {
+      "id": "ar.vocab.safar.0002",
+      "cible": "il-usboo3 il-jaay",
+      "ecriture": "الاسبوع الجاي",
+      "fr": "la semaine prochaine"
+    },
+    {
+      "id": "ar.vocab.safar.0003",
+      "cible": "barooh",
+      "ecriture": "باروح",
+      "fr": "j'irai",
+      "note": "« ba- » + verbe = futur. arooh (je vais) → barooh (j'irai).",
+      "exemple": {
+        "cible": "barooh 3umaan",
+        "ecriture": "باروح عمان",
+        "fr": "J'irai à Oman."
+      }
+    },
+    {
+      "id": "ar.vocab.safar.0004",
+      "cible": "binrooh",
+      "ecriture": "بنروح",
+      "fr": "nous irons",
+      "note": "« bin- » = nous (futur). nrooh (nous allons) → binrooh."
+    },
+    {
+      "id": "ar.vocab.safar.0005",
+      "cible": "bashtari",
+      "ecriture": "باشتري",
+      "fr": "j'achèterai",
+      "exemple": {
+        "cible": "bashtari hadiyya",
+        "ecriture": "باشتري هدية",
+        "fr": "J'achèterai un cadeau."
+      }
+    },
+    {
+      "id": "ar.vocab.safar.0006",
+      "cible": "3umaan",
+      "ecriture": "عمان",
+      "fr": "Oman"
+    },
+    {
+      "id": "ar.vocab.safar.0007",
+      "cible": "it-tayyaara",
+      "ecriture": "الطيارة",
+      "fr": "l'avion"
+    },
+    {
+      "id": "ar.vocab.safar.0008",
+      "cible": "il-masaafa",
+      "ecriture": "المسافة",
+      "fr": "la distance"
+    },
+    {
+      "id": "ar.vocab.safar.0009",
+      "cible": "saa3a / saa3aat",
+      "ecriture": "ساعة / ساعات",
+      "fr": "heure / heures",
+      "note": "De 3 à 10, on dit « saa3aat » : arba3a saa3aat."
+    },
+    {
+      "id": "ar.vocab.safar.0010",
+      "cible": "hadiyya",
+      "ecriture": "هدية",
+      "fr": "cadeau"
+    },
+    {
+      "id": "ar.vocab.safar.0011",
+      "cible": "rihla sa3eeda",
+      "ecriture": "رحلة سعيدة",
+      "fr": "bon voyage"
+    },
+    {
+      "id": "ar.vocab.safar.0012",
+      "cible": "yoom il-khamees",
+      "ecriture": "يوم الخميس",
+      "fr": "jeudi (le jeudi)",
+      "note": "On met « yoom » devant le nom du jour pour dire « le jeudi »."
+    },
+    {
+      "id": "ar.vocab.safar.0013",
+      "cible": "il-3utla",
+      "ecriture": "العطلة",
+      "fr": "les vacances, le congé"
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "ar22.q1",
+      "type": "qcm",
+      "question": "Que demande Noura ?",
+      "ecoute": {
+        "cible": "3indich khutta il-usboo3 il-jaay?",
+        "ecriture": "عندج خطة الاسبوع الجاي؟"
+      },
+      "options": [
+        "Si Sara a un projet la semaine prochaine",
+        "Où est l'hôtel",
+        "Combien coûte le voyage"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "ar22.q2",
+      "type": "qcm",
+      "question": "Où Sara va-t-elle ?",
+      "options": [
+        "À Oman",
+        "À Dubaï",
+        "À Abou Dhabi"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "ar22.q3",
+      "type": "qcm",
+      "question": "Avec qui part-elle ?",
+      "options": [
+        "Sa sœur",
+        "Sa mère",
+        "Une amie"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "ar22.q4",
+      "type": "qcm",
+      "question": "Comment voyagent-elles ?",
+      "options": [
+        "En voiture",
+        "En avion",
+        "En taxi"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "ar22.q5",
+      "type": "qcm",
+      "question": "Combien de temps dure le trajet ?",
+      "options": [
+        "4 heures",
+        "2 heures",
+        "5 heures"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "ar22.q6",
+      "type": "ordre",
+      "fr": "J'irai à Oman avec ma sœur.",
+      "phrase": {
+        "cible": "barooh 3umaan ma3 ukhti",
+        "ecriture": "باروح عمان مع اختي"
+      }
+    },
+    {
+      "id": "ar22.q7",
+      "type": "association",
+      "paires": [
+        {
+          "gauche": {
+            "cible": "khutta",
+            "ecriture": "خطة"
+          },
+          "droite": "Projet"
+        },
+        {
+          "gauche": {
+            "cible": "hadiyya",
+            "ecriture": "هدية"
+          },
+          "droite": "Cadeau"
+        },
+        {
+          "gauche": {
+            "cible": "it-tayyaara",
+            "ecriture": "الطيارة"
+          },
+          "droite": "L'avion"
+        },
+        {
+          "gauche": {
+            "cible": "il-masaafa",
+            "ecriture": "المسافة"
+          },
+          "droite": "La distance"
+        },
+        {
+          "gauche": {
+            "cible": "saa3a",
+            "ecriture": "ساعة"
+          },
+          "droite": "Heure"
+        },
+        {
+          "gauche": {
+            "cible": "3umaan",
+            "ecriture": "عمان"
+          },
+          "droite": "Oman"
+        }
+      ]
+    }
+  ],
+  "lecture": {
+    "titre": "Le programme du voyage",
+    "texte": [
+      {
+        "cible": "il-usboo3 il-jaay binrooh 3umaan.",
+        "ecriture": "الاسبوع الجاي بنروح عمان.",
+        "fr": "La semaine prochaine, nous irons à Oman."
+      },
+      {
+        "cible": "binrooh bis-sayyaara.",
+        "ecriture": "بنروح بالسيارة.",
+        "fr": "Nous irons en voiture."
+      },
+      {
+        "cible": "yoom il-khamees binshoof il-ba7r.",
+        "ecriture": "يوم الخميس بنشوف البحر.",
+        "fr": "Jeudi, nous verrons la mer."
+      },
+      {
+        "cible": "yoom il-jum3a bashtari hadiyya li-ummy.",
+        "ecriture": "يوم الجمعة باشتري هدية لامي.",
+        "fr": "Vendredi, j'achèterai un cadeau pour ma mère."
+      },
+      {
+        "cible": "yoom il-a7ad binrooh il-beit.",
+        "ecriture": "يوم الاحد بنروح البيت.",
+        "fr": "Dimanche, nous rentrerons à la maison."
+      }
+    ],
+    "questions": [
+      {
+        "id": "ar22.l1",
+        "type": "qcm",
+        "question": "Où vont-ils ?",
+        "options": [
+          "À Oman",
+          "À Dubaï",
+          "Au souk"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "ar22.l2",
+        "type": "qcm",
+        "question": "Comment voyagent-ils ?",
+        "options": [
+          "En voiture",
+          "En avion",
+          "En train"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "ar22.l3",
+        "type": "qcm",
+        "question": "Que fait l'auteur vendredi ?",
+        "options": [
+          "Il achète un cadeau pour sa mère",
+          "Il voit la mer",
+          "Il rentre"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "ar22.l4",
+        "type": "qcm",
+        "question": "Quand rentrent-ils ?",
+        "options": [
+          "Dimanche",
+          "Jeudi",
+          "Vendredi"
+        ],
+        "reponse": 0
+      }
+    ]
+  },
+  "repetition": [
+    "ar.vocab.safar.0001",
+    "ar.vocab.safar.0003",
+    "ar.vocab.safar.0004",
+    "ar.vocab.safar.0005",
+    "ar.vocab.safar.0010",
+    "ar.vocab.safar.0011"
+  ],
+  "grammaire": [
+    {
+      "titre": "Le futur : « ba- » = je + futur",
+      "explication": "Pour parler de l'avenir, on ajoute « ba- » devant le verbe au présent : arooh → barooh (j'irai), ashtari → bashtari (j'achèterai). À l'oral du Golfe, on entend aussi d'autres formes selon les régions et les familles.",
+      "exemples": [
+        {
+          "cible": "barooh 3umaan",
+          "ecriture": "باروح عمان",
+          "fr": "J'irai à Oman."
+        },
+        {
+          "cible": "bashtari hadiyya",
+          "ecriture": "باشتري هدية",
+          "fr": "J'achèterai un cadeau."
+        },
+        {
+          "cible": "barooh il-mat3am bukra",
+          "ecriture": "باروح المطعم بكرة",
+          "fr": "J'irai au restaurant demain."
+        }
+      ]
+    },
+    {
+      "titre": "Nous : « bin- » + verbe",
+      "explication": "Pour « nous » au futur, on utilise « bin- » : nrooh (nous allons) → binrooh (nous irons), nshoof (nous voyons) → binshoof (nous verrons).",
+      "exemples": [
+        {
+          "cible": "binrooh il-khamees",
+          "ecriture": "بنروح الخميس",
+          "fr": "Nous irons jeudi."
+        },
+        {
+          "cible": "binshoof il-ba7r",
+          "ecriture": "بنشوف البحر",
+          "fr": "Nous verrons la mer."
+        },
+        {
+          "cible": "binrooh bis-sayyaara",
+          "ecriture": "بنروح بالسيارة",
+          "fr": "Nous irons en voiture."
+        }
+      ]
+    },
+    {
+      "titre": "« bi- » = en, « li- » = pour",
+      "explication": "« bi- » se colle devant le moyen de transport (bis-sayyaara, bit-tayyaara). « li- » veut dire « pour » ou « à » devant une personne : li-ummy (pour ma mère).",
+      "exemples": [
+        {
+          "cible": "bit-tayyaara",
+          "ecriture": "بالطيارة",
+          "fr": "en avion"
+        },
+        {
+          "cible": "bis-sayyaara",
+          "ecriture": "بالسيارة",
+          "fr": "en voiture"
+        },
+        {
+          "cible": "hadiyya li-ummy",
+          "ecriture": "هدية لامي",
+          "fr": "un cadeau pour ma mère"
+        }
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "Tu parles de tes projets de voyage avec une amie. Choisis à chaque fois la bonne réponse, sans aide.",
+    "etapes": [
+      {
+        "id": "ar22.m1",
+        "type": "qcm",
+        "question": "On te demande ton projet. Tu vas à Oman la semaine prochaine : que dis-tu ?",
+        "ecoute": {
+          "cible": "3indich khutta?",
+          "ecriture": "عندج خطة؟"
+        },
+        "options": [
+          {
+            "cible": "barooh 3umaan il-usboo3 il-jaay",
+            "ecriture": "باروح عمان الاسبوع الجاي"
+          },
+          {
+            "cible": "rooht 3umaan ams",
+            "ecriture": "رحت عمان امس"
+          },
+          {
+            "cible": "3umaan ba3eed",
+            "ecriture": "عمان بعيد"
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "ar22.m2",
+        "type": "qcm",
+        "question": "Tu voyages en voiture. Que dis-tu ?",
+        "options": [
+          {
+            "cible": "binrooh bis-sayyaara",
+            "ecriture": "بنروح بالسيارة"
+          },
+          {
+            "cible": "binrooh bit-tayyaara",
+            "ecriture": "بنروح بالطيارة"
+          },
+          {
+            "cible": "binrooh bit-taksi",
+            "ecriture": "بنروح بالتاكسي"
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "ar22.m3",
+        "type": "qcm",
+        "question": "Que comprends-tu ?",
+        "ecoute": {
+          "cible": "binrooh yoom il-khamees",
+          "ecriture": "بنروح يوم الخميس"
+        },
+        "options": [
+          "Jeudi, nous irons",
+          "Jeudi, je suis allé",
+          "Hier, nous sommes allés"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "ar22.m4",
+        "type": "qcm",
+        "question": "Tu veux dire que tu achèteras un cadeau pour ta mère. Que dis-tu ?",
+        "options": [
+          {
+            "cible": "bashtari hadiyya li-ummy",
+            "ecriture": "باشتري هدية لامي"
+          },
+          {
+            "cible": "shreet hadiyya li-ummy",
+            "ecriture": "شريت هدية لامي"
+          },
+          {
+            "cible": "abi 7ajz li-ummy",
+            "ecriture": "ابي حجز لامي"
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "ar22.m5",
+        "type": "qcm",
+        "question": "Ton amie part en voyage. Que lui dis-tu ?",
+        "options": [
+          {
+            "cible": "rihla sa3eeda!",
+            "ecriture": "رحلة سعيدة!"
+          },
+          {
+            "cible": "ma3 il-asaf",
+            "ecriture": "مع الاسف"
+          },
+          {
+            "cible": "bikam?",
+            "ecriture": "بكم؟"
+          }
+        ],
+        "reponse": 0
+      }
+    ]
+  }
+}

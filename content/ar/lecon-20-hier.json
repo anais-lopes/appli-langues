@@ -1,0 +1,548 @@
+{
+  "type": "lecon",
+  "leconId": "ar.lecon.20",
+  "langue": "ar",
+  "numero": 20,
+  "titre": "Hier : raconter au passé",
+  "resume": "Dire ce que j'ai fait hier ou la semaine dernière.",
+  "niveau": "A1",
+  "version": 1,
+  "emoji": "📆",
+  "situation": {
+    "contexte": "Khalid et Maryam bavardent. Il raconte sa journée d'hier : le souk, les achats, le déjeuner en famille. Elle, elle a surtout dormi.",
+    "objectif": "Savoir raconter ce que tu as fait au passé (je suis allé, j'ai mangé, j'ai acheté, j'ai dormi) et dire que tu n'as rien fait."
+  },
+  "personnages": [
+    {
+      "id": "khalid",
+      "nom": "Khalid",
+      "emoji": "👨"
+    },
+    {
+      "id": "maryam",
+      "nom": "Maryam",
+      "emoji": "👩"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "d01",
+      "personnage": "maryam",
+      "cible": "shu sawweet ams, ya Khalid?",
+      "ecriture": "شو سويت امس يا خالد؟",
+      "fr": "Qu'as-tu fait hier, Khalid ?"
+    },
+    {
+      "id": "d02",
+      "personnage": "khalid",
+      "cible": "ams rooht is-souk ma3 akhoy",
+      "ecriture": "امس رحت السوق مع اخوي",
+      "fr": "Hier je suis allé au souk avec mon frère."
+    },
+    {
+      "id": "d03",
+      "personnage": "maryam",
+      "cible": "w shu shreet?",
+      "ecriture": "وشو شريت؟",
+      "fr": "Et qu'as-tu acheté ?"
+    },
+    {
+      "id": "d04",
+      "personnage": "khalid",
+      "cible": "shreet tamr w gahwa",
+      "ecriture": "شريت تمر وقهوة",
+      "fr": "J'ai acheté des dattes et du café."
+    },
+    {
+      "id": "d05",
+      "personnage": "maryam",
+      "cible": "w ba3dein?",
+      "ecriture": "وبعدين؟",
+      "fr": "Et ensuite ?"
+    },
+    {
+      "id": "d06",
+      "personnage": "khalid",
+      "cible": "wsalt il-beit w akalt il-ghada ma3 il-3aayila",
+      "ecriture": "وصلت البيت واكلت الغدا مع العائلة",
+      "fr": "Je suis arrivé à la maison et j'ai déjeuné avec la famille."
+    },
+    {
+      "id": "d07",
+      "personnage": "khalid",
+      "cible": "w inti? shu sawweeti?",
+      "ecriture": "وانتي؟ شو سويتي؟",
+      "fr": "Et toi ? Qu'as-tu fait ? (à une femme)"
+    },
+    {
+      "id": "d08",
+      "personnage": "maryam",
+      "cible": "ana ma rooht ay makaan. nimt wayid!",
+      "ecriture": "انا ما رحت اي مكان. نمت وايد!",
+      "fr": "Je ne suis allée nulle part. J'ai beaucoup dormi !"
+    },
+    {
+      "id": "d09",
+      "personnage": "khalid",
+      "cible": "zain! tamaam. ma3 as-salaama",
+      "ecriture": "زين! تمام. مع السلامة",
+      "fr": "Bien ! D'accord. Au revoir."
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ar.vocab.maady.0001",
+      "cible": "rooht",
+      "ecriture": "رحت",
+      "fr": "je suis allé(e)",
+      "note": "Présent : arooh (je vais). Passé : rooht.",
+      "exemple": {
+        "cible": "ams rooht is-souk",
+        "ecriture": "امس رحت السوق",
+        "fr": "Hier je suis allé au souk."
+      }
+    },
+    {
+      "id": "ar.vocab.maady.0002",
+      "cible": "akalt",
+      "ecriture": "اكلت",
+      "fr": "j'ai mangé",
+      "note": "Présent : aakil (je mange)."
+    },
+    {
+      "id": "ar.vocab.maady.0003",
+      "cible": "shreet",
+      "ecriture": "شريت",
+      "fr": "j'ai acheté",
+      "exemple": {
+        "cible": "shreet tamr",
+        "ecriture": "شريت تمر",
+        "fr": "J'ai acheté des dattes."
+      }
+    },
+    {
+      "id": "ar.vocab.maady.0004",
+      "cible": "shuft",
+      "ecriture": "شفت",
+      "fr": "j'ai vu",
+      "note": "Présent : ashoof (je vois)."
+    },
+    {
+      "id": "ar.vocab.maady.0005",
+      "cible": "nimt",
+      "ecriture": "نمت",
+      "fr": "j'ai dormi",
+      "note": "Présent : anaam (je dors)."
+    },
+    {
+      "id": "ar.vocab.maady.0006",
+      "cible": "wsalt",
+      "ecriture": "وصلت",
+      "fr": "je suis arrivé(e)"
+    },
+    {
+      "id": "ar.vocab.maady.0007",
+      "cible": "sawweet / sawweeti",
+      "ecriture": "سويت / سويتي",
+      "fr": "tu as fait (homme / femme)",
+      "note": "Même verbe que « shu tsawwi ? » (leçon 13).",
+      "exemple": {
+        "cible": "shu sawweet ams?",
+        "ecriture": "شو سويت امس؟",
+        "fr": "Qu'as-tu fait hier ?"
+      }
+    },
+    {
+      "id": "ar.vocab.maady.0008",
+      "cible": "raah / raa7at",
+      "ecriture": "راح / راحت",
+      "fr": "il est allé / elle est allée",
+      "note": "Pour « il » ou « elle », on n'ajoute pas -t : on change la fin du verbe."
+    },
+    {
+      "id": "ar.vocab.maady.0009",
+      "cible": "ma rooht",
+      "ecriture": "ما رحت",
+      "fr": "je ne suis pas allé(e)",
+      "note": "« ma » devant le verbe = négation, comme au présent."
+    },
+    {
+      "id": "ar.vocab.maady.0010",
+      "cible": "il-usboo3 il-maady",
+      "ecriture": "الاسبوع الماضي",
+      "fr": "la semaine dernière",
+      "note": "« il-jaay » = prochain, « il-maady » = dernier."
+    },
+    {
+      "id": "ar.vocab.maady.0011",
+      "cible": "makaan",
+      "ecriture": "مكان",
+      "fr": "endroit, lieu",
+      "exemple": {
+        "cible": "ma rooht ay makaan",
+        "ecriture": "ما رحت اي مكان",
+        "fr": "Je ne suis allé nulle part."
+      }
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "ar20.q1",
+      "type": "qcm",
+      "question": "Que demande Maryam ?",
+      "ecoute": {
+        "cible": "shu sawweet ams?",
+        "ecriture": "شو سويت امس؟"
+      },
+      "options": [
+        "Ce que Khalid a fait hier",
+        "Où il habite",
+        "Combien coûtent les dattes"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "ar20.q2",
+      "type": "qcm",
+      "question": "Où Khalid est-il allé hier ?",
+      "options": [
+        "Au souk",
+        "À la mer",
+        "À l'aéroport"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "ar20.q3",
+      "type": "qcm",
+      "question": "Qu'a-t-il acheté ?",
+      "options": [
+        "Des dattes et du café",
+        "Du poisson",
+        "Une abaya"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "ar20.q4",
+      "type": "qcm",
+      "question": "Que signifie « nimt » ?",
+      "ecoute": {
+        "cible": "nimt",
+        "ecriture": "نمت"
+      },
+      "options": [
+        "J'ai dormi",
+        "J'ai mangé",
+        "J'ai vu"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "ar20.q5",
+      "type": "qcm",
+      "question": "Qu'a fait Maryam hier ?",
+      "options": [
+        "Elle a beaucoup dormi",
+        "Elle est allée au souk",
+        "Elle a travaillé"
+      ],
+      "reponse": 0,
+      "explication": "Elle dit « ma rooht ay makaan. nimt wayid ! »."
+    },
+    {
+      "id": "ar20.q6",
+      "type": "ordre",
+      "fr": "Hier je suis allé au souk.",
+      "phrase": {
+        "cible": "ams rooht is-souk",
+        "ecriture": "امس رحت السوق"
+      }
+    },
+    {
+      "id": "ar20.q7",
+      "type": "association",
+      "paires": [
+        {
+          "gauche": {
+            "cible": "rooht",
+            "ecriture": "رحت"
+          },
+          "droite": "Je suis allé"
+        },
+        {
+          "gauche": {
+            "cible": "akalt",
+            "ecriture": "اكلت"
+          },
+          "droite": "J'ai mangé"
+        },
+        {
+          "gauche": {
+            "cible": "shreet",
+            "ecriture": "شريت"
+          },
+          "droite": "J'ai acheté"
+        },
+        {
+          "gauche": {
+            "cible": "shuft",
+            "ecriture": "شفت"
+          },
+          "droite": "J'ai vu"
+        },
+        {
+          "gauche": {
+            "cible": "nimt",
+            "ecriture": "نمت"
+          },
+          "droite": "J'ai dormi"
+        }
+      ]
+    }
+  ],
+  "lecture": {
+    "titre": "Le week-end de Khalid",
+    "texte": [
+      {
+        "cible": "il-usboo3 il-maady rooht dubai.",
+        "ecriture": "الاسبوع الماضي رحت دبي.",
+        "fr": "La semaine dernière, je suis allé à Dubaï."
+      },
+      {
+        "cible": "shuft akhoy w ummy.",
+        "ecriture": "شفت اخوي وامي.",
+        "fr": "J'ai vu mon frère et ma mère."
+      },
+      {
+        "cible": "akalt machboos dijaaj.",
+        "ecriture": "اكلت مجبوس دجاج.",
+        "fr": "J'ai mangé du machboos au poulet."
+      },
+      {
+        "cible": "shreet 3abaya li-ukhti.",
+        "ecriture": "شريت عباية لاختي.",
+        "fr": "J'ai acheté une abaya pour ma sœur."
+      },
+      {
+        "cible": "w ba3dein nimt wayid.",
+        "ecriture": "وبعدين نمت وايد.",
+        "fr": "Et ensuite j'ai beaucoup dormi."
+      }
+    ],
+    "questions": [
+      {
+        "id": "ar20.l1",
+        "type": "qcm",
+        "question": "Où est-il allé la semaine dernière ?",
+        "options": [
+          "À Dubaï",
+          "À Abou Dhabi",
+          "Au souk"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "ar20.l2",
+        "type": "qcm",
+        "question": "Qui a-t-il vu ?",
+        "options": [
+          "Son frère et sa mère",
+          "Sa sœur",
+          "Ses collègues"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "ar20.l3",
+        "type": "qcm",
+        "question": "Qu'a-t-il mangé ?",
+        "options": [
+          "Du machboos au poulet",
+          "Du poisson",
+          "De la salade"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "ar20.l4",
+        "type": "qcm",
+        "question": "Pour qui a-t-il acheté une abaya ?",
+        "options": [
+          "Sa sœur",
+          "Sa mère",
+          "Maryam"
+        ],
+        "reponse": 0
+      }
+    ]
+  },
+  "repetition": [
+    "ar.vocab.maady.0001",
+    "ar.vocab.maady.0002",
+    "ar.vocab.maady.0003",
+    "ar.vocab.maady.0007",
+    "ar.vocab.maady.0010",
+    "ar.vocab.maady.0011"
+  ],
+  "grammaire": [
+    {
+      "titre": "Le passé : la finale « -t » = je",
+      "explication": "Pour dire ce que j'ai fait, on remplace le début « a- » du présent par une finale « -t » : arooh → rooht, aakil → akalt, ashoof → shuft, anaam → nimt. Le sens est au passé, et on n'a pas besoin de dire « ana ».",
+      "exemples": [
+        {
+          "cible": "rooht is-souk",
+          "ecriture": "رحت السوق",
+          "fr": "Je suis allé au souk."
+        },
+        {
+          "cible": "akalt il-ghada",
+          "ecriture": "اكلت الغدا",
+          "fr": "J'ai mangé le déjeuner."
+        },
+        {
+          "cible": "shuft akhoy",
+          "ecriture": "شفت اخوي",
+          "fr": "J'ai vu mon frère."
+        }
+      ]
+    },
+    {
+      "titre": "Il, elle, tu : raah, raa7at, sawweet",
+      "explication": "Pour « il », le verbe n'a pas de finale -t ; pour « elle », on ajoute « -at » : raah (il est allé), raa7at (elle est allée). Pour « tu », la finale est « -t » (homme) ou « -ti » (femme) : sawweet / sawweeti.",
+      "exemples": [
+        {
+          "cible": "raah is-souk",
+          "ecriture": "راح السوق",
+          "fr": "Il est allé au souk."
+        },
+        {
+          "cible": "raa7at il-mat3am",
+          "ecriture": "راحت المطعم",
+          "fr": "Elle est allée au restaurant."
+        },
+        {
+          "cible": "shu sawweeti?",
+          "ecriture": "شو سويتي؟",
+          "fr": "Qu'as-tu fait ? (à une femme)"
+        }
+      ]
+    },
+    {
+      "titre": "Nier au passé : « ma » + verbe",
+      "explication": "Comme au présent, on met « ma » devant le verbe pour dire non. « ay makaan » signifie « aucun endroit » ou « nulle part » dans une phrase négative.",
+      "exemples": [
+        {
+          "cible": "ma rooht ay makaan",
+          "ecriture": "ما رحت اي مكان",
+          "fr": "Je ne suis allé nulle part."
+        },
+        {
+          "cible": "ma akalt",
+          "ecriture": "ما اكلت",
+          "fr": "Je n'ai pas mangé."
+        },
+        {
+          "cible": "ma shuft akhoy",
+          "ecriture": "ما شفت اخوي",
+          "fr": "Je n'ai pas vu mon frère."
+        }
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "Un ami te demande ce que tu as fait hier. Choisis à chaque fois la bonne réponse, sans aide.",
+    "etapes": [
+      {
+        "id": "ar20.m1",
+        "type": "qcm",
+        "question": "Un ami demande ce que tu as fait hier. Tu es allée au souk : que dis-tu ?",
+        "ecoute": {
+          "cible": "shu sawweeti ams?",
+          "ecriture": "شو سويتي امس؟"
+        },
+        "options": [
+          {
+            "cible": "ams rooht is-souk",
+            "ecriture": "امس رحت السوق"
+          },
+          {
+            "cible": "ams barooh is-souk",
+            "ecriture": "امس باروح السوق"
+          },
+          {
+            "cible": "bikam is-souk?",
+            "ecriture": "بكم السوق؟"
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "ar20.m2",
+        "type": "qcm",
+        "question": "Tu veux dire que tu as acheté des dattes. Que dis-tu ?",
+        "options": [
+          {
+            "cible": "shreet tamr",
+            "ecriture": "شريت تمر"
+          },
+          {
+            "cible": "nimt tamr",
+            "ecriture": "نمت تمر"
+          },
+          {
+            "cible": "abi tamr",
+            "ecriture": "ابي تمر"
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "ar20.m3",
+        "type": "qcm",
+        "question": "Que comprends-tu ?",
+        "ecoute": {
+          "cible": "nimt wayid",
+          "ecriture": "نمت وايد"
+        },
+        "options": [
+          "J'ai dormi beaucoup",
+          "J'ai beaucoup mangé",
+          "Je vais dormir"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "ar20.m4",
+        "type": "qcm",
+        "question": "Tu n'es allée nulle part. Que dis-tu ?",
+        "options": [
+          {
+            "cible": "ma rooht ay makaan",
+            "ecriture": "ما رحت اي مكان"
+          },
+          {
+            "cible": "rooht kil makaan",
+            "ecriture": "رحت كل مكان"
+          },
+          {
+            "cible": "ma afham",
+            "ecriture": "ما افهم"
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "ar20.m5",
+        "type": "qcm",
+        "question": "Que signifie « raa7at il-mat3am » ?",
+        "options": [
+          "Elle est allée au restaurant",
+          "Il est allé au restaurant",
+          "Je suis allée au restaurant"
+        ],
+        "reponse": 0
+      }
+    ]
+  }
+}

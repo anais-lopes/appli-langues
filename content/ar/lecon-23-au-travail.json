@@ -1,0 +1,579 @@
+{
+  "type": "lecon",
+  "leconId": "ar.lecon.23",
+  "langue": "ar",
+  "numero": 23,
+  "titre": "Au travail",
+  "resume": "Parler de son métier, de ses collègues, d'une réunion et d'une obligation.",
+  "niveau": "A1",
+  "version": 1,
+  "emoji": "💼",
+  "situation": {
+    "contexte": "Sara rencontre Mansour, un collègue. Ils parlent de leur métier et de depuis quand ils travaillent ici. Une réunion est prévue, mais Sara doit d'abord finir un rapport.",
+    "objectif": "Savoir dire ton métier, parler de ton entreprise, dire « je dois » (laazim), expliquer pourquoi (3ashaan) et nier avec « mu »."
+  },
+  "personnages": [
+    {
+      "id": "mansour",
+      "nom": "Mansour (collègue)",
+      "emoji": "👨"
+    },
+    {
+      "id": "sara",
+      "nom": "Sara",
+      "emoji": "👩"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "d01",
+      "personnage": "mansour",
+      "cible": "marhaba! shu shughlich?",
+      "ecriture": "مرحبا! شو شغلج؟",
+      "fr": "Bonjour ! Quel est ton métier ? (à une femme)"
+    },
+    {
+      "id": "d02",
+      "personnage": "sara",
+      "cible": "ana muhandisa. ashtaghil fi shirka",
+      "ecriture": "انا مهندسة. اشتغل في شركة",
+      "fr": "Je suis ingénieure. Je travaille dans une entreprise."
+    },
+    {
+      "id": "d03",
+      "personnage": "mansour",
+      "cible": "zain! ana mu7aasib",
+      "ecriture": "زين! انا محاسب",
+      "fr": "Bien ! Moi, je suis comptable."
+    },
+    {
+      "id": "d04",
+      "personnage": "sara",
+      "cible": "min mita tishtaghil hna?",
+      "ecriture": "من متى تشتغل هنا؟",
+      "fr": "Depuis quand travailles-tu ici ?"
+    },
+    {
+      "id": "d05",
+      "personnage": "mansour",
+      "cible": "min sanatain. w inti?",
+      "ecriture": "من سنتين. وانتي؟",
+      "fr": "Depuis deux ans. Et toi ?"
+    },
+    {
+      "id": "d06",
+      "personnage": "sara",
+      "cible": "min sana bas",
+      "ecriture": "من سنة بس",
+      "fr": "Depuis un an seulement."
+    },
+    {
+      "id": "d07",
+      "personnage": "mansour",
+      "cible": "il-yoom 3indna ijtimaa3 as-saa3a 3ashra",
+      "ecriture": "اليوم عندنا اجتماع الساعة عشرة",
+      "fr": "Aujourd'hui nous avons une réunion à dix heures."
+    },
+    {
+      "id": "d08",
+      "personnage": "sara",
+      "cible": "laazim ashtaghil 3ashaan il-mudeer yabi it-taqreer",
+      "ecriture": "لازم اشتغل عشان المدير يبي التقرير",
+      "fr": "Je dois travailler parce que le directeur veut le rapport."
+    },
+    {
+      "id": "d09",
+      "personnage": "mansour",
+      "cible": "mu mushkila. il-ijtimaa3 ba3d idh-dhuhr, as-saa3a arba3a",
+      "ecriture": "مو مشكلة. الاجتماع بعد الظهر، الساعة اربعة",
+      "fr": "Pas de problème. La réunion est l'après-midi, à quatre heures."
+    },
+    {
+      "id": "d10",
+      "personnage": "sara",
+      "cible": "tamaam. shukran 3ala kil shay",
+      "ecriture": "تمام. شكراً على كل شي",
+      "fr": "D'accord. Merci pour tout."
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ar.vocab.mihna.0001",
+      "cible": "shu shughlich?",
+      "ecriture": "شو شغلج؟",
+      "fr": "quel est ton métier ? (à une femme)",
+      "note": "À un homme : shu shughlak ?"
+    },
+    {
+      "id": "ar.vocab.mihna.0002",
+      "cible": "muhandis / muhandisa",
+      "ecriture": "مهندس / مهندسة",
+      "fr": "ingénieur(e)"
+    },
+    {
+      "id": "ar.vocab.mihna.0003",
+      "cible": "mu7aasib / mu7aasiba",
+      "ecriture": "محاسب / محاسبة",
+      "fr": "comptable"
+    },
+    {
+      "id": "ar.vocab.mihna.0004",
+      "cible": "mudeer / mudeera",
+      "ecriture": "مدير / مديرة",
+      "fr": "directeur / directrice, responsable"
+    },
+    {
+      "id": "ar.vocab.mihna.0005",
+      "cible": "ashtaghil",
+      "ecriture": "اشتغل",
+      "fr": "je travaille",
+      "exemple": {
+        "cible": "ashtaghil fi shirka",
+        "ecriture": "اشتغل في شركة",
+        "fr": "Je travaille dans une entreprise."
+      }
+    },
+    {
+      "id": "ar.vocab.mihna.0006",
+      "cible": "shirka",
+      "ecriture": "شركة",
+      "fr": "entreprise, société"
+    },
+    {
+      "id": "ar.vocab.mihna.0007",
+      "cible": "ijtimaa3",
+      "ecriture": "اجتماع",
+      "fr": "réunion"
+    },
+    {
+      "id": "ar.vocab.mihna.0008",
+      "cible": "it-taqreer",
+      "ecriture": "التقرير",
+      "fr": "le rapport"
+    },
+    {
+      "id": "ar.vocab.mihna.0009",
+      "cible": "laazim",
+      "ecriture": "لازم",
+      "fr": "il faut ; je dois",
+      "exemple": {
+        "cible": "laazim ashtaghil",
+        "ecriture": "لازم اشتغل",
+        "fr": "Je dois travailler."
+      }
+    },
+    {
+      "id": "ar.vocab.mihna.0010",
+      "cible": "3ashaan",
+      "ecriture": "عشان",
+      "fr": "parce que ; pour",
+      "exemple": {
+        "cible": "3ashaan 3indi ijtimaa3",
+        "ecriture": "عشان عندي اجتماع",
+        "fr": "Parce que j'ai une réunion."
+      }
+    },
+    {
+      "id": "ar.vocab.mihna.0011",
+      "cible": "yabi",
+      "ecriture": "يبي",
+      "fr": "il veut",
+      "note": "abi = je veux ; yabi = il veut."
+    },
+    {
+      "id": "ar.vocab.mihna.0012",
+      "cible": "sana / sanatain",
+      "ecriture": "سنة / سنتين",
+      "fr": "un an / deux ans",
+      "note": "« sanatain » est la forme du duel (deux)."
+    },
+    {
+      "id": "ar.vocab.mihna.0013",
+      "cible": "mu",
+      "ecriture": "مو",
+      "fr": "ne ... pas (devant un nom ou un adjectif)",
+      "exemple": {
+        "cible": "mu ghaali",
+        "ecriture": "مو غالي",
+        "fr": "Ce n'est pas cher."
+      }
+    },
+    {
+      "id": "ar.vocab.mihna.0014",
+      "cible": "zameel / zameela",
+      "ecriture": "زميل / زميلة",
+      "fr": "collègue"
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "ar23.q1",
+      "type": "qcm",
+      "question": "Que demande Mansour ?",
+      "ecoute": {
+        "cible": "shu shughlich?",
+        "ecriture": "شو شغلج؟"
+      },
+      "options": [
+        "Le métier de Sara",
+        "L'heure",
+        "Le prix"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "ar23.q2",
+      "type": "qcm",
+      "question": "Quel est le métier de Sara ?",
+      "options": [
+        "Ingénieure",
+        "Comptable",
+        "Directrice"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "ar23.q3",
+      "type": "qcm",
+      "question": "Quel est le métier de Mansour ?",
+      "options": [
+        "Comptable",
+        "Ingénieur",
+        "Médecin"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "ar23.q4",
+      "type": "qcm",
+      "question": "Depuis quand Mansour travaille-t-il ici ?",
+      "options": [
+        "Depuis deux ans",
+        "Depuis un an",
+        "Depuis cinq ans"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "ar23.q5",
+      "type": "qcm",
+      "question": "Pourquoi Sara doit-elle travailler ?",
+      "options": [
+        "Le directeur veut le rapport",
+        "Elle est en retard",
+        "Elle a un rendez-vous chez le médecin"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "ar23.q6",
+      "type": "ordre",
+      "fr": "Je dois travailler aujourd'hui.",
+      "phrase": {
+        "cible": "laazim ashtaghil il-yoom",
+        "ecriture": "لازم اشتغل اليوم"
+      }
+    },
+    {
+      "id": "ar23.q7",
+      "type": "association",
+      "paires": [
+        {
+          "gauche": {
+            "cible": "muhandis",
+            "ecriture": "مهندس"
+          },
+          "droite": "Ingénieur"
+        },
+        {
+          "gauche": {
+            "cible": "mu7aasib",
+            "ecriture": "محاسب"
+          },
+          "droite": "Comptable"
+        },
+        {
+          "gauche": {
+            "cible": "mudeer",
+            "ecriture": "مدير"
+          },
+          "droite": "Directeur"
+        },
+        {
+          "gauche": {
+            "cible": "shirka",
+            "ecriture": "شركة"
+          },
+          "droite": "Entreprise"
+        },
+        {
+          "gauche": {
+            "cible": "ijtimaa3",
+            "ecriture": "اجتماع"
+          },
+          "droite": "Réunion"
+        },
+        {
+          "gauche": {
+            "cible": "laazim",
+            "ecriture": "لازم"
+          },
+          "droite": "Il faut"
+        }
+      ]
+    }
+  ],
+  "lecture": {
+    "titre": "Le message de Sara",
+    "texte": [
+      {
+        "cible": "ana Sara. ana muhandisa.",
+        "ecriture": "انا سارة. انا مهندسة.",
+        "fr": "Je suis Sara. Je suis ingénieure."
+      },
+      {
+        "cible": "ashtaghil fi shirka kabeera.",
+        "ecriture": "اشتغل في شركة كبيرة.",
+        "fr": "Je travaille dans une grande entreprise."
+      },
+      {
+        "cible": "3indi zameel ismah Mansour.",
+        "ecriture": "عندي زميل اسمه منصور.",
+        "fr": "J'ai un collègue qui s'appelle Mansour."
+      },
+      {
+        "cible": "Mansour mu7aasib. il-mudeer yabi it-taqreer il-yoom.",
+        "ecriture": "منصور محاسب. المدير يبي التقرير اليوم.",
+        "fr": "Mansour est comptable. Le directeur veut le rapport aujourd'hui."
+      },
+      {
+        "cible": "laazim ashtaghil wayid!",
+        "ecriture": "لازم اشتغل وايد!",
+        "fr": "Je dois beaucoup travailler !"
+      }
+    ],
+    "questions": [
+      {
+        "id": "ar23.l1",
+        "type": "qcm",
+        "question": "Quel est le métier de Sara ?",
+        "options": [
+          "Ingénieure",
+          "Comptable",
+          "Directrice"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "ar23.l2",
+        "type": "qcm",
+        "question": "Où travaille-t-elle ?",
+        "options": [
+          "Dans une grande entreprise",
+          "À l'hôpital",
+          "À la maison"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "ar23.l3",
+        "type": "qcm",
+        "question": "Qui est Mansour ?",
+        "options": [
+          "Un collègue comptable",
+          "Le directeur",
+          "Son frère"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "ar23.l4",
+        "type": "qcm",
+        "question": "Que veut le directeur aujourd'hui ?",
+        "options": [
+          "Le rapport",
+          "Un café",
+          "Une réunion demain"
+        ],
+        "reponse": 0
+      }
+    ]
+  },
+  "repetition": [
+    "ar.vocab.mihna.0001",
+    "ar.vocab.mihna.0002",
+    "ar.vocab.mihna.0005",
+    "ar.vocab.mihna.0009",
+    "ar.vocab.mihna.0010",
+    "ar.vocab.mihna.0013"
+  ],
+  "grammaire": [
+    {
+      "titre": "« laazim » + verbe : il faut, je dois",
+      "explication": "« laazim » se place devant un verbe au présent pour dire une obligation. Il ne change pas selon la personne.",
+      "exemples": [
+        {
+          "cible": "laazim ashtaghil",
+          "ecriture": "لازم اشتغل",
+          "fr": "Je dois travailler."
+        },
+        {
+          "cible": "laazim arooh",
+          "ecriture": "لازم اروح",
+          "fr": "Je dois partir."
+        },
+        {
+          "cible": "laazim nrooh il-ijtimaa3",
+          "ecriture": "لازم نروح الاجتماع",
+          "fr": "Nous devons aller à la réunion."
+        }
+      ]
+    },
+    {
+      "titre": "« 3ashaan » : parce que, pour",
+      "explication": "« 3ashaan » donne la raison. On le place avant la raison.",
+      "exemples": [
+        {
+          "cible": "ana mashghoola 3ashaan 3indi ijtimaa3",
+          "ecriture": "انا مشغولة عشان عندي اجتماع",
+          "fr": "Je suis occupée parce que j'ai une réunion."
+        },
+        {
+          "cible": "laazim ashtaghil 3ashaan il-mudeer yabi it-taqreer",
+          "ecriture": "لازم اشتغل عشان المدير يبي التقرير",
+          "fr": "Je dois travailler parce que le directeur veut le rapport."
+        },
+        {
+          "cible": "arooh il-mat3am 3ashaan ana ju3aana",
+          "ecriture": "اروح المطعم عشان انا جوعانة",
+          "fr": "Je vais au restaurant parce que j'ai faim."
+        }
+      ]
+    },
+    {
+      "titre": "« mu » devant un nom ou un adjectif, « ma » devant un verbe",
+      "explication": "Pour nier un adjectif ou un nom, on utilise « mu ». Pour nier un verbe, on utilise « ma ».",
+      "exemples": [
+        {
+          "cible": "mu ghaali",
+          "ecriture": "مو غالي",
+          "fr": "Ce n'est pas cher."
+        },
+        {
+          "cible": "ana mu mashghool",
+          "ecriture": "انا مو مشغول",
+          "fr": "Je ne suis pas occupé."
+        },
+        {
+          "cible": "ma afham",
+          "ecriture": "ما افهم",
+          "fr": "Je ne comprends pas."
+        }
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "Tu es au bureau. Choisis à chaque fois la bonne réponse, sans aide.",
+    "etapes": [
+      {
+        "id": "ar23.m1",
+        "type": "qcm",
+        "question": "On te demande ton métier. Tu es ingénieure : que dis-tu ?",
+        "ecoute": {
+          "cible": "shu shughlich?",
+          "ecriture": "شو شغلج؟"
+        },
+        "options": [
+          {
+            "cible": "ana muhandisa",
+            "ecriture": "انا مهندسة"
+          },
+          {
+            "cible": "ana mu7aasiba",
+            "ecriture": "انا محاسبة"
+          },
+          {
+            "cible": "ana ju3aana",
+            "ecriture": "انا جوعانة"
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "ar23.m2",
+        "type": "qcm",
+        "question": "Tu veux dire que tu travailles dans une entreprise. Que dis-tu ?",
+        "options": [
+          {
+            "cible": "ashtaghil fi shirka",
+            "ecriture": "اشتغل في شركة"
+          },
+          {
+            "cible": "anaam fi shirka",
+            "ecriture": "انام في شركة"
+          },
+          {
+            "cible": "a7ibb shirka",
+            "ecriture": "احب شركة"
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "ar23.m3",
+        "type": "qcm",
+        "question": "Que comprends-tu ?",
+        "ecoute": {
+          "cible": "il-ijtimaa3 as-saa3a 3ashra",
+          "ecriture": "الاجتماع الساعة عشرة"
+        },
+        "options": [
+          "La réunion est à dix heures",
+          "La réunion est à quatre heures",
+          "Il n'y a pas de réunion"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "ar23.m4",
+        "type": "qcm",
+        "question": "Tu dois travailler parce que le directeur veut le rapport. Que dis-tu ?",
+        "options": [
+          {
+            "cible": "laazim ashtaghil 3ashaan il-mudeer yabi it-taqreer",
+            "ecriture": "لازم اشتغل عشان المدير يبي التقرير"
+          },
+          {
+            "cible": "laazim anaam 3ashaan il-mudeer ju3aan",
+            "ecriture": "لازم انام عشان المدير جوعان"
+          },
+          {
+            "cible": "ma afham il-mudeer",
+            "ecriture": "ما افهم المدير"
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "ar23.m5",
+        "type": "qcm",
+        "question": "Un collègue te dit que ce n'est pas grave. Quelle phrase entends-tu ?",
+        "options": [
+          {
+            "cible": "mu mushkila",
+            "ecriture": "مو مشكلة"
+          },
+          {
+            "cible": "mu zain",
+            "ecriture": "مو زين"
+          },
+          {
+            "cible": "ma3 il-asaf",
+            "ecriture": "مع الاسف"
+          }
+        ],
+        "reponse": 0
+      }
+    ]
+  }
+}
