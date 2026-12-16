@@ -69,34 +69,44 @@ def decouper_phrases(texte: str) -> list[str]:
 
 # --------------------------------------------------------------------------- téléchargement
 
-def telecharger(url: str, dest: Path, tentatives: int = 3) -> Path:
+def telecharger(url: str, dest: Path, tentatives: int = 4) -> Path:
     dest.parent.mkdir(parents=True, exist_ok=True)
     if dest.exists() and dest.stat().st_size > 0:
         return dest
+    part = dest.with_name(dest.name + ".part")
     for essai in range(1, tentatives + 1):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA})
-            with urllib.request.urlopen(req, timeout=60) as r, open(dest, "wb") as f:
+            with urllib.request.urlopen(req, timeout=120) as r, open(part, "wb") as f:
+                attendu = r.headers.get("Content-Length")
                 shutil.copyfileobj(r, f)
-            if dest.stat().st_size == 0:
-                raise OSError("fichier vide")
+            taille = part.stat().st_size
+            if taille == 0 or (attendu and taille != int(attendu)):
+                raise OSError(f"téléchargement incomplet ({taille} octets sur {attendu})")
+            part.replace(dest)  # le fichier final n'apparaît que s'il est complet
             return dest
         except Exception as e:  # noqa: BLE001
-            dest.unlink(missing_ok=True)
+            part.unlink(missing_ok=True)
             if essai == tentatives:
                 raise SystemExit(f"Échec du téléchargement de {url}\n  -> {e}") from e
-            time.sleep(2 * essai)
+            print(f"    tentative {essai} échouée ({e}), nouvel essai…")
+            time.sleep(3 * essai)
     raise AssertionError
 
 
 def lire_phrases(chemin: Path) -> dict[int, str]:
     """kab_sentences.tsv.bz2 : id <TAB> langue <TAB> texte."""
     out: dict[int, str] = {}
-    with bz2.open(chemin, "rt", encoding="utf-8") as f:
-        for ligne in f:
-            p = ligne.rstrip("\n").split("\t")
-            if len(p) >= 3 and p[0].isdigit():
-                out[int(p[0])] = p[2]
+    try:
+        with bz2.open(chemin, "rt", encoding="utf-8") as f:
+            for ligne in f:
+                p = ligne.rstrip("\n").split("\t")
+                if len(p) >= 3 and p[0].isdigit():
+                    out[int(p[0])] = p[2]
+    except (EOFError, OSError) as e:
+        if chemin.resolve().is_relative_to(CACHE):
+            chemin.unlink(missing_ok=True)
+        raise SystemExit(f"Fichier corrompu ou incomplet, supprimé : {chemin}\n  -> {e}\nRelance la commande.") from e
     return out
 
 
@@ -156,10 +166,20 @@ def main() -> None:
     ap.add_argument("--apply", action="store_true", help="télécharge les mp3 et modifie les JSON")
     ap.add_argument("--concat", action="store_true", help="assemble les répliques multi-phrases (ffmpeg requis)")
     ap.add_argument("--force", action="store_true", help="remplace un champ `audio` déjà renseigné")
+    ap.add_argument("--export", action="store_true",
+                    help="écrit scripts/tatoeba-kab-audio.tsv (phrases courtes avec audio) et s'arrête")
+    ap.add_argument("--fetch", action="store_true",
+                    help="télécharge les mp3 référencés par les leçons (audio/kab/kab-t<id>.mp3) et écrit CREDITS.json")
     ap.add_argument("--seuil", type=float, default=0.85, help="seuil de ressemblance du rapport (0-1)")
     ap.add_argument("--phrases", type=Path, help="kab_sentences.tsv.bz2 déjà téléchargé")
     ap.add_argument("--audios", type=Path, help="sentences_with_audio.tar.bz2 déjà téléchargé")
     args = ap.parse_args()
+
+    if ROOT.name == "" or not (ROOT / "content" / "kab").is_dir():
+        raise SystemExit(
+            f"Dossier de leçons introuvable : {CONTENT}\n"
+            "Le script doit être dans <dépôt>/scripts/audio_kab.py (le dépôt contient content/ et public/)."
+        )
 
     if args.concat and not shutil.which("ffmpeg"):
         raise SystemExit("--concat demande ffmpeg (brew install ffmpeg) ; relance sans --concat sinon.")
@@ -172,6 +192,47 @@ def main() -> None:
     audios = lire_audios(args.audios or telecharger(URL_AUDIO_LISTE, CACHE / "sentences_with_audio.tar.bz2"),
                          set(phrases))
     print(f"    {len(audios):,} phrases kabyles avec audio")
+
+    if args.export:
+        sortie = ROOT / "scripts" / "tatoeba-kab-audio.tsv"
+        lignes = sorted(
+            (len(phrases[sid]), sid) for sid in audios if len(phrases[sid]) <= 70 and "\t" not in phrases[sid]
+        )
+        with open(sortie, "w", encoding="utf-8") as f:
+            f.write("id\tphrase\tauteur\tlicence\n")
+            for _, sid in lignes:
+                a = audios[sid]
+                f.write(f"{sid}\t{phrases[sid]}\t{a['auteur']}\t{a['licence']}\n")
+        print(f"{len(lignes):,} phrases (70 caractères max) écrites dans {sortie.relative_to(ROOT)}")
+        return
+
+    if args.fetch:
+        refs = sorted({int(m) for p in CONTENT.glob("*.json")
+                       for m in re.findall(r"audio/kab/kab-t(\d+)\.mp3", p.read_text(encoding="utf-8"))})
+        AUDIO_DIR.mkdir(parents=True, exist_ok=True)
+        cred_path = AUDIO_DIR / "CREDITS.json"
+        credits = json.loads(cred_path.read_text(encoding="utf-8")) if cred_path.exists() else {}
+        ok = ko = 0
+        for k, sid in enumerate(refs, 1):
+            nom = f"kab-t{sid}.mp3"
+            if sid not in audios:
+                print(f"    ! phrase #{sid} : pas d'audio dans l'export Tatoeba")
+                ko += 1
+                continue
+            try:
+                telecharger(URL_AUDIO_FICHIER.format(audio_id=audios[sid]["audio_id"]), AUDIO_DIR / nom)
+            except SystemExit as e:
+                print(f"    ! #{sid} : {e}")
+                ko += 1
+                continue
+            credits[nom] = {"tatoeba_phrase": sid, "texte": phrases[sid], **audios[sid]}
+            ok += 1
+            if k % 20 == 0:
+                print(f"    {k}/{len(refs)}")
+            time.sleep(0.4)
+        cred_path.write_text(json.dumps(credits, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        print(f"{ok} fichiers audio prêts dans public/audio/kab/, {ko} en échec. Crédits : {cred_path.relative_to(ROOT)}")
+        return
 
     index: dict[str, int] = {}
     for sid in audios:
