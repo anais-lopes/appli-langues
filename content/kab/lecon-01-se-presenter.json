@@ -4,208 +4,180 @@
   "langue": "kab",
   "numero": 1,
   "titre": "Se présenter",
-  "resume": "Saluer, dire son nom et d'où l'on vient.",
+  "resume": "Saluer, demander et dire son nom, dire d'où l'on vient.",
   "niveau": "A0",
-  "version": 1,
+  "version": 2,
   "emoji": "🙋",
   "situation": {
-    "contexte": "Yasmina rencontre Lounis à Tizi Ouzou. Ils se saluent, se présentent et disent d'où ils viennent.",
-    "objectif": "Savoir saluer, demander comment ça va, dire son nom et sa ville, et prendre congé."
+    "contexte": "Mary rencontre Tom. Ils se saluent, se disent leur nom et leur pays, puis se quittent.",
+    "objectif": "Savoir saluer, demander comment ça va, dire son nom, dire son pays et prendre congé."
   },
   "personnages": [
     {
-      "id": "lounis",
-      "nom": "Lounis",
-      "emoji": "👨"
+      "id": "mary",
+      "nom": "Mary",
+      "emoji": "👩"
     },
     {
-      "id": "yasmina",
-      "nom": "Yasmina",
-      "emoji": "👩"
+      "id": "tom",
+      "nom": "Tom",
+      "emoji": "👨"
     }
   ],
   "dialogue": [
     {
       "id": "d01",
-      "personnage": "lounis",
-      "cible": "Azul fell-am!",
-      "fr": "Bonjour ! (à une femme)"
+      "personnage": "mary",
+      "cible": "Azul! Amek i telliḍ?",
+      "fr": "Bonjour ! Comment vas-tu ?",
+      "audio": "audio/kab/kab-t7450933.mp3"
     },
     {
       "id": "d02",
-      "personnage": "yasmina",
-      "cible": "Azul fell-ak! Amek tettiliḍ?",
-      "fr": "Bonjour ! (à un homme) Comment vas-tu ?"
+      "personnage": "tom",
+      "cible": "Labas i lliɣ.",
+      "fr": "Je vais bien.",
+      "audio": "audio/kab/kab-t7148406.mp3"
     },
     {
       "id": "d03",
-      "personnage": "lounis",
-      "cible": "Labas, tanemmirt. Kemm?",
-      "fr": "Ça va, merci. Et toi ?"
+      "personnage": "mary",
+      "cible": "Isem-ik?",
+      "fr": "Ton nom ? (Comment t'appelles-tu ?)",
+      "audio": "audio/kab/kab-t7038250.mp3"
     },
     {
       "id": "d04",
-      "personnage": "yasmina",
-      "cible": "Labas, tanemmirt. Isem-iw d Yasmina. Isem-ik d acu?",
-      "fr": "Ça va, merci. Je m'appelle Yasmina. Comment t'appelles-tu ?"
+      "personnage": "tom",
+      "cible": "Isem-iw Tom.",
+      "fr": "Je m'appelle Tom.",
+      "audio": "audio/kab/kab-t8062754.mp3"
     },
     {
       "id": "d05",
-      "personnage": "lounis",
-      "cible": "Isem-iw d Lounis.",
-      "fr": "Je m'appelle Lounis."
+      "personnage": "mary",
+      "cible": "Seg anta tamurt i d-tusiḍ?",
+      "fr": "De quel pays viens-tu ?",
+      "audio": "audio/kab/kab-t8026188.mp3"
     },
     {
       "id": "d06",
-      "personnage": "lounis",
-      "cible": "Nekk seg Tizi Wezzu. Kemm?",
-      "fr": "Je suis de Tizi Ouzou. Et toi ?"
+      "personnage": "tom",
+      "cible": "N Fransa.",
+      "fr": "De France.",
+      "audio": "audio/kab/kab-t8286633.mp3"
     },
     {
       "id": "d07",
-      "personnage": "yasmina",
-      "cible": "Nekk seg Bgayet.",
-      "fr": "Je suis de Béjaïa."
+      "personnage": "mary",
+      "cible": "Nekk daɣen.",
+      "fr": "Moi aussi.",
+      "audio": "audio/kab/kab-t7081741.mp3"
     },
     {
       "id": "d08",
-      "personnage": "lounis",
-      "cible": "Ferḥeɣ aṭas.",
-      "fr": "Je suis très content."
+      "personnage": "mary",
+      "cible": "Ar tufat a Tom.",
+      "fr": "À demain, Tom.",
+      "audio": "audio/kab/kab-t7192927.mp3"
     },
     {
       "id": "d09",
-      "personnage": "yasmina",
-      "cible": "Nekk daɣen. Ar tufat!",
-      "fr": "Moi aussi. À demain !"
-    },
-    {
-      "id": "d10",
-      "personnage": "lounis",
+      "personnage": "tom",
       "cible": "Ar tufat!",
-      "fr": "À demain !"
+      "fr": "À demain !",
+      "audio": "audio/kab/kab-t7031989.mp3"
     }
   ],
   "expressions": [
     {
       "id": "kab.vocab.presenter.0001",
-      "cible": "Azul",
+      "cible": "Azul!",
       "fr": "bonjour, salut",
-      "note": "Littéralement « paix ». Se dit à toute heure de la journée."
+      "audio": "audio/kab/kab-t7058159.mp3",
+      "note": "Littéralement « paix »."
     },
     {
-      "id": "kab.vocab.presenter.0002",
-      "cible": "Azul fell-ak / fell-am",
-      "fr": "bonjour (à un homme / à une femme)",
-      "note": "À plusieurs personnes : Azul fell-awen."
+      "id": "kab.vocab.presenter.0019",
+      "cible": "Azul fell-awen meṛṛa.",
+      "fr": "bonjour à vous tous",
+      "audio": "audio/kab/kab-t7257071.mp3",
+      "note": "« fell-awen » = à vous (plusieurs personnes) ; « meṛṛa » = tous."
     },
     {
       "id": "kab.vocab.presenter.0003",
-      "cible": "Amek tettiliḍ?",
-      "fr": "comment vas-tu ?"
+      "cible": "Amek telliḍ?",
+      "fr": "comment vas-tu ?",
+      "audio": "audio/kab/kab-t7418722.mp3"
     },
     {
       "id": "kab.vocab.presenter.0004",
-      "cible": "Labas",
-      "fr": "ça va, bien",
-      "note": "Emprunté à l'arabe, très courant.",
-      "exemple": {
-        "cible": "Labas, tanemmirt.",
-        "fr": "Ça va, merci."
-      }
+      "cible": "Labas i lliɣ.",
+      "fr": "je vais bien, ça va",
+      "audio": "audio/kab/kab-t7148406.mp3"
     },
     {
       "id": "kab.vocab.presenter.0005",
-      "cible": "Tanemmirt",
-      "fr": "merci"
-    },
-    {
-      "id": "kab.vocab.presenter.0006",
-      "cible": "Isem-iw d ...",
-      "fr": "je m'appelle ...",
-      "note": "Littéralement « mon nom est ... ».",
-      "exemple": {
-        "cible": "Isem-iw d Yasmina.",
-        "fr": "Je m'appelle Yasmina."
-      }
+      "cible": "Tanemmirt annect!",
+      "fr": "merci beaucoup",
+      "audio": "audio/kab/kab-t7119658.mp3"
     },
     {
       "id": "kab.vocab.presenter.0007",
-      "cible": "Isem-ik d acu?",
+      "cible": "Isem-ik?",
+      "fr": "ton nom ? (à un homme)",
+      "audio": "audio/kab/kab-t7038250.mp3",
+      "note": "On dit aussi « Isem-im ? » à une femme."
+    },
+    {
+      "id": "kab.vocab.presenter.0006",
+      "cible": "Isem-iw Tom.",
+      "fr": "je m'appelle Tom",
+      "audio": "audio/kab/kab-t8062754.mp3",
+      "note": "Littéralement « mon nom Tom ». Remplace Tom par ton prénom."
+    },
+    {
+      "id": "kab.vocab.presenter.0020",
+      "cible": "Amek i ak-qqaṛen?",
       "fr": "comment t'appelles-tu ? (à un homme)",
-      "note": "À une femme : Isem-im d acu ?"
+      "audio": "audio/kab/kab-t7038251.mp3"
     },
     {
-      "id": "kab.vocab.presenter.0008",
-      "cible": "Nekk",
-      "fr": "moi, je"
+      "id": "kab.vocab.presenter.0021",
+      "cible": "Amek i m-qqaṛen?",
+      "fr": "comment t'appelles-tu ? (à une femme)",
+      "audio": "audio/kab/kab-t7038252.mp3"
     },
     {
-      "id": "kab.vocab.presenter.0009",
-      "cible": "Kečč / Kemm",
-      "fr": "toi (homme / femme)",
-      "exemple": {
-        "cible": "Kemm?",
-        "fr": "Et toi ? (à une femme)"
-      }
+      "id": "kab.vocab.presenter.0022",
+      "cible": "Seg anta tamurt i d-tusiḍ?",
+      "fr": "de quel pays viens-tu ?",
+      "audio": "audio/kab/kab-t8026188.mp3"
     },
     {
-      "id": "kab.vocab.presenter.0010",
-      "cible": "Nekk seg ...",
-      "fr": "je suis de ...",
-      "note": "« seg » = de, depuis.",
-      "exemple": {
-        "cible": "Nekk seg Tizi Wezzu.",
-        "fr": "Je suis de Tizi Ouzou."
-      }
-    },
-    {
-      "id": "kab.vocab.presenter.0011",
-      "cible": "Tizi Wezzu",
-      "fr": "Tizi Ouzou"
-    },
-    {
-      "id": "kab.vocab.presenter.0012",
-      "cible": "Bgayet",
-      "fr": "Béjaïa"
-    },
-    {
-      "id": "kab.vocab.presenter.0013",
-      "cible": "Ferḥeɣ",
-      "fr": "je suis content(e)",
-      "exemple": {
-        "cible": "Ferḥeɣ aṭas.",
-        "fr": "Je suis très content(e)."
-      }
-    },
-    {
-      "id": "kab.vocab.presenter.0014",
-      "cible": "aṭas",
-      "fr": "beaucoup, très"
+      "id": "kab.vocab.presenter.0023",
+      "cible": "N Fransa.",
+      "fr": "de France",
+      "audio": "audio/kab/kab-t8286633.mp3"
     },
     {
       "id": "kab.vocab.presenter.0015",
-      "cible": "daɣen",
-      "fr": "aussi, encore",
-      "exemple": {
-        "cible": "Nekk daɣen.",
-        "fr": "Moi aussi."
-      }
+      "cible": "Nekk daɣen.",
+      "fr": "moi aussi",
+      "audio": "audio/kab/kab-t7081741.mp3"
     },
     {
-      "id": "kab.vocab.presenter.0016",
-      "cible": "Ih",
-      "fr": "oui"
-    },
-    {
-      "id": "kab.vocab.presenter.0017",
-      "cible": "Uhu",
-      "fr": "non"
+      "id": "kab.vocab.presenter.0024",
+      "cible": "Nekk d argaz.",
+      "fr": "je suis un homme",
+      "audio": "audio/kab/kab-t7987029.mp3",
+      "note": "« d » = c'est / je suis, devant un nom."
     },
     {
       "id": "kab.vocab.presenter.0018",
-      "cible": "Ar tufat",
+      "cible": "Ar tufat.",
       "fr": "à demain, au revoir",
+      "audio": "audio/kab/kab-t7239900.mp3",
       "note": "Littéralement « jusqu'à demain »."
     }
   ],
@@ -213,70 +185,99 @@
     {
       "id": "kab01.q1",
       "type": "qcm",
-      "question": "Que signifie « Azul » ?",
+      "question": "Écoute. Que signifie ce mot ?",
+      "ecoute": {
+        "cible": "Azul!",
+        "audio": "audio/kab/kab-t7058159.mp3"
+      },
       "options": [
-        "Bonjour, salut",
+        "Bonjour",
         "Merci",
-        "Au revoir"
+        "À demain"
       ],
       "reponse": 0
     },
     {
       "id": "kab01.q2",
       "type": "qcm",
-      "question": "Yasmina demande « Amek tettiliḍ ? ». Que veut-elle savoir ?",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Isem-iw Tom.",
+        "audio": "audio/kab/kab-t8062754.mp3"
+      },
       "options": [
-        "Comment il va",
-        "Comment il s'appelle",
-        "D'où il vient"
+        "Elle dit son nom",
+        "Elle dit au revoir",
+        "Elle remercie"
       ],
       "reponse": 0
     },
     {
       "id": "kab01.q3",
       "type": "qcm",
-      "question": "D'où vient Lounis ?",
+      "question": "Écoute. Quelle question est posée ?",
+      "ecoute": {
+        "cible": "Azul! Amek i telliḍ?",
+        "audio": "audio/kab/kab-t7450933.mp3"
+      },
       "options": [
-        "De Tizi Ouzou",
-        "De Béjaïa",
-        "D'Alger"
+        "Bonjour, comment vas-tu ?",
+        "Bonjour, comment t'appelles-tu ?",
+        "Bonjour, d'où viens-tu ?"
       ],
       "reponse": 0,
-      "explication": "Il dit « Nekk seg Tizi Wezzu »."
+      "explication": "« Amek i telliḍ ? » = comment vas-tu ?"
     },
     {
       "id": "kab01.q4",
       "type": "qcm",
-      "question": "D'où vient Yasmina ?",
+      "question": "Écoute. Que demande cette personne ?",
+      "ecoute": {
+        "cible": "Seg anta tamurt i d-tusiḍ?",
+        "audio": "audio/kab/kab-t8026188.mp3"
+      },
       "options": [
-        "De Béjaïa",
-        "De Tizi Ouzou",
-        "De Paris"
+        "De quel pays tu viens",
+        "Comment tu vas",
+        "Ton nom"
       ],
-      "reponse": 0,
-      "explication": "Elle dit « Nekk seg Bgayet »."
+      "reponse": 0
     },
     {
       "id": "kab01.q5",
       "type": "qcm",
-      "question": "Quelle réponse est polie quand on te demande « Amek tettiliḍ ? » ?",
+      "question": "Quelle réponse convient à « Amek i telliḍ ? »",
       "options": [
-        "Labas, tanemmirt",
-        "Isem-iw d Lounis",
-        "Ar tufat"
+        {
+          "cible": "Labas i lliɣ."
+        },
+        {
+          "cible": "Isem-iw Tom."
+        },
+        {
+          "cible": "Ar tufat."
+        }
       ],
       "reponse": 0
     },
     {
       "id": "kab01.q6",
       "type": "ordre",
-      "fr": "Je m'appelle Yasmina.",
+      "fr": "Je m'appelle Tom.",
       "phrase": {
-        "cible": "Isem-iw d Yasmina"
+        "cible": "Isem-iw Tom"
       }
     },
     {
       "id": "kab01.q7",
+      "type": "ordre",
+      "fr": "À demain, Tom.",
+      "phrase": {
+        "cible": "Ar tufat a Tom"
+      }
+    },
+    {
+      "id": "kab01.q8",
       "type": "association",
       "paires": [
         {
@@ -284,16 +285,12 @@
           "droite": "Bonjour"
         },
         {
-          "gauche": "Tanemmirt",
-          "droite": "Merci"
+          "gauche": "Tanemmirt annect",
+          "droite": "Merci beaucoup"
         },
         {
-          "gauche": "Ih",
-          "droite": "Oui"
-        },
-        {
-          "gauche": "Uhu",
-          "droite": "Non"
+          "gauche": "Nekk daɣen",
+          "droite": "Moi aussi"
         },
         {
           "gauche": "Ar tufat",
@@ -307,121 +304,126 @@
     "kab.vocab.presenter.0003",
     "kab.vocab.presenter.0004",
     "kab.vocab.presenter.0006",
-    "kab.vocab.presenter.0010",
+    "kab.vocab.presenter.0022",
     "kab.vocab.presenter.0018"
   ],
   "grammaire": [
     {
-      "titre": "Nekk, kečč, kemm : moi et toi",
-      "explication": "« nekk » veut dire « moi ». Pour « toi », le kabyle distingue : « kečč » à un homme, « kemm » à une femme.",
+      "titre": "Isem-iw, isem-ik, isem-im : mon, ton nom",
+      "explication": "Le possessif se colle à la fin du nom : -iw = mon, -ik = ton (à un homme), -im = ton (à une femme), -is = son. « Isem-iw Tom » = mon nom (est) Tom.",
       "exemples": [
         {
-          "cible": "Nekk seg Tizi Wezzu.",
-          "fr": "Moi, je suis de Tizi Ouzou."
+          "cible": "Isem-iw Tom.",
+          "fr": "Je m'appelle Tom."
         },
         {
-          "cible": "Kečč?",
-          "fr": "Et toi ? (à un homme)"
+          "cible": "Isem-ik?",
+          "fr": "Ton nom ? (à un homme)"
         },
         {
-          "cible": "Kemm?",
-          "fr": "Et toi ? (à une femme)"
+          "cible": "Isem-is?",
+          "fr": "Son nom ?"
         }
       ]
     },
     {
-      "titre": "Azul fell-ak / fell-am / fell-awen",
-      "explication": "On ajoute à « azul fell- » une finale selon la personne : -ak à un homme, -am à une femme, -awen à plusieurs personnes.",
+      "titre": "Amek i ak-qqaṛen ? / Amek i m-qqaṛen ?",
+      "explication": "Pour demander le nom, on dit littéralement « comment t'appelle-t-on ? ». « ak » s'adresse à un homme, « m » à une femme.",
       "exemples": [
         {
-          "cible": "Azul fell-ak!",
-          "fr": "Bonjour ! (à un homme)"
+          "cible": "Amek i ak-qqaṛen?",
+          "fr": "Comment t'appelles-tu ? (à un homme)"
         },
         {
-          "cible": "Azul fell-am!",
-          "fr": "Bonjour ! (à une femme)"
-        },
-        {
-          "cible": "Azul fell-awen!",
-          "fr": "Bonjour ! (à plusieurs personnes)"
+          "cible": "Amek i m-qqaṛen?",
+          "fr": "Comment t'appelles-tu ? (à une femme)"
         }
       ]
     },
     {
-      "titre": "« d » : c'est, je suis (devant un nom)",
-      "explication": "Pour dire qui est quelqu'un, le kabyle place « d » devant le nom : il n'y a pas de verbe « être » dans ces phrases. « Isem-iw d Lounis » = mon nom est Lounis.",
+      "titre": "« d » : je suis (devant un nom)",
+      "explication": "Devant un nom, « d » joue le rôle du verbe être. Il n'y a pas de verbe dans ces phrases.",
       "exemples": [
         {
-          "cible": "Isem-iw d Lounis.",
-          "fr": "Je m'appelle Lounis."
+          "cible": "Nekk d argaz.",
+          "fr": "Je suis un homme."
         },
         {
-          "cible": "Nekk d Yasmina.",
-          "fr": "Je suis Yasmina."
-        },
-        {
-          "cible": "Isem-ik d acu?",
-          "fr": "Comment t'appelles-tu ? (litt. ton nom est quoi ?)"
+          "cible": "Nekk d aqcic.",
+          "fr": "Je suis un garçon."
         }
       ]
     }
   ],
   "miseEnSituation": {
-    "contexte": "Tu rencontres quelqu'un à Tizi Ouzou. Choisis à chaque fois la bonne réponse, sans aide.",
+    "contexte": "Tu rencontres quelqu'un. Choisis à chaque fois la bonne réponse, sans aide.",
     "etapes": [
       {
         "id": "kab01.m1",
         "type": "qcm",
-        "question": "Quelqu'un te salue. Que réponds-tu ?",
+        "question": "Quelqu'un te dit « Azul ! Amek i telliḍ ? ». Que réponds-tu ?",
         "options": [
-          "Azul! Amek tettiliḍ?",
-          "Ar tufat",
-          "Uhu"
+          {
+            "cible": "Labas i lliɣ."
+          },
+          {
+            "cible": "Ar tufat."
+          },
+          {
+            "cible": "N Fransa."
+          }
         ],
         "reponse": 0
       },
       {
         "id": "kab01.m2",
         "type": "qcm",
-        "question": "On te demande « Amek tettiliḍ ? ». Tu vas bien.",
+        "question": "Tu veux demander son nom à une femme.",
         "options": [
-          "Labas, tanemmirt",
-          "Isem-iw d Lounis",
-          "Nekk seg Bgayet"
+          {
+            "cible": "Amek i m-qqaṛen?"
+          },
+          {
+            "cible": "Amek i ak-qqaṛen?"
+          },
+          {
+            "cible": "Amek telliḍ?"
+          }
         ],
-        "reponse": 0
+        "reponse": 0,
+        "explication": "« m » = à une femme, « ak » = à un homme."
       },
       {
         "id": "kab01.m3",
         "type": "qcm",
-        "question": "Tu veux demander son nom à un homme.",
+        "question": "Tu dis ton nom : Tom.",
         "options": [
-          "Isem-ik d acu?",
-          "Isem-im d acu?",
-          "Amek tettiliḍ?"
-        ],
-        "reponse": 0,
-        "explication": "« -ik » = ton (à un homme), « -im » = ton (à une femme)."
-      },
-      {
-        "id": "kab01.m4",
-        "type": "qcm",
-        "question": "Tu viens de Tizi Ouzou. Comment le dis-tu ?",
-        "options": [
-          "Nekk seg Tizi Wezzu",
-          "Isem-iw d Tizi",
-          "Ih, tanemmirt"
+          {
+            "cible": "Isem-iw Tom."
+          },
+          {
+            "cible": "Isem-ik?"
+          },
+          {
+            "cible": "Nekk daɣen."
+          }
         ],
         "reponse": 0
       },
       {
-        "id": "kab01.m5",
+        "id": "kab01.m4",
         "type": "qcm",
         "question": "Tu pars. Que dis-tu ?",
         "options": [
-          "Ar tufat!",
-          "Azul!",
-          "Ferḥeɣ"
+          {
+            "cible": "Ar tufat."
+          },
+          {
+            "cible": "Azul!"
+          },
+          {
+            "cible": "Tanemmirt annect!"
+          }
         ],
         "reponse": 0
       }
