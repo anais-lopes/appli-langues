@@ -21,6 +21,20 @@ export interface EtatSynchro {
   date: number;
   ajoutes: number;
   misAJour: number;
+  envoyes?: number;
+}
+
+export interface RapportSynchro extends MergeReport {
+  envoyes: number;
+}
+
+function memoriser(rapport: RapportSynchro): void {
+  try {
+    const etat: EtatSynchro = { date: Date.now(), ...rapport };
+    localStorage.setItem(CLE_ETAT, JSON.stringify(etat));
+  } catch {
+    /* sans conséquence */
+  }
 }
 
 export function etatSynchro(): EtatSynchro | null {
@@ -163,8 +177,7 @@ async function envoyer(jeton: string, id: string | null, contenu: string): Promi
 /**
  * Télécharge + déchiffre + fusionne dans la base locale, puis rechiffre et renvoie sur le Drive.
  * Si le mot de passe est faux, on s'arrête AVANT d'écrire quoi que ce soit.
- */
-export async function synchroniser(db: LanguesDB, motDePasse: string): Promise<MergeReport> {
+ */export async function synchroniser(db: LanguesDB, motDePasse: string): Promise<RapportSynchro> {
   const jeton = await obtenirJeton();
   const fichier = await trouverFichier(jeton);
   let rapport: MergeReport = { ajoutes: 0, misAJour: 0 };
@@ -173,11 +186,19 @@ export async function synchroniser(db: LanguesDB, motDePasse: string): Promise<M
     const texte = await telecharger(jeton, fichier.id);
     if (texte.trim()) {
       const brut: unknown = JSON.parse(texte);
-      // ancien fichier non chiffré (première version) : accepté une fois, puis rechiffré
       const clair: unknown = estEnveloppe(brut) ? JSON.parse(await dechiffrer(brut, motDePasse)) : brut;
       rapport = await importBackup(db, parseBackup(clair));
     }
   }
+
+  const sauvegarde = await exportBackup(db);
+  const envoyes = Object.values(sauvegarde.tables).reduce((n, t) => n + t.length, 0);
+  await envoyer(jeton, fichier?.id ?? null, await chiffrer(JSON.stringify(sauvegarde), motDePasse));
+
+  const complet = { ...rapport, envoyes };
+  memoriser(complet);
+  return complet;
+}
 
   const contenu = await chiffrer(JSON.stringify(await exportBackup(db)), motDePasse);
   await envoyer(jeton, fichier?.id ?? null, contenu);
