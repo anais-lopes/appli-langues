@@ -6,313 +6,321 @@
   "titre": "La famille",
   "resume": "Présenter sa famille et demander qui est qui.",
   "niveau": "A0",
-  "version": 1,
+  "version": 2,
   "emoji": "👨‍👩‍👧",
   "situation": {
-    "contexte": "Dihya montre à Massinissa une photo de sa famille. Elle présente ses parents, son frère, sa sœur et ses grands-parents.",
-    "objectif": "Savoir présenter les membres de sa famille et utiliser « mon, ton, son »."
+    "contexte": "Tom montre des photos de sa famille à Mary.",
+    "objectif": "Savoir dire qui est qui dans une famille et poser la question « qui est-ce ? »."
   },
   "personnages": [
     {
-      "id": "dihya",
-      "nom": "Dihya",
+      "id": "mary",
+      "nom": "Mary",
       "emoji": "👩"
     },
     {
-      "id": "massinissa",
-      "nom": "Massinissa",
+      "id": "tom",
+      "nom": "Tom",
       "emoji": "👨"
     }
   ],
   "dialogue": [
     {
       "id": "d01",
-      "personnage": "dihya",
-      "cible": "Ta d tawacult-iw.",
-      "fr": "Voici ma famille."
+      "personnage": "tom",
+      "cible": "Hatan baba.",
+      "fr": "Voilà papa.",
+      "audio": "audio/kab/kab-t7088527.mp3"
     },
     {
       "id": "d02",
-      "personnage": "massinissa",
+      "personnage": "mary",
       "cible": "Anwa wa?",
-      "fr": "Qui est-ce ? (un homme)"
+      "fr": "Qui est-ce ?",
+      "audio": "audio/kab/kab-t7167332.mp3"
     },
     {
       "id": "d03",
-      "personnage": "dihya",
-      "cible": "Wa d baba. Ta d yemma.",
-      "fr": "Voici papa. Voici maman."
+      "personnage": "tom",
+      "cible": "D gma.",
+      "fr": "C'est mon frère.",
+      "audio": "audio/kab/kab-t7224727.mp3"
     },
     {
       "id": "d04",
-      "personnage": "massinissa",
-      "cible": "Yelha! Anta ta?",
-      "fr": "Très bien ! Et elle, qui est-ce ?"
+      "personnage": "tom",
+      "cible": "Ta d xalti.",
+      "fr": "Voici ma tante (du côté de ma mère).",
+      "audio": "audio/kab/kab-t10723853.mp3"
     },
     {
       "id": "d05",
-      "personnage": "dihya",
-      "cible": "Ta d ultma, Lynda. Wa d gma, Yidir.",
-      "fr": "C'est ma sœur, Lynda. Voici mon frère, Yidir."
+      "personnage": "mary",
+      "cible": "D tawacult-ik?",
+      "fr": "C'est ta famille ?",
+      "audio": "audio/kab/kab-t7360379.mp3"
     },
     {
       "id": "d06",
-      "personnage": "massinissa",
-      "cible": "Isem-is d Yidir?",
-      "fr": "Il s'appelle Yidir ?"
+      "personnage": "tom",
+      "cible": "Ih, s tidet.",
+      "fr": "Oui, vraiment.",
+      "audio": "audio/kab/kab-t7162191.mp3"
     },
     {
       "id": "d07",
-      "personnage": "dihya",
-      "cible": "Ih. Wa d jeddi, ta d jedda.",
-      "fr": "Oui. Voici mon grand-père et voici ma grand-mère."
+      "personnage": "mary",
+      "cible": "D gma-k wa?",
+      "fr": "C'est ton frère ?",
+      "audio": "audio/kab/kab-t7456592.mp3"
     },
     {
       "id": "d08",
-      "personnage": "massinissa",
-      "cible": "Tawacult-im telha aṭas!",
-      "fr": "Ta famille est très bien !"
-    },
-    {
-      "id": "d09",
-      "personnage": "dihya",
-      "cible": "Tanemmirt!",
-      "fr": "Merci !"
+      "personnage": "tom",
+      "cible": "D yemma.",
+      "fr": "C'est maman.",
+      "audio": "audio/kab/kab-t7099367.mp3"
     }
   ],
   "expressions": [
     {
       "id": "kab.vocab.famille.0001",
-      "cible": "tawacult",
-      "fr": "famille",
-      "exemple": {
-        "cible": "tawacult-iw",
-        "fr": "ma famille"
-      }
+      "cible": "Hatan baba.",
+      "fr": "voilà papa",
+      "audio": "audio/kab/kab-t7088527.mp3",
+      "note": "« baba » = papa."
     },
     {
       "id": "kab.vocab.famille.0002",
-      "cible": "baba",
-      "fr": "papa, mon père"
+      "cible": "D yemma.",
+      "fr": "c'est maman",
+      "audio": "audio/kab/kab-t7099367.mp3",
+      "note": "« yemma » = maman."
     },
     {
       "id": "kab.vocab.famille.0003",
-      "cible": "yemma",
-      "fr": "maman, ma mère"
+      "cible": "D gma.",
+      "fr": "c'est mon frère",
+      "audio": "audio/kab/kab-t7224727.mp3",
+      "note": "« gma » = mon frère."
     },
     {
       "id": "kab.vocab.famille.0004",
-      "cible": "gma",
-      "fr": "mon frère",
-      "note": "Pour « ton frère » : gma-k (à un homme) / gma-m (à une femme)."
+      "cible": "Ta d xalti.",
+      "fr": "voici ma tante (côté mère)",
+      "audio": "audio/kab/kab-t10723853.mp3",
+      "note": "« ta » = ceci (féminin)."
     },
     {
       "id": "kab.vocab.famille.0005",
-      "cible": "ultma",
-      "fr": "ma sœur"
+      "cible": "Ta d ɛemmti.",
+      "fr": "voici ma tante (côté père)",
+      "audio": "audio/kab/kab-t10723855.mp3"
     },
     {
       "id": "kab.vocab.famille.0006",
-      "cible": "jeddi",
-      "fr": "mon grand-père"
+      "cible": "Wa d mmi.",
+      "fr": "voici mon fils",
+      "audio": "audio/kab/kab-t8438870.mp3",
+      "note": "« wa » = ceci (masculin)."
     },
     {
       "id": "kab.vocab.famille.0007",
-      "cible": "jedda",
-      "fr": "ma grand-mère"
+      "cible": "D aqcic-iw.",
+      "fr": "c'est mon garçon",
+      "audio": "audio/kab/kab-t9677584.mp3"
     },
     {
       "id": "kab.vocab.famille.0008",
-      "cible": "aqcic",
-      "fr": "garçon"
+      "cible": "Anwa wa?",
+      "fr": "qui est-ce ?",
+      "audio": "audio/kab/kab-t7167332.mp3"
     },
     {
       "id": "kab.vocab.famille.0009",
-      "cible": "taqcict",
-      "fr": "fille"
+      "cible": "D gma-k wa?",
+      "fr": "c'est ton frère ?",
+      "audio": "audio/kab/kab-t7456592.mp3",
+      "note": "« -k » = ton (à un homme)."
     },
     {
       "id": "kab.vocab.famille.0010",
-      "cible": "Wa d ...",
-      "fr": "voici ... (masculin)",
-      "exemple": {
-        "cible": "Wa d baba.",
-        "fr": "Voici papa."
-      }
+      "cible": "D tawacult-ik?",
+      "fr": "c'est ta famille ?",
+      "audio": "audio/kab/kab-t7360379.mp3"
     },
     {
       "id": "kab.vocab.famille.0011",
-      "cible": "Ta d ...",
-      "fr": "voici ... (féminin)",
-      "exemple": {
-        "cible": "Ta d yemma.",
-        "fr": "Voici maman."
-      }
+      "cible": "Nekk d baba-k.",
+      "fr": "je suis ton père",
+      "audio": "audio/kab/kab-t7478508.mp3",
+      "note": "À une femme : « Nekk d baba-m »."
     },
     {
       "id": "kab.vocab.famille.0012",
-      "cible": "Anwa wa? / Anta ta?",
-      "fr": "qui est-ce ? (un homme / une femme)"
-    },
-    {
-      "id": "kab.vocab.famille.0013",
-      "cible": "-iw, -ik, -im, -is",
-      "fr": "mon / ton (homme) / ton (femme) / son",
-      "note": "Finales collées au nom.",
-      "exemple": {
-        "cible": "isem-is",
-        "fr": "son nom"
-      }
+      "cible": "Anwa i d gma-k?",
+      "fr": "lequel est ton frère ?",
+      "audio": "audio/kab/kab-t7350577.mp3"
     }
   ],
   "comprehension": [
     {
       "id": "kab04.q1",
       "type": "qcm",
-      "question": "Que signifie « Ta d tawacult-iw » ?",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Hatan baba.",
+        "audio": "audio/kab/kab-t7088527.mp3"
+      },
       "options": [
-        "Voici ma famille",
-        "Voici ton père",
-        "Où est ma famille ?"
+        "Voilà papa",
+        "Voilà maman",
+        "Voilà mon frère"
       ],
       "reponse": 0
     },
     {
       "id": "kab04.q2",
       "type": "qcm",
-      "question": "Comment s'appelle la sœur de Dihya ?",
+      "question": "Écoute. Que demande cette personne ?",
+      "ecoute": {
+        "cible": "Anwa wa?",
+        "audio": "audio/kab/kab-t7167332.mp3"
+      },
       "options": [
-        "Lynda",
-        "Yidir",
-        "Faḍma"
+        "Qui est-ce ?",
+        "Où est papa ?",
+        "Comment tu t'appelles ?"
       ],
-      "reponse": 0,
-      "explication": "Dihya dit « Ta d ultma, Lynda »."
+      "reponse": 0
     },
     {
       "id": "kab04.q3",
       "type": "qcm",
-      "question": "Comment s'appelle le frère de Dihya ?",
+      "question": "Écoute. Qui est présenté ?",
+      "ecoute": {
+        "cible": "Ta d xalti.",
+        "audio": "audio/kab/kab-t10723853.mp3"
+      },
       "options": [
-        "Yidir",
-        "Lynda",
-        "Massinissa"
+        "Une tante",
+        "Un frère",
+        "Un fils"
       ],
       "reponse": 0
     },
     {
       "id": "kab04.q4",
       "type": "qcm",
-      "question": "Que signifie « Anta ta ? » ?",
+      "question": "Écoute. Qui est présenté ?",
+      "ecoute": {
+        "cible": "D gma.",
+        "audio": "audio/kab/kab-t7224727.mp3"
+      },
       "options": [
-        "Qui est-ce ? (une femme)",
-        "Qui est-ce ? (un homme)",
-        "Comment vas-tu ?"
+        "Un frère",
+        "Un père",
+        "Une tante"
       ],
-      "reponse": 0,
-      "explication": "« anwa » pour un homme, « anta » pour une femme."
+      "reponse": 0
     },
     {
       "id": "kab04.q5",
       "type": "qcm",
-      "question": "Que signifie « jeddi » ?",
+      "question": "Comment dire « c'est maman » ?",
       "options": [
-        "Mon grand-père",
-        "Ma grand-mère",
-        "Mon frère"
+        {
+          "cible": "D yemma."
+        },
+        {
+          "cible": "Hatan baba."
+        },
+        {
+          "cible": "D gma."
+        }
       ],
       "reponse": 0
     },
     {
       "id": "kab04.q6",
       "type": "ordre",
-      "fr": "Voici maman.",
+      "fr": "Voici ma tante (côté mère).",
       "phrase": {
-        "cible": "Ta d yemma"
+        "cible": "Ta d xalti"
       }
     },
     {
       "id": "kab04.q7",
+      "type": "ordre",
+      "fr": "Voici mon fils.",
+      "phrase": {
+        "cible": "Wa d mmi"
+      }
+    },
+    {
+      "id": "kab04.q8",
       "type": "association",
       "paires": [
         {
-          "gauche": "baba",
-          "droite": "Papa"
+          "gauche": "D yemma.",
+          "droite": "C'est maman"
         },
         {
-          "gauche": "yemma",
-          "droite": "Maman"
+          "gauche": "D gma.",
+          "droite": "C'est mon frère"
         },
         {
-          "gauche": "gma",
-          "droite": "Mon frère"
+          "gauche": "Ta d xalti.",
+          "droite": "Voici ma tante (côté mère)"
         },
         {
-          "gauche": "ultma",
-          "droite": "Ma sœur"
-        },
-        {
-          "gauche": "jedda",
-          "droite": "Ma grand-mère"
+          "gauche": "Wa d mmi.",
+          "droite": "Voici mon fils"
         }
       ]
     }
   ],
   "lecture": {
-    "titre": "La famille de Dihya",
+    "titre": "Les photos de Tom",
+    "consigne": "Lis le texte, puis réponds aux questions.",
     "texte": [
       {
-        "cible": "Isem-iw d Dihya.",
-        "fr": "Je m'appelle Dihya."
+        "cible": "Hatan baba.",
+        "fr": "Voilà papa."
       },
       {
-        "cible": "Wa d baba, isem-is d Ɛli.",
-        "fr": "Voici papa, il s'appelle Ali."
+        "cible": "D yemma.",
+        "fr": "C'est maman."
       },
       {
-        "cible": "Ta d yemma, isem-is d Faḍma.",
-        "fr": "Voici maman, elle s'appelle Fadhma."
+        "cible": "D gma.",
+        "fr": "C'est mon frère."
       },
       {
-        "cible": "Wa d gma, isem-is d Yidir.",
-        "fr": "Voici mon frère, il s'appelle Yidir."
-      },
-      {
-        "cible": "Ta d ultma, isem-is d Lynda.",
-        "fr": "Voici ma sœur, elle s'appelle Lynda."
+        "cible": "Ta d xalti.",
+        "fr": "Voici ma tante (du côté de ma mère)."
       }
     ],
     "questions": [
       {
         "id": "kab04.l1",
         "type": "qcm",
-        "question": "Qui est Faḍma ?",
+        "question": "Qui est « gma » ?",
         "options": [
-          "La mère de Dihya",
-          "La sœur de Dihya",
-          "La grand-mère de Dihya"
+          "Le frère",
+          "Le père",
+          "La tante"
         ],
         "reponse": 0
       },
       {
         "id": "kab04.l2",
         "type": "qcm",
-        "question": "Comment s'appelle le frère de Dihya ?",
+        "question": "Combien de personnes sont présentées ?",
         "options": [
-          "Yidir",
-          "Ɛli",
-          "Lynda"
-        ],
-        "reponse": 0
-      },
-      {
-        "id": "kab04.l3",
-        "type": "qcm",
-        "question": "Que signifie « Ta d ultma » ?",
-        "options": [
-          "Voici ma sœur",
-          "Voici mon frère",
-          "Voici ma mère"
+          "Quatre",
+          "Deux",
+          "Trois"
         ],
         "reponse": 0
       }
@@ -323,121 +331,132 @@
     "kab.vocab.famille.0002",
     "kab.vocab.famille.0003",
     "kab.vocab.famille.0004",
-    "kab.vocab.famille.0010",
-    "kab.vocab.famille.0011"
+    "kab.vocab.famille.0008"
   ],
   "grammaire": [
     {
-      "titre": "« Wa d » / « Ta d » : voici",
-      "explication": "« wa » s'emploie pour un homme ou un nom masculin, « ta » pour une femme ou un nom féminin. On présente avec « Wa d + nom » ou « Ta d + nom ».",
+      "titre": "Wa d ... / Ta d ... : voici",
+      "explication": "« wa d » présente un homme ou un objet masculin, « ta d » une femme ou un objet féminin. « d » = c'est.",
       "exemples": [
         {
-          "cible": "Wa d baba.",
-          "fr": "Voici papa."
+          "cible": "Wa d mmi.",
+          "fr": "Voici mon fils."
         },
         {
-          "cible": "Ta d yemma.",
-          "fr": "Voici maman."
+          "cible": "Ta d xalti.",
+          "fr": "Voici ma tante (côté mère)."
         },
         {
-          "cible": "Wa d gma.",
-          "fr": "Voici mon frère."
+          "cible": "Ta d ɛemmti.",
+          "fr": "Voici ma tante (côté père)."
         }
       ]
     },
     {
-      "titre": "Les finales -iw, -ik, -im, -is",
-      "explication": "On colle une finale au nom : -iw = mon / ma, -ik = ton (à un homme), -im = ton (à une femme), -is = son / sa. Pour baba, yemma, gma, ultma, « mon » est déjà compris ; on ajoute la finale pour les autres personnes : gma-k, ultma-s.",
+      "titre": "-iw, -ik, -im : mon, ton",
+      "explication": "Pour un nom de parenté ou d'objet, on ajoute -iw (mon), -ik (ton, à un homme), -im (ton, à une femme).",
       "exemples": [
         {
-          "cible": "tawacult-iw",
-          "fr": "ma famille"
+          "cible": "D aqcic-iw.",
+          "fr": "C'est mon garçon."
         },
         {
-          "cible": "tawacult-ik",
-          "fr": "ta famille (à un homme)"
+          "cible": "Nekk d baba-k.",
+          "fr": "Je suis ton père (à un homme)."
         },
         {
-          "cible": "tawacult-im",
-          "fr": "ta famille (à une femme)"
-        },
-        {
-          "cible": "isem-is",
-          "fr": "son nom"
+          "cible": "Nekk d baba-m.",
+          "fr": "Je suis ton père (à une femme)."
         }
       ]
     },
     {
-      "titre": "« Anwa ? » / « Anta ? » : qui ?",
-      "explication": "« anwa » pour demander qui est un homme, « anta » pour une femme.",
+      "titre": "Anwa ? : qui ?",
+      "explication": "« Anwa wa ? » = qui est-ce ? (un homme). On l'utilise aussi pour demander « lequel ? ».",
       "exemples": [
         {
           "cible": "Anwa wa?",
-          "fr": "Qui est-ce ? (un homme)"
+          "fr": "Qui est-ce ?"
         },
         {
-          "cible": "Anta ta?",
-          "fr": "Qui est-ce ? (une femme)"
+          "cible": "Anwa i d gma-k?",
+          "fr": "Lequel est ton frère ?"
+        },
+        {
+          "cible": "Anwa-t baba-k?",
+          "fr": "Qui est ton père ?"
         }
       ]
     }
   ],
   "miseEnSituation": {
-    "contexte": "Tu regardes une photo de famille avec un ami. Choisis à chaque fois la bonne réponse, sans aide.",
+    "contexte": "Tu regardes des photos de famille. Choisis la bonne réponse, sans aide.",
     "etapes": [
       {
         "id": "kab04.m1",
         "type": "qcm",
-        "question": "Tu présentes ta mère. Que dis-tu ?",
+        "question": "Tu veux savoir qui est sur la photo.",
         "options": [
-          "Ta d yemma",
-          "Wa d yemma",
-          "Anta ta?"
+          {
+            "cible": "Anwa wa?"
+          },
+          {
+            "cible": "D yemma."
+          },
+          {
+            "cible": "D gma."
+          }
         ],
-        "reponse": 0,
-        "explication": "« ta » car yemma est une femme."
+        "reponse": 0
       },
       {
         "id": "kab04.m2",
         "type": "qcm",
-        "question": "Tu présentes ton frère. Que dis-tu ?",
+        "question": "Tu présentes ta maman.",
         "options": [
-          "Wa d gma",
-          "Ta d gma",
-          "Anwa wa?"
+          {
+            "cible": "D yemma."
+          },
+          {
+            "cible": "Hatan baba."
+          },
+          {
+            "cible": "Anwa wa?"
+          }
         ],
         "reponse": 0
       },
       {
         "id": "kab04.m3",
         "type": "qcm",
-        "question": "Tu veux savoir qui est la femme sur la photo.",
+        "question": "Tu présentes ton frère.",
         "options": [
-          "Anta ta?",
-          "Anwa wa?",
-          "Ta d ultma"
+          {
+            "cible": "D gma."
+          },
+          {
+            "cible": "D yemma."
+          },
+          {
+            "cible": "Ta d xalti."
+          }
         ],
         "reponse": 0
       },
       {
         "id": "kab04.m4",
         "type": "qcm",
-        "question": "Comment dis-tu « ta famille » à une femme ?",
+        "question": "Tu demandes si c'est la famille de ton ami.",
         "options": [
-          "Tawacult-im",
-          "Tawacult-ik",
-          "Tawacult-iw"
-        ],
-        "reponse": 0
-      },
-      {
-        "id": "kab04.m5",
-        "type": "qcm",
-        "question": "Comment dis-tu « sa sœur » ?",
-        "options": [
-          "Ultma-s",
-          "Ultma-k",
-          "Ultma-iw"
+          {
+            "cible": "D tawacult-ik?"
+          },
+          {
+            "cible": "Anwa wa?"
+          },
+          {
+            "cible": "Nekk d baba-k."
+          }
         ],
         "reponse": 0
       }
