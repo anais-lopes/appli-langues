@@ -47,8 +47,7 @@ export function Reglages() {
       setMdp('');
       setConfirmation('');
       setMessage({
-        texte: `Synchronisation terminée : ${r.ajoutes} élément(s) ajouté(s) et ${r.misAJour} mis à jour depuis le Drive.`,
-        erreur: false,
+      texte: `Synchronisation terminée : ${r.envoyes} élément(s) envoyé(s) sur le Drive. Depuis le Drive : ${r.ajoutes} ajouté(s), ${r.misAJour} mis à jour.`,        erreur: false,
       });
     } catch (e) {
       setMessage({ texte: e instanceof Error ? e.message : String(e), erreur: true });
@@ -119,8 +118,7 @@ export function Reglages() {
                 <>
                   <div>{new Date(etat.date).toLocaleString('fr-FR', { dateStyle: 'full', timeStyle: 'short' })}</div>
                   <div className="muted">
-                    {ilYA(etat.date)} · {etat.ajoutes} ajouté(s), {etat.misAJour} mis à jour depuis le Drive
-                  </div>
+                  {ilYA(etat.date)} · {etat.envoyes ?? '?'} envoyé(s) · {etat.ajoutes} ajouté(s), {etat.misAJour} mis à jour                  </div>
                 </>
               ) : (
                 <div className="muted">Jamais synchronisé sur cet appareil.</div>
