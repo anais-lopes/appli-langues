@@ -7,10 +7,9 @@ import { db } from './db/db';
 import { etatLecon, lireProgressions } from './progression';
 import { useTracker } from './tracking/useTracker';
 import { Reglages } from './features/Reglages';
-import { RevisionHub, type DemandeRevision } from './features/RevisionHub';
+import { RevisionHub } from './features/RevisionHub';
 import { Dictionnaire } from './features/Dictionnaire';
 import { Progres } from './features/Progres';
-import type { Action } from './stats';
 import { useTheme } from './theme';
 import { Lecon } from './features/lecons/Lecon';
 import { LANGUES, infoLangue } from './langues';
@@ -86,7 +85,6 @@ export function App() {
   const [reglages, setReglages] = useState(false);
   // langue affichée dans Révision, Dictionnaire et Progrès (suit la dernière langue ouverte)
   const [langueOutils, setLangueOutils] = useState<Langue>('ar');
-  const [demande, setDemande] = useState<DemandeRevision | null>(null);
 
   const ouvrirLangue = (l: Langue) => {
     setLangue(l);
@@ -95,17 +93,11 @@ export function App() {
 
   const aller = (o: Onglet) => {
     setReglages(false);
-    setDemande(null);
     setOnglet(o);
   };
 
-  const suivre = (a: Action) => {
-    if (a.type === 'reviser') {
-      setDemande({ mode: a.mode, ids: a.ids, famille: a.famille });
-      setOnglet('revision');
-      return;
-    }
-    const cible = lecons.find((l) => l.leconId === a.leconId);
+  const ouvrirLecon = (leconId: string) => {
+    const cible = lecons.find((l) => l.leconId === leconId);
     if (!cible) return;
     ouvrirLangue(cible.langue);
     setLecon(cible);
@@ -247,21 +239,21 @@ export function App() {
             packs={packsRevision}
             lecons={lecons}
             langue={langueOutils}
-            onLangue={(l) => { setDemande(null); setLangueOutils(l); }}
-            demande={demande}
+            onLangue={setLangueOutils}
+            onLecon={ouvrirLecon}
             onSegment={(l, c) => tracker.commencerSegment(l, c)}
           />
         ) : onglet === 'dictionnaire' ? (
           <Dictionnaire packs={packsRevision} langue={langueOutils} onLangue={setLangueOutils} />
         ) : (
-          <Progres packs={packsRevision} lecons={lecons} langue={langueOutils} onLangue={setLangueOutils} onAction={suivre} />
+          <Progres packs={packsRevision} lecons={lecons} langue={langueOutils} onLangue={setLangueOutils} onLecon={ouvrirLecon} />
         )}
       </main>
 
       <nav>
         {([
           ['cours', 'Cours', <IconeLivre />],
-          ['revision', 'Révision', <IconeCartes />],
+          ['revision', 'Révisions', <IconeCartes />],
           ['dictionnaire', 'Dictionnaire', <IconeDictionnaire />],
           ['progres', 'Progrès', <IconeProgres />],
         ] as const).map(([code, nom, icone]) => (
