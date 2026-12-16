@@ -4,8 +4,9 @@ import type { Attempt, Card, Langue, Progress } from '../db/schema';
 import type { Lecon } from '../content/lecon';
 import type { Pack, VocabItem } from '../content/schema';
 import { lireProgressions } from '../progression';
-import { calculerStats, type Action, type NiveauCompetence, type StatutLecon } from '../stats';
+import { calculerStats, type NiveauCompetence, type StatutLecon } from '../stats';
 import { Mot } from '../ui/Mot';
+import { Habitudes } from './Habitudes';
 import { ChoixLangue } from '../ui/ChoixLangue';
 
 const NIVEAUX: Record<NiveauCompetence, { nom: string; classe: string }> = {
@@ -28,10 +29,10 @@ interface Props {
   lecons: Lecon[];
   langue: Langue;
   onLangue: (l: Langue) => void;
-  onAction: (a: Action) => void;
+  onLecon: (leconId: string) => void;
 }
 
-export function Progres({ packs, lecons, langue, onLangue, onAction }: Props) {
+export function Progres({ packs, lecons, langue, onLangue, onLecon }: Props) {
   const [donnees, setDonnees] = useState<{ langue: Langue; progs: Map<string, Progress>; attempts: Attempt[]; cards: Card[] } | null>(null);
   const [filtre, setFiltre] = useState<StatutLecon | 'toutes'>('toutes');
 
@@ -62,7 +63,8 @@ export function Progres({ packs, lecons, langue, onLangue, onAction }: Props) {
   );
   if (!stats) return <>{entete}<p className="muted">Chargement…</p></>;
 
-  const { resume, suggestions, competences, motsDifficiles } = stats;
+  const { resume, competences, motsDifficiles } = stats;
+  const terminees = stats.lecons.filter((l) => l.avancement === 1).length;
   const visibles = stats.lecons.filter((l) => filtre === 'toutes' || l.statut === filtre);
 
   return (
@@ -70,22 +72,11 @@ export function Progres({ packs, lecons, langue, onLangue, onAction }: Props) {
       {entete}
       <div className="tuiles">
         <div className="carte-ui tuile"><strong>{resume.maitrisees}/{resume.lecons}</strong><span>leçons maîtrisées</span></div>
+        <div className="carte-ui tuile"><strong>{terminees}</strong><span>leçons terminées</span></div>
         <div className="carte-ui tuile"><strong>{resume.motsMaitrises}</strong><span>mots maîtrisés sur {resume.motsSuivis} suivis</span></div>
-        <div className="carte-ui tuile"><strong>{resume.cartesDues}</strong><span>cartes à revoir</span></div>
       </div>
 
-      <h3>Mon plan d'apprentissage</h3>
-      {suggestions.length === 0 && <p className="muted">Rien à suggérer pour l'instant.</p>}
-      {suggestions.map((sug, i) => (
-        <div key={sug.id} className="carte-ui suggestion">
-          <span className="ic ic-violet" aria-hidden="true">{sug.icone}</span>
-          <div className="corps">
-            <strong>{i + 1}. {sug.titre}</strong>
-            <div className="muted">{sug.detail}</div>
-            <button type="button" className={i === 0 ? 'primaire' : ''} onClick={() => onAction(sug.action)}>{sug.bouton}</button>
-          </div>
-        </div>
-      ))}
+      <Habitudes langue={langue} />
 
       <h3>Mes compétences</h3>
       {competences.map((c) => (
@@ -118,7 +109,7 @@ export function Progres({ packs, lecons, langue, onLangue, onAction }: Props) {
         </div>
       )}
       {visibles.map((l) => (
-        <button key={l.lecon.leconId} type="button" className="ligne-stat ligne-lecon" onClick={() => onAction({ type: 'lecon', leconId: l.lecon.leconId })}>
+        <button key={l.lecon.leconId} type="button" className="ligne-stat ligne-lecon" onClick={() => onLecon(l.lecon.leconId)}>
           <span className="tete">
             <strong>{l.lecon.numero}. {l.lecon.titre}</strong>
             <span className={`puce ${STATUTS[l.statut].classe}`}>{STATUTS[l.statut].nom}</span>
@@ -142,9 +133,6 @@ export function Progres({ packs, lecons, langue, onLangue, onAction }: Props) {
               <span className="fr-ligne">{m.item.fr}</span>
             </div>
           ))}
-          <button type="button" className="large" style={{ marginTop: 12 }} onClick={() => onAction({ type: 'reviser', mode: 'faibles' })}>
-            Les réviser
-          </button>
         </>
       )}
 
