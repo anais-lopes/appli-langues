@@ -1,14 +1,16 @@
 import { useEffect, useMemo, useState } from 'react';
 import { db } from '../db/db';
-import type { Card, Competence, Langue, Progress } from '../db/schema';
+import type { Attempt, Card, Competence, Langue, Progress } from '../db/schema';
 import type { Lecon } from '../content/lecon';
-import type { Pack } from '../content/schema';
+import type { Pack, VocabItem } from '../content/schema';
+import { calculerStats } from '../stats';
 import { elementsDeLecon, type Famille } from '../grammaire';
 import { lireProgressions } from '../progression';
 import { creerCartesGrammaire, creerCartesManquantes } from '../srs/fsrs';
 import { choisirCartes, derniereLecon, resumerRevision, TAILLE_SESSION, type ModeRevision } from '../srs/session';
 import { ChoixLangue } from '../ui/ChoixLangue';
 import { Revision } from './Revision';
+import { Rappel } from './Rappel';
 
 export interface DemandeRevision {
   mode: ModeRevision;
@@ -21,8 +23,7 @@ interface Props {
   lecons: Lecon[];
   langue: Langue;
   onLangue: (l: Langue) => void;
-  /** Révision demandée depuis le plan d'apprentissage : la session démarre directement. */
-  demande: DemandeRevision | null;
+  onLecon: (leconId: string) => void;
   onSegment: (l: Langue, c: Competence) => Promise<void>;
 }
 
@@ -34,11 +35,11 @@ function quand(ts: number, now: number): string {
   return j <= 1 ? 'demain' : `dans ${j} jours`;
 }
 
-export function RevisionHub({ packs, lecons, langue, onLangue, demande, onSegment }: Props) {
-  const [famille, setFamille] = useState<Famille>(demande?.famille ?? 'vocab');
-  const [session, setSession] = useState<DemandeRevision | null>(demande);
+export function RevisionHub({ packs, lecons, langue, onLangue, onLecon, onSegment }: Props) {
+  const [famille, setFamille] = useState<Famille>('vocab');
+  const [session, setSession] = useState<DemandeRevision | null>(null);
   const [run, setRun] = useState(0);
-  const [donnees, setDonnees] = useState<{ langue: Langue; cartes: Card[]; progs: Map<string, Progress> } | null>(null);
+  const [donnees, setDonnees] = useState<{ langue: Langue; cartes: Card[]; progs: Map<string, Progress>; attempts: Attempt[] } | null>(null);
 
   const packsLangue = useMemo(() => packs.filter((p) => p.langue === langue), [packs, langue]);
   const leconsLangue = useMemo(() => lecons.filter((l) => l.langue === langue), [lecons, langue]);
@@ -57,7 +58,8 @@ export function RevisionHub({ packs, lecons, langue, onLangue, demande, onSegmen
       const faites = leconsLangue.filter((l) => progs.get(l.leconId)?.activites?.includes('grammaire'));
       if (faites.length) await creerCartesGrammaire(db, langue, faites);
       const cartes = await db.cards.where('langue').equals(langue).toArray();
-      if (actif) setDonnees({ langue, cartes, progs });
+      const attempts = await db.attempts.where('langue').equals(langue).toArray();
+      if (actif) setDonnees({ langue, cartes, progs, attempts });
     })();
     return () => {
       actif = false;
@@ -66,13 +68,13 @@ export function RevisionHub({ packs, lecons, langue, onLangue, demande, onSegmen
 
   const lancer = (d: DemandeRevision) => {
     setRun((r) => r + 1);
-    setSession({ ...d, famille });
+    setSession({ ...d, famille: d.famille ?? famille });
   };
 
   if (session) {
     return (
       <>
-        <h2>Révision</h2>
+        <h2>Révisions</h2>
         <Revision
           key={`${langue}-${run}`}
           langue={langue}
@@ -87,6 +89,43 @@ export function RevisionHub({ packs, lecons, langue, onLangue, demande, onSegmen
       </>
     );
   }
+
+  const plan = () => {
+    if (!donnees || donnees.langue !== langue) return null;
+    const items = new Map<string, VocabItem>();
+    packsLangue.forEach((p) => p.vocabulaire.forEach((v) => items.set(v.id, v)));
+    const { suggestions } = calculerStats({
+      langue, lecons: leconsLangue, items, cards: donnees.cartes, progs: donnees.progs, attempts: donnees.attempts,
+    });
+    // les cartes dues de l'onglet affiché sont déjà dans l'encadré du jour
+    const doublon = famille === 'grammaire' ? 'dues-grammaire' : 'dues';
+    const etapes = suggestions.filter((sug) => sug.id !== doublon);
+    return (
+      <>
+        <h3>Mon plan d'apprentissage</h3>
+        {etapes.length === 0 && <p className="muted">Rien d'autre à suggérer pour l'instant.</p>}
+        {etapes.map((sug, i) => {
+          const a = sug.action;
+          return (
+            <div key={sug.id} className="carte-ui suggestion">
+              <span className="ic ic-violet" aria-hidden="true">{sug.icone}</span>
+              <div className="corps">
+                <strong>{i + 1}. {sug.titre}</strong>
+                <div className="muted">{sug.detail}</div>
+                <button
+                  type="button"
+                  className={i === 0 ? 'primaire' : ''}
+                  onClick={() => (a.type === 'lecon' ? onLecon(a.leconId) : lancer({ mode: a.mode, ids: a.ids, famille: a.famille ?? 'vocab' }))}
+                >
+                  {sug.bouton}
+                </button>
+              </div>
+            </div>
+          );
+        })}
+      </>
+    );
+  };
 
   const choix = () => {
     if (!donnees || donnees.langue !== langue) return <p className="muted">Chargement…</p>;
@@ -107,6 +146,7 @@ export function RevisionHub({ packs, lecons, langue, onLangue, demande, onSegmen
 
     if (resume.suivies === 0) {
       return (
+        <>
         <section className="carte-ui du-jour">
           <p>Tu n'as pas encore de cartes {gram ? 'de grammaire' : 'de vocabulaire'} dans cette langue.</p>
           <p className="muted">
@@ -115,6 +155,8 @@ export function RevisionHub({ packs, lecons, langue, onLangue, demande, onSegmen
               : 'Termine l\'activité « Vocabulaire » d\'une leçon pour commencer.'}
           </p>
         </section>
+        {plan()}
+        </>
       );
     }
 
@@ -149,6 +191,8 @@ export function RevisionHub({ packs, lecons, langue, onLangue, demande, onSegmen
           )}
         </section>
 
+        {plan()}
+
         <h3>Réviser autre chose</h3>
         <button type="button" className="carte-ui activite" disabled={faibles === 0} style={faibles === 0 ? { opacity: 0.55 } : undefined} onClick={() => lancer({ mode: 'faibles' })}>
           <span className="ic ic-rose">💪</span>
@@ -182,13 +226,14 @@ export function RevisionHub({ packs, lecons, langue, onLangue, demande, onSegmen
 
   return (
     <>
-      <h2>Révision</h2>
+      <h2>Révisions</h2>
       <div className="segments" role="tablist">
         <button type="button" role="tab" aria-selected={famille === 'vocab'} className={famille === 'vocab' ? 'actif' : ''} onClick={() => setFamille('vocab')}>Vocabulaire</button>
         <button type="button" role="tab" aria-selected={famille === 'grammaire'} className={famille === 'grammaire' ? 'actif' : ''} onClick={() => setFamille('grammaire')}>Grammaire</button>
       </div>
       <ChoixLangue langue={langue} onChange={onLangue} />
       {choix()}
+      <Rappel />
     </>
   );
 }
