@@ -1,0 +1,422 @@
+{
+  "type": "lecon",
+  "leconId": "kab.lecon.07",
+  "langue": "kab",
+  "numero": 7,
+  "titre": "Ce que j'aime",
+  "resume": "Dire ce que l'on aime, ce que l'on n'aime pas.",
+  "niveau": "A0",
+  "version": 1,
+  "emoji": "❤️",
+  "situation": {
+    "contexte": "Mary et Tom parlent de leurs goûts : le café, le pain, la musique.",
+    "objectif": "Savoir dire « j'aime » et « je déteste », répondre « moi aussi » et dire que l'on n'aime pas quelque chose."
+  },
+  "personnages": [
+    {
+      "id": "mary",
+      "nom": "Mary",
+      "emoji": "👩"
+    },
+    {
+      "id": "tom",
+      "nom": "Tom",
+      "emoji": "👨"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "d01",
+      "personnage": "mary",
+      "cible": "Ḥemmleɣ lqahwa.",
+      "fr": "J'aime le café.",
+      "audio": "audio/kab/kab-t7342410.mp3"
+    },
+    {
+      "id": "d02",
+      "personnage": "tom",
+      "cible": "Keṛheɣ lqahwa.",
+      "fr": "Je déteste le café.",
+      "audio": "audio/kab/kab-t7428652.mp3"
+    },
+    {
+      "id": "d03",
+      "personnage": "mary",
+      "cible": "Ḥemmleɣ aɣrum.",
+      "fr": "J'aime le pain.",
+      "audio": "audio/kab/kab-t9868230.mp3"
+    },
+    {
+      "id": "d04",
+      "personnage": "tom",
+      "cible": "Nekk daɣen.",
+      "fr": "Moi aussi.",
+      "audio": "audio/kab/kab-t7081741.mp3"
+    },
+    {
+      "id": "d05",
+      "personnage": "mary",
+      "cible": "Ḥemmleɣ rock.",
+      "fr": "J'aime le rock.",
+      "audio": "audio/kab/kab-t7263257.mp3"
+    },
+    {
+      "id": "d06",
+      "personnage": "tom",
+      "cible": "Ur ḥemmleɣ ara aya.",
+      "fr": "Je n'aime pas ça.",
+      "audio": "audio/kab/kab-t7985477.mp3"
+    },
+    {
+      "id": "d07",
+      "personnage": "mary",
+      "cible": "Ulac aɣilif.",
+      "fr": "Pas de problème.",
+      "audio": "audio/kab/kab-t7193161.mp3"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "kab.vocab.gouts.0001",
+      "cible": "Ḥemmleɣ iḍes.",
+      "fr": "j'aime dormir",
+      "audio": "audio/kab/kab-t7204702.mp3",
+      "note": "« ḥemmleɣ » = j'aime ; « -eɣ » = je."
+    },
+    {
+      "id": "kab.vocab.gouts.0002",
+      "cible": "Ḥemmleɣ rock.",
+      "fr": "j'aime le rock",
+      "audio": "audio/kab/kab-t7263257.mp3"
+    },
+    {
+      "id": "kab.vocab.gouts.0003",
+      "cible": "Ḥemmleɣ mmi.",
+      "fr": "j'aime mon fils",
+      "audio": "audio/kab/kab-t10292799.mp3"
+    },
+    {
+      "id": "kab.vocab.gouts.0004",
+      "cible": "Ḥemmleɣ wa.",
+      "fr": "j'aime celui-ci",
+      "audio": "audio/kab/kab-t7027129.mp3",
+      "note": "« wa » = celui-ci (masculin)."
+    },
+    {
+      "id": "kab.vocab.gouts.0005",
+      "cible": "Ḥemmleɣ ta.",
+      "fr": "j'aime celle-ci",
+      "audio": "audio/kab/kab-t7027132.mp3",
+      "note": "« ta » = celle-ci (féminin)."
+    },
+    {
+      "id": "kab.vocab.gouts.0006",
+      "cible": "Ḥemmleɣ-k.",
+      "fr": "je t'aime bien (à un homme)",
+      "audio": "audio/kab/kab-t7055281.mp3"
+    },
+    {
+      "id": "kab.vocab.gouts.0007",
+      "cible": "Ḥemmleɣ-kem.",
+      "fr": "je t'aime bien (à une femme)",
+      "audio": "audio/kab/kab-t7055282.mp3"
+    },
+    {
+      "id": "kab.vocab.gouts.0008",
+      "cible": "Ḥemmlen-k.",
+      "fr": "ils t'aiment bien (à un homme)",
+      "audio": "audio/kab/kab-t7426136.mp3"
+    },
+    {
+      "id": "kab.vocab.gouts.0009",
+      "cible": "Keṛheɣ axeddim.",
+      "fr": "je déteste le travail",
+      "audio": "audio/kab/kab-t7358429.mp3",
+      "note": "« keṛheɣ » = je déteste."
+    },
+    {
+      "id": "kab.vocab.gouts.0010",
+      "cible": "Ur ḥemmleɣ ara aya.",
+      "fr": "je n'aime pas ça",
+      "audio": "audio/kab/kab-t7985477.mp3"
+    },
+    {
+      "id": "kab.vocab.gouts.0011",
+      "cible": "Ferḥeɣ-ak.",
+      "fr": "je suis content pour toi (à un homme)",
+      "audio": "audio/kab/kab-t11632548.mp3"
+    },
+    {
+      "id": "kab.vocab.gouts.0012",
+      "cible": "Ferḥeɣ-am.",
+      "fr": "je suis content pour toi (à une femme)",
+      "audio": "audio/kab/kab-t11632550.mp3"
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "kab07.q1",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Ḥemmleɣ iḍes.",
+        "audio": "audio/kab/kab-t7204702.mp3"
+      },
+      "options": [
+        "Elle aime dormir",
+        "Elle déteste dormir",
+        "Elle veut dormir"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab07.q2",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Keṛheɣ axeddim.",
+        "audio": "audio/kab/kab-t7358429.mp3"
+      },
+      "options": [
+        "Elle déteste le travail",
+        "Elle aime le travail",
+        "Elle cherche du travail"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab07.q3",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Ur ḥemmleɣ ara aya.",
+        "audio": "audio/kab/kab-t7985477.mp3"
+      },
+      "options": [
+        "Elle n'aime pas ça",
+        "Elle aime ça",
+        "Elle ne sait pas"
+      ],
+      "reponse": 0,
+      "explication": "« ur ... ara » = ne ... pas."
+    },
+    {
+      "id": "kab07.q4",
+      "type": "qcm",
+      "question": "Écoute. À qui parle-t-on ?",
+      "ecoute": {
+        "cible": "Ḥemmleɣ-kem.",
+        "audio": "audio/kab/kab-t7055282.mp3"
+      },
+      "options": [
+        "À une femme",
+        "À un homme",
+        "À plusieurs personnes"
+      ],
+      "reponse": 0,
+      "explication": "« -kem » = à une femme, « -k » = à un homme."
+    },
+    {
+      "id": "kab07.q5",
+      "type": "qcm",
+      "question": "Comment dire « j'aime le rock » ?",
+      "options": [
+        {
+          "cible": "Ḥemmleɣ rock."
+        },
+        {
+          "cible": "Keṛheɣ axeddim."
+        },
+        {
+          "cible": "Ur ḥemmleɣ ara aya."
+        }
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab07.q6",
+      "type": "ordre",
+      "fr": "J'aime dormir.",
+      "phrase": {
+        "cible": "Ḥemmleɣ iḍes"
+      }
+    },
+    {
+      "id": "kab07.q7",
+      "type": "ordre",
+      "fr": "Je n'aime pas ça.",
+      "phrase": {
+        "cible": "Ur ḥemmleɣ ara aya"
+      }
+    },
+    {
+      "id": "kab07.q8",
+      "type": "association",
+      "paires": [
+        {
+          "gauche": "Ḥemmleɣ iḍes.",
+          "droite": "J'aime dormir"
+        },
+        {
+          "gauche": "Keṛheɣ axeddim.",
+          "droite": "Je déteste le travail"
+        },
+        {
+          "gauche": "Ḥemmleɣ wa.",
+          "droite": "J'aime celui-ci"
+        },
+        {
+          "gauche": "Ḥemmleɣ ta.",
+          "droite": "J'aime celle-ci"
+        }
+      ]
+    }
+  ],
+  "repetition": [
+    "kab.vocab.gouts.0001",
+    "kab.vocab.gouts.0002",
+    "kab.vocab.gouts.0004",
+    "kab.vocab.gouts.0005",
+    "kab.vocab.gouts.0009",
+    "kab.vocab.gouts.0010"
+  ],
+  "grammaire": [
+    {
+      "titre": "Ḥemmleɣ, keṛheɣ : j'aime, je déteste",
+      "explication": "« ḥemmleɣ » = j'aime, « keṛheɣ » = je déteste. La fin « -eɣ » veut dire « je ». Le nom suit directement, sans « le » ni « la ».",
+      "exemples": [
+        {
+          "cible": "Ḥemmleɣ iḍes.",
+          "fr": "J'aime dormir."
+        },
+        {
+          "cible": "Ḥemmleɣ rock.",
+          "fr": "J'aime le rock."
+        },
+        {
+          "cible": "Keṛheɣ axeddim.",
+          "fr": "Je déteste le travail."
+        }
+      ]
+    },
+    {
+      "titre": "-k, -kem : te",
+      "explication": "On ajoute « -k » (à un homme) ou « -kem » (à une femme) à la fin du verbe pour dire « te » : « ḥemmleɣ-k » = je t'aime bien.",
+      "exemples": [
+        {
+          "cible": "Ḥemmleɣ-k.",
+          "fr": "Je t'aime bien. (à un homme)"
+        },
+        {
+          "cible": "Ḥemmleɣ-kem.",
+          "fr": "Je t'aime bien. (à une femme)"
+        },
+        {
+          "cible": "Ḥemmlen-k.",
+          "fr": "Ils t'aiment bien. (à un homme)"
+        }
+      ]
+    },
+    {
+      "titre": "Wa, ta : celui-ci, celle-ci",
+      "explication": "« wa » désigne quelque chose de masculin, « ta » quelque chose de féminin : on peut les utiliser seuls pour dire « celui-ci » ou « celle-ci ».",
+      "exemples": [
+        {
+          "cible": "Ḥemmleɣ wa.",
+          "fr": "J'aime celui-ci."
+        },
+        {
+          "cible": "Ḥemmleɣ ta.",
+          "fr": "J'aime celle-ci."
+        }
+      ]
+    },
+    {
+      "titre": "Ur ... ara : ne ... pas",
+      "explication": "On entoure le verbe de « ur » et « ara » pour dire non : « ur ḥemmleɣ ara aya » = je n'aime pas ça.",
+      "exemples": [
+        {
+          "cible": "Ur ḥemmleɣ ara aya.",
+          "fr": "Je n'aime pas ça."
+        },
+        {
+          "cible": "Ur bɣiɣ ara aksum.",
+          "fr": "Je ne veux pas de viande."
+        }
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "Vous parlez de vos goûts. Choisis la bonne réponse, sans aide.",
+    "etapes": [
+      {
+        "id": "kab07.m1",
+        "type": "qcm",
+        "question": "Tu dis que tu aimes le rock.",
+        "options": [
+          {
+            "cible": "Ḥemmleɣ rock."
+          },
+          {
+            "cible": "Keṛheɣ axeddim."
+          },
+          {
+            "cible": "Ur ḥemmleɣ ara aya."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab07.m2",
+        "type": "qcm",
+        "question": "Tu dis que tu détestes le travail.",
+        "options": [
+          {
+            "cible": "Keṛheɣ axeddim."
+          },
+          {
+            "cible": "Ḥemmleɣ iḍes."
+          },
+          {
+            "cible": "Nekk daɣen."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab07.m3",
+        "type": "qcm",
+        "question": "Ton ami dit qu'il aime le pain. Toi aussi.",
+        "options": [
+          {
+            "cible": "Nekk daɣen."
+          },
+          {
+            "cible": "Ur ḥemmleɣ ara aya."
+          },
+          {
+            "cible": "Ulac aɣilif."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab07.m4",
+        "type": "qcm",
+        "question": "Tu dis que tu n'aimes pas ça.",
+        "options": [
+          {
+            "cible": "Ur ḥemmleɣ ara aya."
+          },
+          {
+            "cible": "Ḥemmleɣ rock."
+          },
+          {
+            "cible": "Ḥemmleɣ wa."
+          }
+        ],
+        "reponse": 0
+      }
+    ]
+  }
+}

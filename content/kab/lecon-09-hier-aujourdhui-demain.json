@@ -1,0 +1,436 @@
+{
+  "type": "lecon",
+  "leconId": "kab.lecon.09",
+  "langue": "kab",
+  "numero": 9,
+  "titre": "Hier, aujourd'hui, demain",
+  "resume": "Parler du moment : matin, hier, demain, maintenant.",
+  "niveau": "A0",
+  "version": 1,
+  "emoji": "📅",
+  "situation": {
+    "contexte": "Mary et Tom se retrouvent le matin et parlent de leurs jours.",
+    "objectif": "Savoir dire « bonjour » le matin, parler d'hier, de demain et de maintenant, et prendre rendez-vous."
+  },
+  "personnages": [
+    {
+      "id": "mary",
+      "nom": "Mary",
+      "emoji": "👩"
+    },
+    {
+      "id": "tom",
+      "nom": "Tom",
+      "emoji": "👨"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "d01",
+      "personnage": "tom",
+      "cible": "Sbeḥ lxiṛ!",
+      "fr": "Bonjour ! (le matin)",
+      "audio": "audio/kab/kab-t8137518.mp3"
+    },
+    {
+      "id": "d02",
+      "personnage": "mary",
+      "cible": "Sbeḥ lxiṛ!",
+      "fr": "Bonjour ! (le matin)",
+      "audio": "audio/kab/kab-t8137518.mp3"
+    },
+    {
+      "id": "d03",
+      "personnage": "tom",
+      "cible": "Usiɣ-d iḍelli.",
+      "fr": "Je suis venu hier.",
+      "audio": "audio/kab/kab-t7356540.mp3"
+    },
+    {
+      "id": "d04",
+      "personnage": "mary",
+      "cible": "As-d azekka.",
+      "fr": "Viens demain.",
+      "audio": "audio/kab/kab-t7262639.mp3"
+    },
+    {
+      "id": "d05",
+      "personnage": "tom",
+      "cible": "D lweqt!",
+      "fr": "Il est temps !",
+      "audio": "audio/kab/kab-t7416023.mp3"
+    },
+    {
+      "id": "d06",
+      "personnage": "mary",
+      "cible": "Ṛuḥ tura.",
+      "fr": "Va maintenant.",
+      "audio": "audio/kab/kab-t7188281.mp3"
+    },
+    {
+      "id": "d07",
+      "personnage": "tom",
+      "cible": "Ar azekka.",
+      "fr": "À demain.",
+      "audio": "audio/kab/kab-t7367241.mp3"
+    },
+    {
+      "id": "d08",
+      "personnage": "mary",
+      "cible": "Ar tameddit.",
+      "fr": "À ce soir.",
+      "audio": "audio/kab/kab-t9774146.mp3"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "kab.vocab.temps.0001",
+      "cible": "Sbeḥ lxiṛ!",
+      "fr": "bonjour (le matin)",
+      "audio": "audio/kab/kab-t8137518.mp3",
+      "note": "« sbeḥ » = le matin."
+    },
+    {
+      "id": "kab.vocab.temps.0002",
+      "cible": "Usiɣ-d iḍelli.",
+      "fr": "je suis venu hier",
+      "audio": "audio/kab/kab-t7356540.mp3",
+      "note": "« iḍelli » = hier."
+    },
+    {
+      "id": "kab.vocab.temps.0003",
+      "cible": "As-d azekka.",
+      "fr": "viens demain (à un homme)",
+      "audio": "audio/kab/kab-t7262639.mp3",
+      "note": "« azekka » = demain."
+    },
+    {
+      "id": "kab.vocab.temps.0004",
+      "cible": "Aset-d azekka.",
+      "fr": "venez demain",
+      "audio": "audio/kab/kab-t7262640.mp3"
+    },
+    {
+      "id": "kab.vocab.temps.0005",
+      "cible": "Ṛuḥ azekka.",
+      "fr": "va demain",
+      "audio": "audio/kab/kab-t7257130.mp3"
+    },
+    {
+      "id": "kab.vocab.temps.0006",
+      "cible": "Ṛuḥet azekka.",
+      "fr": "allez-y demain (à plusieurs)",
+      "audio": "audio/kab/kab-t7257131.mp3"
+    },
+    {
+      "id": "kab.vocab.temps.0007",
+      "cible": "D lweqt!",
+      "fr": "il est temps !",
+      "audio": "audio/kab/kab-t7416023.mp3",
+      "note": "« lweqt » = le temps, l'heure."
+    },
+    {
+      "id": "kab.vocab.temps.0008",
+      "cible": "Ili deg lweqt.",
+      "fr": "sois à l'heure",
+      "audio": "audio/kab/kab-t7301787.mp3"
+    },
+    {
+      "id": "kab.vocab.temps.0009",
+      "cible": "Bdu tura!",
+      "fr": "commence maintenant !",
+      "audio": "audio/kab/kab-t7187546.mp3",
+      "note": "« tura » = maintenant."
+    },
+    {
+      "id": "kab.vocab.temps.0010",
+      "cible": "Iεedda lweqt.",
+      "fr": "le temps a passé",
+      "audio": "audio/kab/kab-t7727059.mp3"
+    },
+    {
+      "id": "kab.vocab.temps.0011",
+      "cible": "Ar tameddit.",
+      "fr": "à ce soir",
+      "audio": "audio/kab/kab-t9774146.mp3"
+    },
+    {
+      "id": "kab.vocab.temps.0012",
+      "cible": "Usan-d ass-a?",
+      "fr": "sont-ils venus aujourd'hui ?",
+      "audio": "audio/kab/kab-t9471966.mp3",
+      "note": "« ass-a » = aujourd'hui."
+    },
+    {
+      "id": "kab.vocab.temps.0013",
+      "cible": "D letnayen.",
+      "fr": "c'est lundi",
+      "audio": "audio/kab/kab-t7080827.mp3",
+      "note": "« letnayen » = lundi."
+    },
+    {
+      "id": "kab.vocab.temps.0014",
+      "cible": "Letnayen d ass yuεren.",
+      "fr": "le lundi est un jour difficile",
+      "audio": "audio/kab/kab-t9210952.mp3"
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "kab09.q1",
+      "type": "qcm",
+      "question": "Écoute. Quand cette personne est-elle venue ?",
+      "ecoute": {
+        "cible": "Usiɣ-d iḍelli.",
+        "audio": "audio/kab/kab-t7356540.mp3"
+      },
+      "options": [
+        "Hier",
+        "Demain",
+        "Aujourd'hui"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab09.q2",
+      "type": "qcm",
+      "question": "Écoute. Quand doit-on venir ?",
+      "ecoute": {
+        "cible": "As-d azekka.",
+        "audio": "audio/kab/kab-t7262639.mp3"
+      },
+      "options": [
+        "Demain",
+        "Hier",
+        "Maintenant"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab09.q3",
+      "type": "qcm",
+      "question": "Écoute. Quel jour est-ce ?",
+      "ecoute": {
+        "cible": "D letnayen.",
+        "audio": "audio/kab/kab-t7080827.mp3"
+      },
+      "options": [
+        "Lundi",
+        "Mardi",
+        "Dimanche"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab09.q4",
+      "type": "qcm",
+      "question": "Écoute. Quel est ce salut ?",
+      "ecoute": {
+        "cible": "Sbeḥ lxiṛ!",
+        "audio": "audio/kab/kab-t8137518.mp3"
+      },
+      "options": [
+        "Bonjour le matin",
+        "Bonne nuit",
+        "Au revoir"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab09.q5",
+      "type": "qcm",
+      "question": "Comment dire « il est temps ! » ?",
+      "options": [
+        {
+          "cible": "D lweqt!"
+        },
+        {
+          "cible": "Iεedda lweqt."
+        },
+        {
+          "cible": "Ar azekka."
+        }
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab09.q6",
+      "type": "ordre",
+      "fr": "Je suis venu hier.",
+      "phrase": {
+        "cible": "Usiɣ-d iḍelli"
+      }
+    },
+    {
+      "id": "kab09.q7",
+      "type": "ordre",
+      "fr": "Viens demain.",
+      "phrase": {
+        "cible": "As-d azekka"
+      }
+    },
+    {
+      "id": "kab09.q8",
+      "type": "association",
+      "paires": [
+        {
+          "gauche": "Usiɣ-d iḍelli.",
+          "droite": "Je suis venu hier"
+        },
+        {
+          "gauche": "As-d azekka.",
+          "droite": "Viens demain"
+        },
+        {
+          "gauche": "Ṛuḥ tura.",
+          "droite": "Va maintenant"
+        },
+        {
+          "gauche": "Ar tameddit.",
+          "droite": "À ce soir"
+        }
+      ]
+    }
+  ],
+  "repetition": [
+    "kab.vocab.temps.0001",
+    "kab.vocab.temps.0002",
+    "kab.vocab.temps.0003",
+    "kab.vocab.temps.0007",
+    "kab.vocab.temps.0009",
+    "kab.vocab.temps.0013"
+  ],
+  "grammaire": [
+    {
+      "titre": "Iḍelli, ass-a, azekka, tura : hier, aujourd'hui, demain, maintenant",
+      "explication": "Ces quatre mots se placent à la fin de la phrase : « usiɣ-d iḍelli » (je suis venu hier), « as-d azekka » (viens demain), « bdu tura » (commence maintenant).",
+      "exemples": [
+        {
+          "cible": "Usiɣ-d iḍelli.",
+          "fr": "Je suis venu hier."
+        },
+        {
+          "cible": "As-d azekka.",
+          "fr": "Viens demain."
+        },
+        {
+          "cible": "Bdu tura!",
+          "fr": "Commence maintenant !"
+        },
+        {
+          "cible": "Usan-d ass-a?",
+          "fr": "Sont-ils venus aujourd'hui ?"
+        }
+      ]
+    },
+    {
+      "titre": "Ar ... : jusqu'à",
+      "explication": "« ar » = jusqu'à. Pour se quitter, on nomme le moment où l'on se reverra : « ar azekka » (jusqu'à demain), « ar tameddit » (jusqu'à ce soir).",
+      "exemples": [
+        {
+          "cible": "Ar azekka.",
+          "fr": "À demain."
+        },
+        {
+          "cible": "Ar tameddit.",
+          "fr": "À ce soir."
+        },
+        {
+          "cible": "Ar tufat.",
+          "fr": "À demain."
+        }
+      ]
+    },
+    {
+      "titre": "D ... : c'est",
+      "explication": "« d » devant un nom veut dire « c'est » : « d lweqt » = c'est le moment, « d letnayen » = c'est lundi.",
+      "exemples": [
+        {
+          "cible": "D lweqt!",
+          "fr": "Il est temps !"
+        },
+        {
+          "cible": "D letnayen.",
+          "fr": "C'est lundi."
+        },
+        {
+          "cible": "Letnayen d ass yuεren.",
+          "fr": "Le lundi est un jour difficile."
+        }
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "Vous organisez vos journées. Choisis la bonne réponse, sans aide.",
+    "etapes": [
+      {
+        "id": "kab09.m1",
+        "type": "qcm",
+        "question": "Tu dis que tu es venue hier.",
+        "options": [
+          {
+            "cible": "Usiɣ-d iḍelli."
+          },
+          {
+            "cible": "As-d azekka."
+          },
+          {
+            "cible": "Ṛuḥ tura."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab09.m2",
+        "type": "qcm",
+        "question": "Tu proposes à ton ami de venir demain.",
+        "options": [
+          {
+            "cible": "As-d azekka."
+          },
+          {
+            "cible": "Usiɣ-d iḍelli."
+          },
+          {
+            "cible": "Iεedda lweqt."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab09.m3",
+        "type": "qcm",
+        "question": "Tu dis qu'il est temps de partir.",
+        "options": [
+          {
+            "cible": "D lweqt!"
+          },
+          {
+            "cible": "Sbeḥ lxiṛ!"
+          },
+          {
+            "cible": "D letnayen."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab09.m4",
+        "type": "qcm",
+        "question": "Tu dis « à ce soir ».",
+        "options": [
+          {
+            "cible": "Ar tameddit."
+          },
+          {
+            "cible": "Ar azekka."
+          },
+          {
+            "cible": "Sbeḥ lxiṛ!"
+          }
+        ],
+        "reponse": 0
+      }
+    ]
+  }
+}

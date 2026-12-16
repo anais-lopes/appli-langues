@@ -1,0 +1,410 @@
+{
+  "type": "lecon",
+  "leconId": "kab.lecon.10",
+  "langue": "kab",
+  "numero": 10,
+  "titre": "Le travail et l'école",
+  "resume": "Parler du travail, de l'école et de la maison.",
+  "niveau": "A0",
+  "version": 1,
+  "emoji": "💼",
+  "situation": {
+    "contexte": "Mary est à la maison, elle est fatiguée du travail. Tom l'encourage.",
+    "objectif": "Savoir parler du travail et de l'école, dire que l'on est à la maison, que l'on est fatigué du travail et encourager quelqu'un."
+  },
+  "personnages": [
+    {
+      "id": "mary",
+      "nom": "Mary",
+      "emoji": "👩"
+    },
+    {
+      "id": "tom",
+      "nom": "Tom",
+      "emoji": "👨"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "d01",
+      "personnage": "mary",
+      "cible": "Aql-i deg uxxam.",
+      "fr": "Je suis à la maison.",
+      "audio": "audio/kab/kab-t7089399.mp3"
+    },
+    {
+      "id": "d02",
+      "personnage": "tom",
+      "cible": "Uɣal s axeddim.",
+      "fr": "Retourne au travail.",
+      "audio": "audio/kab/kab-t7753661.mp3"
+    },
+    {
+      "id": "d03",
+      "personnage": "mary",
+      "cible": "Ɛyiɣ si lxedma.",
+      "fr": "Je suis fatiguée du travail.",
+      "audio": "audio/kab/kab-t9543313.mp3"
+    },
+    {
+      "id": "d04",
+      "personnage": "tom",
+      "cible": "Kemmel axeddim.",
+      "fr": "Continue de travailler.",
+      "audio": "audio/kab/kab-t7187781.mp3"
+    },
+    {
+      "id": "d05",
+      "personnage": "mary",
+      "cible": "Kemmleɣ axeddim.",
+      "fr": "Je continue de travailler.",
+      "audio": "audio/kab/kab-t7428814.mp3"
+    },
+    {
+      "id": "d06",
+      "personnage": "tom",
+      "cible": "Yelha.",
+      "fr": "C'est bien.",
+      "audio": "audio/kab/kab-t7040530.mp3"
+    },
+    {
+      "id": "d07",
+      "personnage": "mary",
+      "cible": "Ar azekka.",
+      "fr": "À demain.",
+      "audio": "audio/kab/kab-t7367241.mp3"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "kab.vocab.travail.0001",
+      "cible": "Bɣiɣ axeddim.",
+      "fr": "je veux du travail",
+      "audio": "audio/kab/kab-t9446194.mp3",
+      "note": "« axeddim » = le travail."
+    },
+    {
+      "id": "kab.vocab.travail.0002",
+      "cible": "Af-d axeddim.",
+      "fr": "trouve du travail",
+      "audio": "audio/kab/kab-t7765782.mp3"
+    },
+    {
+      "id": "kab.vocab.travail.0003",
+      "cible": "D axeddim.",
+      "fr": "c'est du travail",
+      "audio": "audio/kab/kab-t7428675.mp3"
+    },
+    {
+      "id": "kab.vocab.travail.0004",
+      "cible": "Kemmel axeddim!",
+      "fr": "continue de travailler !",
+      "audio": "audio/kab/kab-t7187656.mp3"
+    },
+    {
+      "id": "kab.vocab.travail.0005",
+      "cible": "Kemmleɣ axeddim.",
+      "fr": "je continue de travailler",
+      "audio": "audio/kab/kab-t7428814.mp3"
+    },
+    {
+      "id": "kab.vocab.travail.0006",
+      "cible": "Uɣal s axeddim.",
+      "fr": "retourne au travail",
+      "audio": "audio/kab/kab-t7753661.mp3"
+    },
+    {
+      "id": "kab.vocab.travail.0007",
+      "cible": "Ɛyiɣ si lxedma.",
+      "fr": "je suis fatigué(e) du travail",
+      "audio": "audio/kab/kab-t9543313.mp3",
+      "note": "« si » = de, depuis."
+    },
+    {
+      "id": "kab.vocab.travail.0008",
+      "cible": "Aql-i deg uxxam.",
+      "fr": "je suis à la maison",
+      "audio": "audio/kab/kab-t7089399.mp3"
+    },
+    {
+      "id": "kab.vocab.travail.0009",
+      "cible": "Qqim deg uxxam.",
+      "fr": "reste à la maison",
+      "audio": "audio/kab/kab-t7294969.mp3"
+    },
+    {
+      "id": "kab.vocab.travail.0010",
+      "cible": "Qqel ɣer uxxam.",
+      "fr": "rentre à la maison",
+      "audio": "audio/kab/kab-t7217536.mp3"
+    },
+    {
+      "id": "kab.vocab.travail.0011",
+      "cible": "D aɣerbaz.",
+      "fr": "c'est l'école",
+      "audio": "audio/kab/kab-t7479749.mp3"
+    },
+    {
+      "id": "kab.vocab.travail.0012",
+      "cible": "Aɣerbaz-a nneɣ.",
+      "fr": "voici notre école",
+      "audio": "audio/kab/kab-t8661426.mp3"
+    },
+    {
+      "id": "kab.vocab.travail.0013",
+      "cible": "Ur ssineɣ isem-is.",
+      "fr": "je ne connais pas son nom",
+      "audio": "audio/kab/kab-t7455964.mp3"
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "kab10.q1",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Bɣiɣ axeddim.",
+        "audio": "audio/kab/kab-t9446194.mp3"
+      },
+      "options": [
+        "Elle veut du travail",
+        "Elle déteste le travail",
+        "Elle est à l'école"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab10.q2",
+      "type": "qcm",
+      "question": "Écoute. Où est cette personne ?",
+      "ecoute": {
+        "cible": "Aql-i deg uxxam.",
+        "audio": "audio/kab/kab-t7089399.mp3"
+      },
+      "options": [
+        "À la maison",
+        "Au travail",
+        "À l'école"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab10.q3",
+      "type": "qcm",
+      "question": "Écoute. Que te dit-on de faire ?",
+      "ecoute": {
+        "cible": "Uɣal s axeddim.",
+        "audio": "audio/kab/kab-t7753661.mp3"
+      },
+      "options": [
+        "Retourner au travail",
+        "Rentrer à la maison",
+        "Aller à l'école"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab10.q4",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Kemmleɣ axeddim.",
+        "audio": "audio/kab/kab-t7428814.mp3"
+      },
+      "options": [
+        "Elle continue de travailler",
+        "Elle arrête de travailler",
+        "Elle cherche du travail"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab10.q5",
+      "type": "qcm",
+      "question": "Comment dire « c'est l'école » ?",
+      "options": [
+        {
+          "cible": "D aɣerbaz."
+        },
+        {
+          "cible": "D axeddim."
+        },
+        {
+          "cible": "Aql-i deg uxxam."
+        }
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab10.q6",
+      "type": "ordre",
+      "fr": "Je veux du travail.",
+      "phrase": {
+        "cible": "Bɣiɣ axeddim"
+      }
+    },
+    {
+      "id": "kab10.q7",
+      "type": "ordre",
+      "fr": "Je suis à la maison.",
+      "phrase": {
+        "cible": "Aql-i deg uxxam"
+      }
+    },
+    {
+      "id": "kab10.q8",
+      "type": "association",
+      "paires": [
+        {
+          "gauche": "Bɣiɣ axeddim.",
+          "droite": "Je veux du travail"
+        },
+        {
+          "gauche": "Aql-i deg uxxam.",
+          "droite": "Je suis à la maison"
+        },
+        {
+          "gauche": "D aɣerbaz.",
+          "droite": "C'est l'école"
+        },
+        {
+          "gauche": "Ɛyiɣ si lxedma.",
+          "droite": "Je suis fatigué(e) du travail"
+        }
+      ]
+    }
+  ],
+  "repetition": [
+    "kab.vocab.travail.0001",
+    "kab.vocab.travail.0004",
+    "kab.vocab.travail.0005",
+    "kab.vocab.travail.0007",
+    "kab.vocab.travail.0008",
+    "kab.vocab.travail.0011"
+  ],
+  "grammaire": [
+    {
+      "titre": "Kemmel / kemmleɣ : l'ordre et « je »",
+      "explication": "Le même verbe change selon la personne : « kemmel axeddim ! » (continue de travailler, ordre) et « kemmleɣ axeddim » (je continue de travailler, avec « -eɣ » = je).",
+      "exemples": [
+        {
+          "cible": "Kemmel axeddim.",
+          "fr": "Continue de travailler."
+        },
+        {
+          "cible": "Kemmleɣ axeddim.",
+          "fr": "Je continue de travailler."
+        }
+      ]
+    },
+    {
+      "titre": "Deg, ɣer, s, si : dans, vers, avec, de",
+      "explication": "« deg » = dans, à (lieu où l'on est). « ɣer » = vers. « s » = vers, avec. « si » = de, depuis. Après ces mots, le nom change un peu (axxam → uxxam) : c'est normal, on s'y habitue peu à peu.",
+      "exemples": [
+        {
+          "cible": "Qqim deg uxxam.",
+          "fr": "Reste à la maison."
+        },
+        {
+          "cible": "Qqel ɣer uxxam.",
+          "fr": "Rentre à la maison."
+        },
+        {
+          "cible": "Uɣal s axeddim.",
+          "fr": "Retourne au travail."
+        },
+        {
+          "cible": "Ɛyiɣ si lxedma.",
+          "fr": "Je suis fatigué(e) du travail."
+        }
+      ]
+    },
+    {
+      "titre": "D aɣerbaz : c'est l'école",
+      "explication": "« d » devant un nom veut dire « c'est » : « d aɣerbaz » = c'est l'école, « d axeddim » = c'est du travail.",
+      "exemples": [
+        {
+          "cible": "D aɣerbaz.",
+          "fr": "C'est l'école."
+        },
+        {
+          "cible": "D axeddim.",
+          "fr": "C'est du travail."
+        }
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "On parle de travail et d'école. Choisis la bonne réponse, sans aide.",
+    "etapes": [
+      {
+        "id": "kab10.m1",
+        "type": "qcm",
+        "question": "Tu dis que tu veux du travail.",
+        "options": [
+          {
+            "cible": "Bɣiɣ axeddim."
+          },
+          {
+            "cible": "D axeddim."
+          },
+          {
+            "cible": "D aɣerbaz."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab10.m2",
+        "type": "qcm",
+        "question": "Tu dis que tu es à la maison.",
+        "options": [
+          {
+            "cible": "Aql-i deg uxxam."
+          },
+          {
+            "cible": "Qqel ɣer uxxam."
+          },
+          {
+            "cible": "Uɣal s axeddim."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab10.m3",
+        "type": "qcm",
+        "question": "Tu dis que tu continues de travailler.",
+        "options": [
+          {
+            "cible": "Kemmleɣ axeddim."
+          },
+          {
+            "cible": "Kemmel axeddim."
+          },
+          {
+            "cible": "Ɛyiɣ si lxedma."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab10.m4",
+        "type": "qcm",
+        "question": "Tu dis que tu es fatiguée du travail.",
+        "options": [
+          {
+            "cible": "Ɛyiɣ si lxedma."
+          },
+          {
+            "cible": "Ɛyiɣ."
+          },
+          {
+            "cible": "Bɣiɣ axeddim."
+          }
+        ],
+        "reponse": 0
+      }
+    ]
+  }
+}

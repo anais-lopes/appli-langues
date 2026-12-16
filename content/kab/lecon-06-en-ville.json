@@ -1,0 +1,432 @@
+{
+  "type": "lecon",
+  "leconId": "kab.lecon.06",
+  "langue": "kab",
+  "numero": 6,
+  "titre": "En ville",
+  "resume": "Demander son chemin et comprendre des indications.",
+  "niveau": "A0",
+  "version": 1,
+  "emoji": "🧭",
+  "situation": {
+    "contexte": "Mary est perdue en ville. Elle demande son chemin à Tom.",
+    "objectif": "Savoir s'excuser, dire que l'on est perdu, demander où se trouve quelque chose et comprendre « tout droit » et « traverse »."
+  },
+  "personnages": [
+    {
+      "id": "mary",
+      "nom": "Mary",
+      "emoji": "👩"
+    },
+    {
+      "id": "tom",
+      "nom": "Tom",
+      "emoji": "👨"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "d01",
+      "personnage": "mary",
+      "cible": "Ssuref-iyi.",
+      "fr": "Excusez-moi.",
+      "audio": "audio/kab/kab-t9606960.mp3"
+    },
+    {
+      "id": "d02",
+      "personnage": "tom",
+      "cible": "Dacu tebɣiḍ?",
+      "fr": "Que veux-tu ?",
+      "audio": "audio/kab/kab-t7099303.mp3"
+    },
+    {
+      "id": "d03",
+      "personnage": "mary",
+      "cible": "Anda lliɣ?",
+      "fr": "Où suis-je ?",
+      "audio": "audio/kab/kab-t7351028.mp3"
+    },
+    {
+      "id": "d04",
+      "personnage": "tom",
+      "cible": "Wali zdat-k.",
+      "fr": "Regarde devant toi.",
+      "audio": "audio/kab/kab-t7257115.mp3"
+    },
+    {
+      "id": "d05",
+      "personnage": "mary",
+      "cible": "Ur ssineɣ abrid.",
+      "fr": "Je ne connais pas le chemin.",
+      "audio": "audio/kab/kab-t11058741.mp3"
+    },
+    {
+      "id": "d06",
+      "personnage": "tom",
+      "cible": "Ddu ar zdat.",
+      "fr": "Va tout droit.",
+      "audio": "audio/kab/kab-t7081928.mp3"
+    },
+    {
+      "id": "d07",
+      "personnage": "tom",
+      "cible": "Zger abrid!",
+      "fr": "Traverse la route !",
+      "audio": "audio/kab/kab-t7013981.mp3"
+    },
+    {
+      "id": "d08",
+      "personnage": "mary",
+      "cible": "Tanemmirt annect!",
+      "fr": "Merci beaucoup !",
+      "audio": "audio/kab/kab-t7119658.mp3"
+    },
+    {
+      "id": "d09",
+      "personnage": "tom",
+      "cible": "Ulac aɣilif.",
+      "fr": "Pas de problème.",
+      "audio": "audio/kab/kab-t7193161.mp3"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "kab.vocab.ville.0001",
+      "cible": "Ssuref-iyi.",
+      "fr": "excusez-moi, pardon",
+      "audio": "audio/kab/kab-t9606960.mp3",
+      "note": "Littéralement « pardonne-moi »."
+    },
+    {
+      "id": "kab.vocab.ville.0002",
+      "cible": "Anda lliɣ?",
+      "fr": "où suis-je ?",
+      "audio": "audio/kab/kab-t7351028.mp3"
+    },
+    {
+      "id": "kab.vocab.ville.0003",
+      "cible": "Anda yella?",
+      "fr": "où est-il ? (masculin)",
+      "audio": "audio/kab/kab-t7355866.mp3"
+    },
+    {
+      "id": "kab.vocab.ville.0004",
+      "cible": "Anda iruḥ?",
+      "fr": "où est-il allé ?",
+      "audio": "audio/kab/kab-t7281200.mp3"
+    },
+    {
+      "id": "kab.vocab.ville.0005",
+      "cible": "Anda-k?",
+      "fr": "où es-tu ? (à un homme)",
+      "audio": "audio/kab/kab-t7193051.mp3"
+    },
+    {
+      "id": "kab.vocab.ville.0006",
+      "cible": "Anda-kem?",
+      "fr": "où es-tu ? (à une femme)",
+      "audio": "audio/kab/kab-t7193053.mp3"
+    },
+    {
+      "id": "kab.vocab.ville.0007",
+      "cible": "Wali zdat-k.",
+      "fr": "regarde devant toi (à un homme)",
+      "audio": "audio/kab/kab-t7257115.mp3"
+    },
+    {
+      "id": "kab.vocab.ville.0008",
+      "cible": "Ddu ar zdat.",
+      "fr": "va tout droit",
+      "audio": "audio/kab/kab-t7081928.mp3"
+    },
+    {
+      "id": "kab.vocab.ville.0009",
+      "cible": "Zger abrid!",
+      "fr": "traverse la route !",
+      "audio": "audio/kab/kab-t7013981.mp3"
+    },
+    {
+      "id": "kab.vocab.ville.0010",
+      "cible": "Mel abrid.",
+      "fr": "montre le chemin",
+      "audio": "audio/kab/kab-t8357440.mp3"
+    },
+    {
+      "id": "kab.vocab.ville.0011",
+      "cible": "Ur ssineɣ abrid.",
+      "fr": "je ne connais pas le chemin",
+      "audio": "audio/kab/kab-t11058741.mp3"
+    },
+    {
+      "id": "kab.vocab.ville.0012",
+      "cible": "Ṛuḥ tura.",
+      "fr": "va maintenant",
+      "audio": "audio/kab/kab-t7188281.mp3"
+    },
+    {
+      "id": "kab.vocab.ville.0013",
+      "cible": "Ad nruḥ?",
+      "fr": "on y va ?",
+      "audio": "audio/kab/kab-t11715259.mp3"
+    },
+    {
+      "id": "kab.vocab.ville.0014",
+      "cible": "Ad ruḥeɣ.",
+      "fr": "je vais y aller",
+      "audio": "audio/kab/kab-t6718333.mp3"
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "kab06.q1",
+      "type": "qcm",
+      "question": "Écoute. Que te dit-on de faire ?",
+      "ecoute": {
+        "cible": "Ddu ar zdat.",
+        "audio": "audio/kab/kab-t7081928.mp3"
+      },
+      "options": [
+        "Aller tout droit",
+        "Traverser la route",
+        "Regarder derrière toi"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab06.q2",
+      "type": "qcm",
+      "question": "Écoute. Que te dit-on de faire ?",
+      "ecoute": {
+        "cible": "Zger abrid!",
+        "audio": "audio/kab/kab-t7013981.mp3"
+      },
+      "options": [
+        "Traverser la route",
+        "Aller tout droit",
+        "T'arrêter"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab06.q3",
+      "type": "qcm",
+      "question": "Écoute. Que demande cette personne ?",
+      "ecoute": {
+        "cible": "Anda lliɣ?",
+        "audio": "audio/kab/kab-t7351028.mp3"
+      },
+      "options": [
+        "Où elle est",
+        "Où est le marché",
+        "Quelle heure il est"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab06.q4",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Ur ssineɣ abrid.",
+        "audio": "audio/kab/kab-t11058741.mp3"
+      },
+      "options": [
+        "Elle ne connaît pas le chemin",
+        "Elle connaît le chemin",
+        "Elle est fatiguée"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab06.q5",
+      "type": "qcm",
+      "question": "Comment dire « excusez-moi » ?",
+      "options": [
+        {
+          "cible": "Ssuref-iyi."
+        },
+        {
+          "cible": "Ulac aɣilif."
+        },
+        {
+          "cible": "Tanemmirt annect!"
+        }
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab06.q6",
+      "type": "ordre",
+      "fr": "Va tout droit.",
+      "phrase": {
+        "cible": "Ddu ar zdat"
+      }
+    },
+    {
+      "id": "kab06.q7",
+      "type": "ordre",
+      "fr": "Je ne connais pas le chemin.",
+      "phrase": {
+        "cible": "Ur ssineɣ abrid"
+      }
+    },
+    {
+      "id": "kab06.q8",
+      "type": "association",
+      "paires": [
+        {
+          "gauche": "Ssuref-iyi.",
+          "droite": "Excusez-moi"
+        },
+        {
+          "gauche": "Ddu ar zdat.",
+          "droite": "Va tout droit"
+        },
+        {
+          "gauche": "Zger abrid!",
+          "droite": "Traverse la route !"
+        },
+        {
+          "gauche": "Anda lliɣ?",
+          "droite": "Où suis-je ?"
+        }
+      ]
+    }
+  ],
+  "repetition": [
+    "kab.vocab.ville.0001",
+    "kab.vocab.ville.0002",
+    "kab.vocab.ville.0008",
+    "kab.vocab.ville.0009",
+    "kab.vocab.ville.0011"
+  ],
+  "grammaire": [
+    {
+      "titre": "Anda ... ? : où ?",
+      "explication": "« Anda » = où. Il est suivi de la personne : « anda-k ? » = où es-tu (à un homme), « anda-kem ? » = où es-tu (à une femme).",
+      "exemples": [
+        {
+          "cible": "Anda-k?",
+          "fr": "Où es-tu ? (à un homme)"
+        },
+        {
+          "cible": "Anda-kem?",
+          "fr": "Où es-tu ? (à une femme)"
+        },
+        {
+          "cible": "Anda yella?",
+          "fr": "Où est-il ?"
+        }
+      ]
+    },
+    {
+      "titre": "Les ordres : ddu, zger, wali",
+      "explication": "Pour donner un ordre, on utilise le verbe seul, sans pronom : « ddu » (va), « zger » (traverse), « wali » (regarde). À plusieurs personnes, la fin change : « ṛuḥ » → « ṛuḥet ».",
+      "exemples": [
+        {
+          "cible": "Ddu ar zdat.",
+          "fr": "Va tout droit."
+        },
+        {
+          "cible": "Zger abrid!",
+          "fr": "Traverse la route !"
+        },
+        {
+          "cible": "Ṛuḥ azekka.",
+          "fr": "Va demain."
+        },
+        {
+          "cible": "Ṛuḥet azekka.",
+          "fr": "Allez-y demain. (à plusieurs)"
+        }
+      ]
+    },
+    {
+      "titre": "-iyi : me",
+      "explication": "À la fin d'un mot, « -iyi » ou « -yi » veut dire « me, moi » : « ssuref-iyi » = pardonne-moi.",
+      "exemples": [
+        {
+          "cible": "Ssuref-iyi.",
+          "fr": "Excusez-moi."
+        },
+        {
+          "cible": "Yeǧǧa-yi.",
+          "fr": "Il m'a laissé(e)."
+        }
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "Tu es en ville. Choisis la bonne réponse, sans aide.",
+    "etapes": [
+      {
+        "id": "kab06.m1",
+        "type": "qcm",
+        "question": "Tu veux attirer l'attention de quelqu'un dans la rue.",
+        "options": [
+          {
+            "cible": "Ssuref-iyi."
+          },
+          {
+            "cible": "Ulac aɣilif."
+          },
+          {
+            "cible": "Ar tufat."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab06.m2",
+        "type": "qcm",
+        "question": "Tu es perdue. Tu le dis.",
+        "options": [
+          {
+            "cible": "Anda lliɣ?"
+          },
+          {
+            "cible": "Ddu ar zdat."
+          },
+          {
+            "cible": "Zger abrid!"
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab06.m3",
+        "type": "qcm",
+        "question": "On te dit d'avancer sans tourner.",
+        "options": [
+          {
+            "cible": "Ddu ar zdat."
+          },
+          {
+            "cible": "Zger abrid!"
+          },
+          {
+            "cible": "Ṛuḥ tura."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab06.m4",
+        "type": "qcm",
+        "question": "Tu dis que tu ne connais pas le chemin.",
+        "options": [
+          {
+            "cible": "Ur ssineɣ abrid."
+          },
+          {
+            "cible": "Anda lliɣ?"
+          },
+          {
+            "cible": "Ssuref-iyi."
+          }
+        ],
+        "reponse": 0
+      }
+    ]
+  }
+}

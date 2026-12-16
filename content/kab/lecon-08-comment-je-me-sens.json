@@ -1,0 +1,411 @@
+{
+  "type": "lecon",
+  "leconId": "kab.lecon.08",
+  "langue": "kab",
+  "numero": 8,
+  "titre": "Comment je me sens",
+  "resume": "Dire que l'on est fatigué, avoir besoin de quelque chose, dormir.",
+  "niveau": "A0",
+  "version": 1,
+  "emoji": "😮‍💨",
+  "situation": {
+    "contexte": "Mary est très fatiguée. Tom s'occupe d'elle.",
+    "objectif": "Savoir dire que l'on est fatigué, dire que l'on a besoin d'eau et répondre « je ne peux pas »."
+  },
+  "personnages": [
+    {
+      "id": "mary",
+      "nom": "Mary",
+      "emoji": "👩"
+    },
+    {
+      "id": "tom",
+      "nom": "Tom",
+      "emoji": "👨"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "d01",
+      "personnage": "tom",
+      "cible": "Amek telliḍ?",
+      "fr": "Comment vas-tu ?",
+      "audio": "audio/kab/kab-t7418722.mp3"
+    },
+    {
+      "id": "d02",
+      "personnage": "mary",
+      "cible": "Ɛyiɣ mliḥ.",
+      "fr": "Je suis très fatiguée.",
+      "audio": "audio/kab/kab-t7080038.mp3"
+    },
+    {
+      "id": "d03",
+      "personnage": "tom",
+      "cible": "Qqim da.",
+      "fr": "Assieds-toi ici.",
+      "audio": "audio/kab/kab-t7187563.mp3"
+    },
+    {
+      "id": "d04",
+      "personnage": "mary",
+      "cible": "Tanemmirt annect!",
+      "fr": "Merci beaucoup !",
+      "audio": "audio/kab/kab-t7119658.mp3"
+    },
+    {
+      "id": "d05",
+      "personnage": "tom",
+      "cible": "Tebɣiḍ kra?",
+      "fr": "Tu veux quelque chose ?",
+      "audio": "audio/kab/kab-t7322074.mp3"
+    },
+    {
+      "id": "d06",
+      "personnage": "mary",
+      "cible": "Ḥwaǧeɣ aman.",
+      "fr": "J'ai besoin d'eau.",
+      "audio": "audio/kab/kab-t9466644.mp3"
+    },
+    {
+      "id": "d07",
+      "personnage": "tom",
+      "cible": "D aman.",
+      "fr": "Voilà de l'eau.",
+      "audio": "audio/kab/kab-t10761801.mp3"
+    },
+    {
+      "id": "d08",
+      "personnage": "tom",
+      "cible": "Ṭṭes kan.",
+      "fr": "Dors simplement.",
+      "audio": "audio/kab/kab-t11202288.mp3"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "kab.vocab.etat.0001",
+      "cible": "Ɛyiɣ.",
+      "fr": "je suis fatigué(e)",
+      "audio": "audio/kab/kab-t7292492.mp3"
+    },
+    {
+      "id": "kab.vocab.etat.0002",
+      "cible": "Ɛyiɣ mliḥ.",
+      "fr": "je suis très fatigué(e)",
+      "audio": "audio/kab/kab-t7080038.mp3"
+    },
+    {
+      "id": "kab.vocab.etat.0003",
+      "cible": "Dayen, ɛyiɣ.",
+      "fr": "ça suffit, je suis fatigué(e)",
+      "audio": "audio/kab/kab-t11406580.mp3",
+      "note": "« dayen » = ça suffit, c'est fini."
+    },
+    {
+      "id": "kab.vocab.etat.0004",
+      "cible": "Tom yeɛya.",
+      "fr": "Tom est fatigué",
+      "audio": "audio/kab/kab-t9079818.mp3",
+      "note": "La forme change pour « il » : yeɛya."
+    },
+    {
+      "id": "kab.vocab.etat.0005",
+      "cible": "Zeɛfeɣ aṭas.",
+      "fr": "je suis très en colère",
+      "audio": "audio/kab/kab-t7234702.mp3"
+    },
+    {
+      "id": "kab.vocab.etat.0006",
+      "cible": "Ḥwaǧeɣ aman.",
+      "fr": "j'ai besoin d'eau",
+      "audio": "audio/kab/kab-t9466644.mp3",
+      "note": "« ḥwaǧeɣ » = j'ai besoin de."
+    },
+    {
+      "id": "kab.vocab.etat.0007",
+      "cible": "Ur zmireɣ.",
+      "fr": "je ne peux pas",
+      "audio": "audio/kab/kab-t7141778.mp3"
+    },
+    {
+      "id": "kab.vocab.etat.0008",
+      "cible": "Ṭṭes.",
+      "fr": "dors",
+      "audio": "audio/kab/kab-t8693553.mp3"
+    },
+    {
+      "id": "kab.vocab.etat.0009",
+      "cible": "Teṭṭes.",
+      "fr": "elle dort",
+      "audio": "audio/kab/kab-t7419620.mp3"
+    },
+    {
+      "id": "kab.vocab.etat.0010",
+      "cible": "Yeṭṭes?",
+      "fr": "il dort ?",
+      "audio": "audio/kab/kab-t7081806.mp3"
+    },
+    {
+      "id": "kab.vocab.etat.0011",
+      "cible": "Ččiɣ yakan.",
+      "fr": "j'ai déjà mangé",
+      "audio": "audio/kab/kab-t8611423.mp3",
+      "note": "« yakan » = déjà."
+    },
+    {
+      "id": "kab.vocab.etat.0012",
+      "cible": "Ur εad ččiɣ.",
+      "fr": "je n'ai pas encore mangé",
+      "audio": "audio/kab/kab-t8204799.mp3",
+      "note": "« ur εad » = pas encore."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "kab08.q1",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Ɛyiɣ mliḥ.",
+        "audio": "audio/kab/kab-t7080038.mp3"
+      },
+      "options": [
+        "Elle est très fatiguée",
+        "Elle a faim",
+        "Elle est en colère"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab08.q2",
+      "type": "qcm",
+      "question": "Écoute. De quoi a-t-elle besoin ?",
+      "ecoute": {
+        "cible": "Ḥwaǧeɣ aman.",
+        "audio": "audio/kab/kab-t9466644.mp3"
+      },
+      "options": [
+        "D'eau",
+        "De pain",
+        "De café"
+      ],
+      "reponse": 0,
+      "explication": "« aman » = l'eau."
+    },
+    {
+      "id": "kab08.q3",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Ur zmireɣ.",
+        "audio": "audio/kab/kab-t7141778.mp3"
+      },
+      "options": [
+        "Elle ne peut pas",
+        "Elle ne veut pas",
+        "Elle ne sait pas"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab08.q4",
+      "type": "qcm",
+      "question": "Écoute. Qui dort ?",
+      "ecoute": {
+        "cible": "Teṭṭes.",
+        "audio": "audio/kab/kab-t7419620.mp3"
+      },
+      "options": [
+        "Elle",
+        "Moi",
+        "Toi"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab08.q5",
+      "type": "qcm",
+      "question": "Comment dire « j'ai déjà mangé » ?",
+      "options": [
+        {
+          "cible": "Ččiɣ yakan."
+        },
+        {
+          "cible": "Ur εad ččiɣ."
+        },
+        {
+          "cible": "Ɛyiɣ."
+        }
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab08.q6",
+      "type": "ordre",
+      "fr": "Je suis fatiguée.",
+      "phrase": {
+        "cible": "Ɛyiɣ mliḥ"
+      }
+    },
+    {
+      "id": "kab08.q7",
+      "type": "ordre",
+      "fr": "Je n'ai pas encore mangé.",
+      "phrase": {
+        "cible": "Ur εad ččiɣ"
+      }
+    },
+    {
+      "id": "kab08.q8",
+      "type": "association",
+      "paires": [
+        {
+          "gauche": "Ɛyiɣ.",
+          "droite": "Je suis fatigué(e)"
+        },
+        {
+          "gauche": "Ur zmireɣ.",
+          "droite": "Je ne peux pas"
+        },
+        {
+          "gauche": "Ččiɣ yakan.",
+          "droite": "J'ai déjà mangé"
+        },
+        {
+          "gauche": "Ur εad ččiɣ.",
+          "droite": "Je n'ai pas encore mangé"
+        }
+      ]
+    }
+  ],
+  "repetition": [
+    "kab.vocab.etat.0001",
+    "kab.vocab.etat.0002",
+    "kab.vocab.etat.0006",
+    "kab.vocab.etat.0007",
+    "kab.vocab.etat.0011",
+    "kab.vocab.etat.0012"
+  ],
+  "grammaire": [
+    {
+      "titre": "Dire un état avec un verbe : ɛyiɣ",
+      "explication": "Pour dire qu'on est fatigué, le kabyle utilise un verbe : « ɛyiɣ » = je suis fatigué(e). Avec « il », la forme change : « yeɛya ».",
+      "exemples": [
+        {
+          "cible": "Ɛyiɣ.",
+          "fr": "Je suis fatigué(e)."
+        },
+        {
+          "cible": "Ɛyiɣ mliḥ.",
+          "fr": "Je suis très fatigué(e)."
+        },
+        {
+          "cible": "Tom yeɛya.",
+          "fr": "Tom est fatigué."
+        }
+      ]
+    },
+    {
+      "titre": "Yakan, ur εad : déjà, pas encore",
+      "explication": "« yakan » = déjà, « ur εad » = pas encore.",
+      "exemples": [
+        {
+          "cible": "Ččiɣ yakan.",
+          "fr": "J'ai déjà mangé."
+        },
+        {
+          "cible": "Ur εad ččiɣ.",
+          "fr": "Je n'ai pas encore mangé."
+        }
+      ]
+    },
+    {
+      "titre": "Ḥwaǧeɣ : j'ai besoin de",
+      "explication": "« ḥwaǧeɣ » (« -eɣ » = je) est suivi directement du nom : « ḥwaǧeɣ aman » = j'ai besoin d'eau.",
+      "exemples": [
+        {
+          "cible": "Ḥwaǧeɣ aman.",
+          "fr": "J'ai besoin d'eau."
+        },
+        {
+          "cible": "Ur zmireɣ.",
+          "fr": "Je ne peux pas."
+        }
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "Tu parles de ton état. Choisis la bonne réponse, sans aide.",
+    "etapes": [
+      {
+        "id": "kab08.m1",
+        "type": "qcm",
+        "question": "Tu es très fatiguée. Tu le dis.",
+        "options": [
+          {
+            "cible": "Ɛyiɣ mliḥ."
+          },
+          {
+            "cible": "Ur εad ččiɣ."
+          },
+          {
+            "cible": "Ur zmireɣ."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab08.m2",
+        "type": "qcm",
+        "question": "Tu as soif. Que dis-tu ?",
+        "options": [
+          {
+            "cible": "Ḥwaǧeɣ aman."
+          },
+          {
+            "cible": "Ččiɣ yakan."
+          },
+          {
+            "cible": "Teṭṭes."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab08.m3",
+        "type": "qcm",
+        "question": "On te propose de venir, mais tu ne peux pas.",
+        "options": [
+          {
+            "cible": "Ur zmireɣ."
+          },
+          {
+            "cible": "Ɛyiɣ."
+          },
+          {
+            "cible": "Ččiɣ yakan."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab08.m4",
+        "type": "qcm",
+        "question": "Tu n'as pas encore mangé.",
+        "options": [
+          {
+            "cible": "Ur εad ččiɣ."
+          },
+          {
+            "cible": "Ččiɣ yakan."
+          },
+          {
+            "cible": "Ḥwaǧeɣ aman."
+          }
+        ],
+        "reponse": 0
+      }
+    ]
+  }
+}
