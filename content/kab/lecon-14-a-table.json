@@ -1,0 +1,434 @@
+{
+  "type": "lecon",
+  "leconId": "kab.lecon.14",
+  "langue": "kab",
+  "numero": 14,
+  "titre": "À table",
+  "resume": "Boire, manger, complimenter le repas.",
+  "niveau": "A0",
+  "version": 1,
+  "emoji": "🍽️",
+  "situation": {
+    "contexte": "Tom invite Mary à dîner. Elle n'a pas encore mangé.",
+    "objectif": "Savoir proposer à boire, dire que l'on a déjà mangé ou pas, et complimenter le couscous."
+  },
+  "personnages": [
+    {
+      "id": "mary",
+      "nom": "Mary",
+      "emoji": "👩"
+    },
+    {
+      "id": "tom",
+      "nom": "Tom",
+      "emoji": "👨"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "d01",
+      "personnage": "tom",
+      "cible": "Sew kra yid-i.",
+      "fr": "Bois quelque chose avec moi.",
+      "audio": "audio/kab/kab-t8036822.mp3"
+    },
+    {
+      "id": "d02",
+      "personnage": "mary",
+      "cible": "Ala, tanemmirt.",
+      "fr": "Non, merci.",
+      "audio": "audio/kab/kab-t7193261.mp3"
+    },
+    {
+      "id": "d03",
+      "personnage": "mary",
+      "cible": "Mazal ur ččiɣ.",
+      "fr": "Je n'ai pas encore mangé.",
+      "audio": "audio/kab/kab-t8204800.mp3"
+    },
+    {
+      "id": "d04",
+      "personnage": "tom",
+      "cible": "Yewjed yimensi.",
+      "fr": "Le dîner est prêt.",
+      "audio": "audio/kab/kab-t7080756.mp3"
+    },
+    {
+      "id": "d05",
+      "personnage": "mary",
+      "cible": "Bnin seksu-inek.",
+      "fr": "Ton couscous est délicieux.",
+      "audio": "audio/kab/kab-t7487344.mp3"
+    },
+    {
+      "id": "d06",
+      "personnage": "tom",
+      "cible": "Tanemmirt annect!",
+      "fr": "Merci beaucoup !",
+      "audio": "audio/kab/kab-t7119658.mp3"
+    },
+    {
+      "id": "d07",
+      "personnage": "mary",
+      "cible": "Ulac aɣilif.",
+      "fr": "Pas de problème.",
+      "audio": "audio/kab/kab-t7193161.mp3"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "kab.vocab.repas.0001",
+      "cible": "Sew kra yid-i.",
+      "fr": "bois quelque chose avec moi",
+      "audio": "audio/kab/kab-t8036822.mp3",
+      "note": "« kra » = quelque chose ; « yid-i » = avec moi."
+    },
+    {
+      "id": "kab.vocab.repas.0002",
+      "cible": "Sew kra!",
+      "fr": "bois quelque chose !",
+      "audio": "audio/kab/kab-t8435438.mp3"
+    },
+    {
+      "id": "kab.vocab.repas.0003",
+      "cible": "Sew lqahwa.",
+      "fr": "bois le café",
+      "audio": "audio/kab/kab-t8485152.mp3"
+    },
+    {
+      "id": "kab.vocab.repas.0004",
+      "cible": "Tess aṭas aman.",
+      "fr": "il boit beaucoup d'eau",
+      "audio": "audio/kab/kab-t7263549.mp3"
+    },
+    {
+      "id": "kab.vocab.repas.0005",
+      "cible": "Tetteɣ aksum.",
+      "fr": "je mange de la viande",
+      "audio": "audio/kab/kab-t7096154.mp3"
+    },
+    {
+      "id": "kab.vocab.repas.0006",
+      "cible": "Ttetteɣ da.",
+      "fr": "je mange ici",
+      "audio": "audio/kab/kab-t10341815.mp3"
+    },
+    {
+      "id": "kab.vocab.repas.0007",
+      "cible": "Tetteɣ s ufus.",
+      "fr": "je mange avec la main",
+      "audio": "audio/kab/kab-t9750906.mp3"
+    },
+    {
+      "id": "kab.vocab.repas.0008",
+      "cible": "Ččiɣ akavyaṛ.",
+      "fr": "j'ai mangé du caviar",
+      "audio": "audio/kab/kab-t9679719.mp3"
+    },
+    {
+      "id": "kab.vocab.repas.0009",
+      "cible": "Mazal ur ččiɣ.",
+      "fr": "je n'ai pas encore mangé",
+      "audio": "audio/kab/kab-t8204800.mp3"
+    },
+    {
+      "id": "kab.vocab.repas.0010",
+      "cible": "Dayen, ččiɣ.",
+      "fr": "ça y est, j'ai mangé",
+      "audio": "audio/kab/kab-t9397721.mp3"
+    },
+    {
+      "id": "kab.vocab.repas.0011",
+      "cible": "Tom yečča kra.",
+      "fr": "Tom a mangé quelque chose",
+      "audio": "audio/kab/kab-t7232979.mp3"
+    },
+    {
+      "id": "kab.vocab.repas.0012",
+      "cible": "Yečča Tom?",
+      "fr": "Tom a-t-il mangé ?",
+      "audio": "audio/kab/kab-t7533625.mp3"
+    },
+    {
+      "id": "kab.vocab.repas.0013",
+      "cible": "Bnin seksu-inek.",
+      "fr": "ton couscous est délicieux (à un homme)",
+      "audio": "audio/kab/kab-t7487344.mp3",
+      "note": "« seksu » = le couscous."
+    },
+    {
+      "id": "kab.vocab.repas.0014",
+      "cible": "Bnin seksu-inem.",
+      "fr": "ton couscous est délicieux (à une femme)",
+      "audio": "audio/kab/kab-t7487345.mp3"
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "kab14.q1",
+      "type": "qcm",
+      "question": "Écoute. Que te propose-t-on ?",
+      "ecoute": {
+        "cible": "Sew kra yid-i.",
+        "audio": "audio/kab/kab-t8036822.mp3"
+      },
+      "options": [
+        "De boire quelque chose",
+        "De manger du pain",
+        "De partir"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab14.q2",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Mazal ur ččiɣ.",
+        "audio": "audio/kab/kab-t8204800.mp3"
+      },
+      "options": [
+        "Elle n'a pas encore mangé",
+        "Elle a déjà mangé",
+        "Elle a faim"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab14.q3",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Tetteɣ aksum.",
+        "audio": "audio/kab/kab-t7096154.mp3"
+      },
+      "options": [
+        "Elle mange de la viande",
+        "Elle veut de la viande",
+        "Elle déteste la viande"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab14.q4",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Bnin seksu-inem.",
+        "audio": "audio/kab/kab-t7487345.mp3"
+      },
+      "options": [
+        "Le couscous est délicieux",
+        "Le couscous est chaud",
+        "Le couscous est prêt"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab14.q5",
+      "type": "qcm",
+      "question": "Comment dire « ça y est, j'ai mangé » ?",
+      "options": [
+        {
+          "cible": "Dayen, ččiɣ."
+        },
+        {
+          "cible": "Mazal ur ččiɣ."
+        },
+        {
+          "cible": "Tetteɣ aksum."
+        }
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab14.q6",
+      "type": "ordre",
+      "fr": "Bois le café.",
+      "phrase": {
+        "cible": "Sew lqahwa"
+      }
+    },
+    {
+      "id": "kab14.q7",
+      "type": "ordre",
+      "fr": "Je mange de la viande.",
+      "phrase": {
+        "cible": "Tetteɣ aksum"
+      }
+    },
+    {
+      "id": "kab14.q8",
+      "type": "association",
+      "paires": [
+        {
+          "gauche": "Sew kra yid-i.",
+          "droite": "Bois quelque chose avec moi"
+        },
+        {
+          "gauche": "Mazal ur ččiɣ.",
+          "droite": "Je n'ai pas encore mangé"
+        },
+        {
+          "gauche": "Dayen, ččiɣ.",
+          "droite": "Ça y est, j'ai mangé"
+        },
+        {
+          "gauche": "Bnin seksu-inek.",
+          "droite": "Ton couscous est délicieux"
+        }
+      ]
+    }
+  ],
+  "repetition": [
+    "kab.vocab.repas.0001",
+    "kab.vocab.repas.0003",
+    "kab.vocab.repas.0005",
+    "kab.vocab.repas.0009",
+    "kab.vocab.repas.0010",
+    "kab.vocab.repas.0013"
+  ],
+  "grammaire": [
+    {
+      "titre": "Sew, swem, swemt : bois, buvez",
+      "explication": "L'ordre varie avec le nombre de personnes : « sew » (à une personne), « swem » (à plusieurs hommes), « swemt » (à plusieurs femmes).",
+      "exemples": [
+        {
+          "cible": "Sew lqahwa.",
+          "fr": "Bois le café."
+        },
+        {
+          "cible": "Swem lqahwa.",
+          "fr": "Buvez le café. (hommes)"
+        },
+        {
+          "cible": "Swemt lqahwa.",
+          "fr": "Buvez le café. (femmes)"
+        }
+      ]
+    },
+    {
+      "titre": "Ččiɣ et tetteɣ : j'ai mangé, je mange",
+      "explication": "« ččiɣ » raconte une action faite (j'ai mangé). « tetteɣ » ou « ttetteɣ » dit ce que l'on mange d'habitude (je mange). Dans les deux cas « -ɣ » = je.",
+      "exemples": [
+        {
+          "cible": "Dayen, ččiɣ.",
+          "fr": "Ça y est, j'ai mangé."
+        },
+        {
+          "cible": "Tetteɣ aksum.",
+          "fr": "Je mange de la viande."
+        },
+        {
+          "cible": "Ttetteɣ da.",
+          "fr": "Je mange ici."
+        }
+      ]
+    },
+    {
+      "titre": "-inek, -inem : ton, ta (à toi)",
+      "explication": "Accolé au nom, « -inek » veut dire « ton » (à un homme) et « -inem » « ton » (à une femme) : « seksu-inek » = ton couscous.",
+      "exemples": [
+        {
+          "cible": "Bnin seksu-inek.",
+          "fr": "Ton couscous est délicieux. (homme)"
+        },
+        {
+          "cible": "Bnin seksu-inem.",
+          "fr": "Ton couscous est délicieux. (femme)"
+        },
+        {
+          "cible": "Aqjun-a inek.",
+          "fr": "Ce chien est à toi. (homme)"
+        }
+      ]
+    },
+    {
+      "titre": "Kra : quelque chose",
+      "explication": "« kra » veut dire « quelque chose » : « sew kra » = bois quelque chose, « yečča kra » = il a mangé quelque chose.",
+      "exemples": [
+        {
+          "cible": "Sew kra!",
+          "fr": "Bois quelque chose !"
+        },
+        {
+          "cible": "Tom yečča kra.",
+          "fr": "Tom a mangé quelque chose."
+        }
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "Tu es invitée à dîner. Choisis la bonne réponse, sans aide.",
+    "etapes": [
+      {
+        "id": "kab14.m1",
+        "type": "qcm",
+        "question": "On te propose à boire. Tu acceptes un café.",
+        "options": [
+          {
+            "cible": "Sew lqahwa."
+          },
+          {
+            "cible": "Tetteɣ aksum."
+          },
+          {
+            "cible": "Mazal ur ččiɣ."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab14.m2",
+        "type": "qcm",
+        "question": "Tu n'as pas encore mangé.",
+        "options": [
+          {
+            "cible": "Mazal ur ččiɣ."
+          },
+          {
+            "cible": "Dayen, ččiɣ."
+          },
+          {
+            "cible": "Tetteɣ aksum."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab14.m3",
+        "type": "qcm",
+        "question": "Tu as fini de manger.",
+        "options": [
+          {
+            "cible": "Dayen, ččiɣ."
+          },
+          {
+            "cible": "Mazal ur ččiɣ."
+          },
+          {
+            "cible": "Ttetteɣ da."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab14.m4",
+        "type": "qcm",
+        "question": "Tu complimentes le couscous d'un ami.",
+        "options": [
+          {
+            "cible": "Bnin seksu-inek."
+          },
+          {
+            "cible": "Bnin seksu-inem."
+          },
+          {
+            "cible": "Yewjed yimensi."
+          }
+        ],
+        "reponse": 0
+      }
+    ]
+  }
+}

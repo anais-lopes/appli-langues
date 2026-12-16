@@ -1,0 +1,429 @@
+{
+  "type": "lecon",
+  "leconId": "kab.lecon.15",
+  "langue": "kab",
+  "numero": 15,
+  "titre": "Au téléphone",
+  "resume": "Messages, appels, lettres : donner et recevoir une information.",
+  "niveau": "A0",
+  "version": 1,
+  "emoji": "📱",
+  "situation": {
+    "contexte": "Tom transmet un message à Mary et lui rappelle de ne pas oublier son téléphone.",
+    "objectif": "Savoir dire « ce message est pour toi », « j'ai compris », demander d'appeler quelqu'un et dire « n'oublie pas ton téléphone »."
+  },
+  "personnages": [
+    {
+      "id": "mary",
+      "nom": "Mary",
+      "emoji": "👩"
+    },
+    {
+      "id": "tom",
+      "nom": "Tom",
+      "emoji": "👨"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "d01",
+      "personnage": "tom",
+      "cible": "Izen-a i kemm.",
+      "fr": "Ce message est pour toi.",
+      "audio": "audio/kab/kab-t9541829.mp3"
+    },
+    {
+      "id": "d02",
+      "personnage": "mary",
+      "cible": "Fehmeɣ izen.",
+      "fr": "J'ai compris le message.",
+      "audio": "audio/kab/kab-t9174320.mp3"
+    },
+    {
+      "id": "d03",
+      "personnage": "tom",
+      "cible": "Sawel-as di leɛnaya-m.",
+      "fr": "Appelle-le, s'il te plaît.",
+      "audio": "audio/kab/kab-t7342401.mp3"
+    },
+    {
+      "id": "d04",
+      "personnage": "mary",
+      "cible": "Ssawleɣ deg tilifun.",
+      "fr": "Je téléphone.",
+      "audio": "audio/kab/kab-t7411844.mp3"
+    },
+    {
+      "id": "d05",
+      "personnage": "tom",
+      "cible": "Ur ttettu ara tilifun-m.",
+      "fr": "N'oublie pas ton téléphone.",
+      "audio": "audio/kab/kab-t7344817.mp3"
+    },
+    {
+      "id": "d06",
+      "personnage": "mary",
+      "cible": "Tanemmirt annect!",
+      "fr": "Merci beaucoup !",
+      "audio": "audio/kab/kab-t7119658.mp3"
+    },
+    {
+      "id": "d07",
+      "personnage": "tom",
+      "cible": "Ulac aɣilif.",
+      "fr": "Pas de problème.",
+      "audio": "audio/kab/kab-t7193161.mp3"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "kab.vocab.tilifun.0001",
+      "cible": "Izen-a i kečč.",
+      "fr": "ce message est pour toi (à un homme)",
+      "audio": "audio/kab/kab-t9541828.mp3",
+      "note": "« izen » = le message."
+    },
+    {
+      "id": "kab.vocab.tilifun.0002",
+      "cible": "Izen-a i kemm.",
+      "fr": "ce message est pour toi (à une femme)",
+      "audio": "audio/kab/kab-t9541829.mp3"
+    },
+    {
+      "id": "kab.vocab.tilifun.0003",
+      "cible": "Sεiɣ izen.",
+      "fr": "j'ai un message",
+      "audio": "audio/kab/kab-t8801528.mp3"
+    },
+    {
+      "id": "kab.vocab.tilifun.0004",
+      "cible": "Fehmeɣ izen.",
+      "fr": "j'ai compris le message",
+      "audio": "audio/kab/kab-t9174320.mp3"
+    },
+    {
+      "id": "kab.vocab.tilifun.0005",
+      "cible": "Eǧǧ izen !",
+      "fr": "laisse un message !",
+      "audio": "audio/kab/kab-t8211352.mp3"
+    },
+    {
+      "id": "kab.vocab.tilifun.0006",
+      "cible": "Eǧǧ-d izen !",
+      "fr": "laisse-moi un message !",
+      "audio": "audio/kab/kab-t8211353.mp3"
+    },
+    {
+      "id": "kab.vocab.tilifun.0007",
+      "cible": "Sawel-as di leɛnaya-k.",
+      "fr": "appelle-le, s'il te plaît (à un homme)",
+      "audio": "audio/kab/kab-t7342400.mp3",
+      "note": "« di leɛnaya-k » = s'il te plaît (litt. par ta bonté)."
+    },
+    {
+      "id": "kab.vocab.tilifun.0008",
+      "cible": "Ssawleɣ deg tilifun.",
+      "fr": "je téléphone",
+      "audio": "audio/kab/kab-t7411844.mp3",
+      "note": "« tilifun » = le téléphone."
+    },
+    {
+      "id": "kab.vocab.tilifun.0009",
+      "cible": "Tessawel-as s tilifun.",
+      "fr": "elle l'appelle au téléphone",
+      "audio": "audio/kab/kab-t7035685.mp3"
+    },
+    {
+      "id": "kab.vocab.tilifun.0010",
+      "cible": "Ur ttettu ara tilifun-k.",
+      "fr": "n'oublie pas ton téléphone (à un homme)",
+      "audio": "audio/kab/kab-t7344818.mp3"
+    },
+    {
+      "id": "kab.vocab.tilifun.0011",
+      "cible": "Ur ttettu ara tilifun-m.",
+      "fr": "n'oublie pas ton téléphone (à une femme)",
+      "audio": "audio/kab/kab-t7344817.mp3"
+    },
+    {
+      "id": "kab.vocab.tilifun.0012",
+      "cible": "Qqareɣ tabrat.",
+      "fr": "je lis une lettre",
+      "audio": "audio/kab/kab-t8022542.mp3",
+      "note": "« tabrat » = la lettre."
+    },
+    {
+      "id": "kab.vocab.tilifun.0013",
+      "cible": "Yura tabrat.",
+      "fr": "il a écrit une lettre",
+      "audio": "audio/kab/kab-t9941304.mp3"
+    },
+    {
+      "id": "kab.vocab.tilifun.0014",
+      "cible": "Ur ɣriɣ ara izen-nni.",
+      "fr": "je n'ai pas lu ce message",
+      "audio": "audio/kab/kab-t10067167.mp3"
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "kab15.q1",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Sεiɣ izen.",
+        "audio": "audio/kab/kab-t8801528.mp3"
+      },
+      "options": [
+        "Elle a un message",
+        "Elle a un appel",
+        "Elle a une lettre"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab15.q2",
+      "type": "qcm",
+      "question": "Écoute. Que te dit-on de faire ?",
+      "ecoute": {
+        "cible": "Ur ttettu ara tilifun-k.",
+        "audio": "audio/kab/kab-t7344818.mp3"
+      },
+      "options": [
+        "De ne pas oublier ton téléphone",
+        "D'appeler quelqu'un",
+        "De lire un message"
+      ],
+      "reponse": 0,
+      "explication": "« ur ... ara » = ne ... pas."
+    },
+    {
+      "id": "kab15.q3",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Qqareɣ tabrat.",
+        "audio": "audio/kab/kab-t8022542.mp3"
+      },
+      "options": [
+        "Elle lit une lettre",
+        "Elle écrit une lettre",
+        "Elle reçoit une lettre"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab15.q4",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Ur ɣriɣ ara izen-nni.",
+        "audio": "audio/kab/kab-t10067167.mp3"
+      },
+      "options": [
+        "Elle n'a pas lu le message",
+        "Elle a lu le message",
+        "Elle a compris le message"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab15.q5",
+      "type": "qcm",
+      "question": "Comment dire « j'ai compris le message » ?",
+      "options": [
+        {
+          "cible": "Fehmeɣ izen."
+        },
+        {
+          "cible": "Sεiɣ izen."
+        },
+        {
+          "cible": "Eǧǧ izen !"
+        }
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab15.q6",
+      "type": "ordre",
+      "fr": "J'ai un message.",
+      "phrase": {
+        "cible": "Sɛiɣ izen"
+      }
+    },
+    {
+      "id": "kab15.q7",
+      "type": "ordre",
+      "fr": "Je lis une lettre.",
+      "phrase": {
+        "cible": "Qqareɣ tabrat"
+      }
+    },
+    {
+      "id": "kab15.q8",
+      "type": "association",
+      "paires": [
+        {
+          "gauche": "Sεiɣ izen.",
+          "droite": "J'ai un message"
+        },
+        {
+          "gauche": "Fehmeɣ izen.",
+          "droite": "J'ai compris le message"
+        },
+        {
+          "gauche": "Qqareɣ tabrat.",
+          "droite": "Je lis une lettre"
+        },
+        {
+          "gauche": "Ssawleɣ deg tilifun.",
+          "droite": "Je téléphone"
+        }
+      ]
+    }
+  ],
+  "repetition": [
+    "kab.vocab.tilifun.0002",
+    "kab.vocab.tilifun.0003",
+    "kab.vocab.tilifun.0004",
+    "kab.vocab.tilifun.0008",
+    "kab.vocab.tilifun.0010",
+    "kab.vocab.tilifun.0012"
+  ],
+  "grammaire": [
+    {
+      "titre": "I kečč, i kemm : pour toi",
+      "explication": "« i » = pour, à. « kečč » = toi (homme), « kemm » = toi (femme). « izen-a i kemm » = ce message est pour toi (femme).",
+      "exemples": [
+        {
+          "cible": "Izen-a i kečč.",
+          "fr": "Ce message est pour toi. (homme)"
+        },
+        {
+          "cible": "Izen-a i kemm.",
+          "fr": "Ce message est pour toi. (femme)"
+        }
+      ]
+    },
+    {
+      "titre": "-as : à lui, à elle",
+      "explication": "À la fin du verbe, « -as » veut dire « à lui » ou « à elle » : « sawel-as » = appelle-le ; « tessawel-as » = elle l'appelle.",
+      "exemples": [
+        {
+          "cible": "Sawel-as di leɛnaya-k.",
+          "fr": "Appelle-le, s'il te plaît. (homme)"
+        },
+        {
+          "cible": "Sawel-as di leɛnaya-m.",
+          "fr": "Appelle-le, s'il te plaît. (femme)"
+        },
+        {
+          "cible": "Tessawel-as s tilifun.",
+          "fr": "Elle l'appelle au téléphone."
+        }
+      ]
+    },
+    {
+      "titre": "Ur ttettu ara : n'oublie pas",
+      "explication": "Pour interdire quelque chose, on utilise « ur ... ara » autour du verbe. « ur ttettu ara tilifun-k » = n'oublie pas ton téléphone. « -k » = ton (homme), « -m » = ton (femme).",
+      "exemples": [
+        {
+          "cible": "Ur ttettu ara tilifun-k.",
+          "fr": "N'oublie pas ton téléphone. (homme)"
+        },
+        {
+          "cible": "Ur ttettu ara tilifun-m.",
+          "fr": "N'oublie pas ton téléphone. (femme)"
+        }
+      ]
+    },
+    {
+      "titre": "-nni : ce ... en question",
+      "explication": "« -nni » après un nom veut dire « ce ... dont on a parlé » : « izen-nni » = ce message-là.",
+      "exemples": [
+        {
+          "cible": "Ur ɣriɣ ara izen-nni.",
+          "fr": "Je n'ai pas lu ce message."
+        },
+        {
+          "cible": "Ẓriɣ izen-nni.",
+          "fr": "J'ai vu ce message."
+        }
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "On te passe un message. Choisis la bonne réponse, sans aide.",
+    "etapes": [
+      {
+        "id": "kab15.m1",
+        "type": "qcm",
+        "question": "Tu dis que tu as un message.",
+        "options": [
+          {
+            "cible": "Sεiɣ izen."
+          },
+          {
+            "cible": "Fehmeɣ izen."
+          },
+          {
+            "cible": "Ssawleɣ deg tilifun."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab15.m2",
+        "type": "qcm",
+        "question": "Tu dis que tu as compris le message.",
+        "options": [
+          {
+            "cible": "Fehmeɣ izen."
+          },
+          {
+            "cible": "Sεiɣ izen."
+          },
+          {
+            "cible": "Qqareɣ tabrat."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab15.m3",
+        "type": "qcm",
+        "question": "Tu dis à une amie de ne pas oublier son téléphone.",
+        "options": [
+          {
+            "cible": "Ur ttettu ara tilifun-m."
+          },
+          {
+            "cible": "Ur ttettu ara tilifun-k."
+          },
+          {
+            "cible": "Sawel-as di leɛnaya-m."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab15.m4",
+        "type": "qcm",
+        "question": "Tu dis que tu lis une lettre.",
+        "options": [
+          {
+            "cible": "Qqareɣ tabrat."
+          },
+          {
+            "cible": "Yura tabrat."
+          },
+          {
+            "cible": "Ur ɣriɣ ara izen-nni."
+          }
+        ],
+        "reponse": 0
+      }
+    ]
+  }
+}

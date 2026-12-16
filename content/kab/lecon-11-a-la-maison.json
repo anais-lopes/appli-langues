@@ -1,0 +1,409 @@
+{
+  "type": "lecon",
+  "leconId": "kab.lecon.11",
+  "langue": "kab",
+  "numero": 11,
+  "titre": "À la maison",
+  "resume": "Ouvrir et fermer la porte et la fenêtre, annoncer ce que l'on va faire.",
+  "niveau": "A0",
+  "version": 1,
+  "emoji": "🚪",
+  "situation": {
+    "contexte": "Tom arrive chez Mary. Ils ouvrent la porte, puis ferment la fenêtre.",
+    "objectif": "Savoir ouvrir et fermer une porte ou une fenêtre, dire « c'est ouvert » et annoncer « je vais l'ouvrir »."
+  },
+  "personnages": [
+    {
+      "id": "mary",
+      "nom": "Mary",
+      "emoji": "👩"
+    },
+    {
+      "id": "tom",
+      "nom": "Tom",
+      "emoji": "👨"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "d01",
+      "personnage": "tom",
+      "cible": "Ldi tawwurt.",
+      "fr": "Ouvre la porte.",
+      "audio": "audio/kab/kab-t7083107.mp3"
+    },
+    {
+      "id": "d02",
+      "personnage": "mary",
+      "cible": "Yeldi.",
+      "fr": "C'est ouvert.",
+      "audio": "audio/kab/kab-t8415250.mp3"
+    },
+    {
+      "id": "d03",
+      "personnage": "mary",
+      "cible": "Kcem.",
+      "fr": "Entre.",
+      "audio": "audio/kab/kab-t7063134.mp3"
+    },
+    {
+      "id": "d04",
+      "personnage": "tom",
+      "cible": "Mdel tawwurt.",
+      "fr": "Ferme la porte.",
+      "audio": "audio/kab/kab-t7083109.mp3"
+    },
+    {
+      "id": "d05",
+      "personnage": "mary",
+      "cible": "Ldi ṭṭaq!",
+      "fr": "Ouvre la fenêtre !",
+      "audio": "audio/kab/kab-t7204669.mp3"
+    },
+    {
+      "id": "d06",
+      "personnage": "tom",
+      "cible": "Ɣleq-itt!",
+      "fr": "Ferme-la !",
+      "audio": "audio/kab/kab-t7081834.mp3"
+    },
+    {
+      "id": "d07",
+      "personnage": "mary",
+      "cible": "Ulac aɣilif.",
+      "fr": "Pas de problème.",
+      "audio": "audio/kab/kab-t7193161.mp3"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "kab.vocab.maison2.0001",
+      "cible": "Ldi tawwurt.",
+      "fr": "ouvre la porte",
+      "audio": "audio/kab/kab-t7083107.mp3",
+      "note": "« tawwurt » = la porte."
+    },
+    {
+      "id": "kab.vocab.maison2.0002",
+      "cible": "Mdel tawwurt.",
+      "fr": "ferme la porte",
+      "audio": "audio/kab/kab-t7083109.mp3"
+    },
+    {
+      "id": "kab.vocab.maison2.0003",
+      "cible": "Ldi ṭṭaq!",
+      "fr": "ouvre la fenêtre !",
+      "audio": "audio/kab/kab-t7204669.mp3",
+      "note": "« ṭṭaq » = la fenêtre."
+    },
+    {
+      "id": "kab.vocab.maison2.0004",
+      "cible": "Ɣleq-itt!",
+      "fr": "ferme-la ! (un mot féminin)",
+      "audio": "audio/kab/kab-t7081834.mp3"
+    },
+    {
+      "id": "kab.vocab.maison2.0005",
+      "cible": "Yeldi.",
+      "fr": "c'est ouvert",
+      "audio": "audio/kab/kab-t8415250.mp3"
+    },
+    {
+      "id": "kab.vocab.maison2.0006",
+      "cible": "Yeldi yakan?",
+      "fr": "est-ce déjà ouvert ?",
+      "audio": "audio/kab/kab-t8128089.mp3"
+    },
+    {
+      "id": "kab.vocab.maison2.0007",
+      "cible": "Ldi-tt.",
+      "fr": "ouvre-la (un mot féminin)",
+      "audio": "audio/kab/kab-t10619294.mp3"
+    },
+    {
+      "id": "kab.vocab.maison2.0008",
+      "cible": "Ad t-ldiɣ.",
+      "fr": "je vais l'ouvrir (masculin)",
+      "audio": "audio/kab/kab-t7485363.mp3"
+    },
+    {
+      "id": "kab.vocab.maison2.0009",
+      "cible": "Ad tt-ldiɣ.",
+      "fr": "je vais l'ouvrir (féminin)",
+      "audio": "audio/kab/kab-t7485364.mp3"
+    },
+    {
+      "id": "kab.vocab.maison2.0010",
+      "cible": "Ldim ṭṭaq!",
+      "fr": "ouvrez la fenêtre ! (à plusieurs hommes)",
+      "audio": "audio/kab/kab-t7204670.mp3"
+    },
+    {
+      "id": "kab.vocab.maison2.0011",
+      "cible": "Ldimt ṭṭaq!",
+      "fr": "ouvrez la fenêtre ! (à plusieurs femmes)",
+      "audio": "audio/kab/kab-t7204671.mp3"
+    },
+    {
+      "id": "kab.vocab.maison2.0012",
+      "cible": "Sɛiɣ ṭṭabla.",
+      "fr": "j'ai une table",
+      "audio": "audio/kab/kab-t7522857.mp3",
+      "note": "« ṭṭabla » = la table."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "kab11.q1",
+      "type": "qcm",
+      "question": "Écoute. Que te demande-t-on ?",
+      "ecoute": {
+        "cible": "Ldi tawwurt.",
+        "audio": "audio/kab/kab-t7083107.mp3"
+      },
+      "options": [
+        "D'ouvrir la porte",
+        "De fermer la porte",
+        "D'entrer"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab11.q2",
+      "type": "qcm",
+      "question": "Écoute. Que te demande-t-on ?",
+      "ecoute": {
+        "cible": "Mdel tawwurt.",
+        "audio": "audio/kab/kab-t7083109.mp3"
+      },
+      "options": [
+        "De fermer la porte",
+        "D'ouvrir la porte",
+        "De t'asseoir"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab11.q3",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Yeldi.",
+        "audio": "audio/kab/kab-t8415250.mp3"
+      },
+      "options": [
+        "C'est ouvert",
+        "C'est fermé",
+        "Je vais l'ouvrir"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab11.q4",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Ad t-ldiɣ.",
+        "audio": "audio/kab/kab-t7485363.mp3"
+      },
+      "options": [
+        "Je vais l'ouvrir",
+        "Ouvre-le",
+        "Il est ouvert"
+      ],
+      "reponse": 0,
+      "explication": "« ad » annonce ce que l'on va faire."
+    },
+    {
+      "id": "kab11.q5",
+      "type": "qcm",
+      "question": "Comment dire « ouvre la fenêtre ! » ?",
+      "options": [
+        {
+          "cible": "Ldi ṭṭaq!"
+        },
+        {
+          "cible": "Mdel tawwurt."
+        },
+        {
+          "cible": "Ldi tawwurt."
+        }
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab11.q6",
+      "type": "ordre",
+      "fr": "Ouvre la porte.",
+      "phrase": {
+        "cible": "Ldi tawwurt"
+      }
+    },
+    {
+      "id": "kab11.q7",
+      "type": "ordre",
+      "fr": "Ferme la porte.",
+      "phrase": {
+        "cible": "Mdel tawwurt"
+      }
+    },
+    {
+      "id": "kab11.q8",
+      "type": "association",
+      "paires": [
+        {
+          "gauche": "Ldi tawwurt.",
+          "droite": "Ouvre la porte"
+        },
+        {
+          "gauche": "Mdel tawwurt.",
+          "droite": "Ferme la porte"
+        },
+        {
+          "gauche": "Ldi ṭṭaq!",
+          "droite": "Ouvre la fenêtre !"
+        },
+        {
+          "gauche": "Yeldi.",
+          "droite": "C'est ouvert"
+        }
+      ]
+    }
+  ],
+  "repetition": [
+    "kab.vocab.maison2.0001",
+    "kab.vocab.maison2.0002",
+    "kab.vocab.maison2.0003",
+    "kab.vocab.maison2.0005",
+    "kab.vocab.maison2.0008"
+  ],
+  "grammaire": [
+    {
+      "titre": "Un ordre : ldi, ldim, ldimt",
+      "explication": "L'ordre change selon le nombre de personnes : « ldi » (à une personne), « ldim » (à plusieurs hommes), « ldimt » (à plusieurs femmes).",
+      "exemples": [
+        {
+          "cible": "Ldi ṭṭaq!",
+          "fr": "Ouvre la fenêtre !"
+        },
+        {
+          "cible": "Ldim ṭṭaq!",
+          "fr": "Ouvrez la fenêtre ! (hommes)"
+        },
+        {
+          "cible": "Ldimt ṭṭaq!",
+          "fr": "Ouvrez la fenêtre ! (femmes)"
+        }
+      ]
+    },
+    {
+      "titre": "-t, -tt : le, la",
+      "explication": "Après un verbe, « -t » remplace un mot masculin (le) et « -tt » un mot féminin (la). « ɣleq-itt » = ferme-la.",
+      "exemples": [
+        {
+          "cible": "Ɣleq-itt!",
+          "fr": "Ferme-la !"
+        },
+        {
+          "cible": "Ldi-tt.",
+          "fr": "Ouvre-la."
+        },
+        {
+          "cible": "Ad t-ldiɣ.",
+          "fr": "Je vais l'ouvrir (masculin)."
+        },
+        {
+          "cible": "Ad tt-ldiɣ.",
+          "fr": "Je vais l'ouvrir (féminin)."
+        }
+      ]
+    },
+    {
+      "titre": "Ad + verbe : ce que je vais faire",
+      "explication": "« ad » placé devant le verbe annonce une action à venir : « ad t-ldiɣ » = je vais l'ouvrir. Le « -ɣ » final veut dire « je ».",
+      "exemples": [
+        {
+          "cible": "Ad t-ldiɣ.",
+          "fr": "Je vais l'ouvrir."
+        },
+        {
+          "cible": "Ad ruḥeɣ.",
+          "fr": "Je vais y aller."
+        }
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "Tu es à la maison. Choisis la bonne réponse, sans aide.",
+    "etapes": [
+      {
+        "id": "kab11.m1",
+        "type": "qcm",
+        "question": "Tu demandes d'ouvrir la porte.",
+        "options": [
+          {
+            "cible": "Ldi tawwurt."
+          },
+          {
+            "cible": "Mdel tawwurt."
+          },
+          {
+            "cible": "Ɣleq-itt!"
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab11.m2",
+        "type": "qcm",
+        "question": "Tu demandes de fermer la porte.",
+        "options": [
+          {
+            "cible": "Mdel tawwurt."
+          },
+          {
+            "cible": "Ldi tawwurt."
+          },
+          {
+            "cible": "Yeldi."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab11.m3",
+        "type": "qcm",
+        "question": "Tu dis que la porte est ouverte.",
+        "options": [
+          {
+            "cible": "Yeldi."
+          },
+          {
+            "cible": "Ad t-ldiɣ."
+          },
+          {
+            "cible": "Ldi ṭṭaq!"
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab11.m4",
+        "type": "qcm",
+        "question": "Tu dis que tu vas l'ouvrir.",
+        "options": [
+          {
+            "cible": "Ad t-ldiɣ."
+          },
+          {
+            "cible": "Yeldi."
+          },
+          {
+            "cible": "Ɣleq-itt!"
+          }
+        ],
+        "reponse": 0
+      }
+    ]
+  }
+}

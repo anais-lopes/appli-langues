@@ -1,0 +1,410 @@
+{
+  "type": "lecon",
+  "leconId": "kab.lecon.17",
+  "langue": "kab",
+  "numero": 17,
+  "titre": "Le livre",
+  "resume": "Parler d'un livre et de lecture.",
+  "niveau": "A0",
+  "version": 1,
+  "emoji": "📖",
+  "situation": {
+    "contexte": "Mary et Tom parlent d'un livre.",
+    "objectif": "Dire qu'on a un livre, demander à qui il est et parler de lecture."
+  },
+  "personnages": [
+    {
+      "id": "mary",
+      "nom": "Mary",
+      "emoji": "👩"
+    },
+    {
+      "id": "tom",
+      "nom": "Tom",
+      "emoji": "👨"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "d01",
+      "personnage": "mary",
+      "cible": "Ɣur-i adlis.",
+      "fr": "J'ai un livre.",
+      "audio": "audio/kab/kab-t9563421.mp3"
+    },
+    {
+      "id": "d02",
+      "personnage": "tom",
+      "cible": "D adlis-ik wa?",
+      "fr": "C'est ton livre ?",
+      "audio": "audio/kab/kab-t7055304.mp3"
+    },
+    {
+      "id": "d03",
+      "personnage": "mary",
+      "cible": "D adlis-ayi.",
+      "fr": "C'est ce livre-ci.",
+      "audio": "audio/kab/kab-t9421022.mp3"
+    },
+    {
+      "id": "d04",
+      "personnage": "tom",
+      "cible": "Ad ɣṛeɣ adlis.",
+      "fr": "Je vais lire un livre.",
+      "audio": "audio/kab/kab-t7058746.mp3"
+    },
+    {
+      "id": "d05",
+      "personnage": "mary",
+      "cible": "Qqaṛeɣ adlis.",
+      "fr": "Je lis un livre.",
+      "audio": "audio/kab/kab-t7454117.mp3"
+    },
+    {
+      "id": "d06",
+      "personnage": "tom",
+      "cible": "Ɣeṛ adlis-ik!",
+      "fr": "Lis ton livre !",
+      "audio": "audio/kab/kab-t7204853.mp3"
+    },
+    {
+      "id": "d07",
+      "personnage": "mary",
+      "cible": "Mdel adlis-ik",
+      "fr": "Ferme ton livre.",
+      "audio": "audio/kab/kab-t7116517.mp3"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "kab.vocab.livre.0001",
+      "cible": "D adlis-a.",
+      "fr": "c'est ce livre",
+      "audio": "audio/kab/kab-t7357407.mp3",
+      "note": "« adlis » = livre ; « -a » = ce/ci."
+    },
+    {
+      "id": "kab.vocab.livre.0002",
+      "cible": "D adlis-ayi.",
+      "fr": "c'est ce livre-ci",
+      "audio": "audio/kab/kab-t9421022.mp3"
+    },
+    {
+      "id": "kab.vocab.livre.0003",
+      "cible": "D adlis-ik wa?",
+      "fr": "c'est ton livre ? (à un homme)",
+      "audio": "audio/kab/kab-t7055304.mp3",
+      "note": "« wa » termine la question."
+    },
+    {
+      "id": "kab.vocab.livre.0004",
+      "cible": "D adlis-im wa?",
+      "fr": "c'est ton livre ? (à une femme)",
+      "audio": "audio/kab/kab-t7055305.mp3"
+    },
+    {
+      "id": "kab.vocab.livre.0005",
+      "cible": "Ɣur-i adlis.",
+      "fr": "j'ai un livre",
+      "audio": "audio/kab/kab-t9563421.mp3",
+      "note": "« ɣur-i » = j'ai (chez moi)."
+    },
+    {
+      "id": "kab.vocab.livre.0006",
+      "cible": "Qqaṛeɣ adlis.",
+      "fr": "je lis un livre",
+      "audio": "audio/kab/kab-t7454117.mp3"
+    },
+    {
+      "id": "kab.vocab.livre.0007",
+      "cible": "Ad ɣṛeɣ adlis.",
+      "fr": "je vais lire un livre",
+      "audio": "audio/kab/kab-t7058746.mp3"
+    },
+    {
+      "id": "kab.vocab.livre.0008",
+      "cible": "Ɣer adlis-a.",
+      "fr": "lis ce livre (à une personne)",
+      "audio": "audio/kab/kab-t7263520.mp3"
+    },
+    {
+      "id": "kab.vocab.livre.0009",
+      "cible": "Ɣret adlis-a.",
+      "fr": "lisez ce livre (à plusieurs)",
+      "audio": "audio/kab/kab-t7263522.mp3"
+    },
+    {
+      "id": "kab.vocab.livre.0010",
+      "cible": "Ɣeṛ adlis-ik!",
+      "fr": "lis ton livre !",
+      "audio": "audio/kab/kab-t7204853.mp3"
+    },
+    {
+      "id": "kab.vocab.livre.0011",
+      "cible": "Mdel adlis-ik",
+      "fr": "ferme ton livre",
+      "audio": "audio/kab/kab-t7116517.mp3"
+    },
+    {
+      "id": "kab.vocab.livre.0012",
+      "cible": "Ttwaliɣ adlis.",
+      "fr": "je vois un livre",
+      "audio": "audio/kab/kab-t7888439.mp3"
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "kab17.q1",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Ɣur-i adlis.",
+        "audio": "audio/kab/kab-t9563421.mp3"
+      },
+      "options": [
+        "J'ai un livre",
+        "Je lis un livre",
+        "Ferme ton livre"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab17.q2",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Qqaṛeɣ adlis.",
+        "audio": "audio/kab/kab-t7454117.mp3"
+      },
+      "options": [
+        "Je lis un livre",
+        "J'ai un livre",
+        "Lis ton livre"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab17.q3",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Mdel adlis-ik",
+        "audio": "audio/kab/kab-t7116517.mp3"
+      },
+      "options": [
+        "Ferme ton livre",
+        "Lis ton livre",
+        "C'est ton livre ?"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab17.q4",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "D adlis-ik wa?",
+        "audio": "audio/kab/kab-t7055304.mp3"
+      },
+      "options": [
+        "C'est ton livre ?",
+        "C'est ce livre",
+        "Je vais lire un livre"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab17.q5",
+      "type": "qcm",
+      "question": "Comment dire « j'ai un livre » ?",
+      "options": [
+        {
+          "cible": "Ɣur-i adlis."
+        },
+        {
+          "cible": "Qqaṛeɣ adlis."
+        },
+        {
+          "cible": "Mdel adlis-ik"
+        }
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab17.q6",
+      "type": "ordre",
+      "fr": "Je lis un livre.",
+      "phrase": {
+        "cible": "Qqaṛeɣ adlis"
+      }
+    },
+    {
+      "id": "kab17.q7",
+      "type": "ordre",
+      "fr": "Lis ton livre !",
+      "phrase": {
+        "cible": "Ɣeṛ adlis-ik"
+      }
+    },
+    {
+      "id": "kab17.q8",
+      "type": "association",
+      "paires": [
+        {
+          "gauche": "D adlis-a.",
+          "droite": "C'est ce livre"
+        },
+        {
+          "gauche": "Ɣur-i adlis.",
+          "droite": "J'ai un livre"
+        },
+        {
+          "gauche": "Qqaṛeɣ adlis.",
+          "droite": "Je lis un livre"
+        },
+        {
+          "gauche": "Mdel adlis-ik",
+          "droite": "Ferme ton livre"
+        }
+      ]
+    }
+  ],
+  "repetition": [
+    "kab.vocab.livre.0003",
+    "kab.vocab.livre.0005",
+    "kab.vocab.livre.0006",
+    "kab.vocab.livre.0010",
+    "kab.vocab.livre.0011"
+  ],
+  "grammaire": [
+    {
+      "titre": "-a : ce, ci",
+      "explication": "En ajoutant « -a » à un nom, on dit « ce … » : « adlis-a » = ce livre.",
+      "exemples": [
+        {
+          "cible": "D adlis-a.",
+          "fr": "C'est ce livre."
+        },
+        {
+          "cible": "Ɣer adlis-a.",
+          "fr": "Lis ce livre."
+        }
+      ]
+    },
+    {
+      "titre": "-ik, -im : ton livre",
+      "explication": "« -ik » = ton (à un homme), « -im » = ton (à une femme) : « adlis-ik », « adlis-im ».",
+      "exemples": [
+        {
+          "cible": "D adlis-ik wa?",
+          "fr": "C'est ton livre ? (homme)"
+        },
+        {
+          "cible": "D adlis-im wa?",
+          "fr": "C'est ton livre ? (femme)"
+        }
+      ]
+    },
+    {
+      "titre": "Ɣur-i : j'ai",
+      "explication": "Kabyle n'a pas de verbe « avoir » : on dit « chez moi » : « ɣur-i adlis » = j'ai un livre.",
+      "exemples": [
+        {
+          "cible": "Ɣur-i adlis.",
+          "fr": "J'ai un livre."
+        }
+      ]
+    },
+    {
+      "titre": "Ordres : un ou plusieurs",
+      "explication": "L'ordre change avec le nombre de personnes : « ɣeṛ » (une personne), « ɣret » (plusieurs).",
+      "exemples": [
+        {
+          "cible": "Ɣeṛ adlis-ik!",
+          "fr": "Lis ton livre !"
+        },
+        {
+          "cible": "Ɣret adlis-a.",
+          "fr": "Lisez ce livre."
+        },
+        {
+          "cible": "Mdel adlis-ik",
+          "fr": "Ferme ton livre."
+        }
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "Tu parles d'un livre. Choisis la bonne réponse, sans aide.",
+    "etapes": [
+      {
+        "id": "kab17.m1",
+        "type": "qcm",
+        "question": "Tu dis que tu as un livre.",
+        "options": [
+          {
+            "cible": "Ɣur-i adlis."
+          },
+          {
+            "cible": "Qqaṛeɣ adlis."
+          },
+          {
+            "cible": "Ad ɣṛeɣ adlis."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab17.m2",
+        "type": "qcm",
+        "question": "Tu dis que tu lis un livre.",
+        "options": [
+          {
+            "cible": "Qqaṛeɣ adlis."
+          },
+          {
+            "cible": "Ɣur-i adlis."
+          },
+          {
+            "cible": "Mdel adlis-ik"
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab17.m3",
+        "type": "qcm",
+        "question": "Tu demandes à un homme si c'est son livre.",
+        "options": [
+          {
+            "cible": "D adlis-ik wa?"
+          },
+          {
+            "cible": "D adlis-ayi."
+          },
+          {
+            "cible": "D adlis-a."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab17.m4",
+        "type": "qcm",
+        "question": "Tu dis à quelqu'un de fermer son livre.",
+        "options": [
+          {
+            "cible": "Mdel adlis-ik"
+          },
+          {
+            "cible": "Ɣeṛ adlis-ik!"
+          },
+          {
+            "cible": "Ɣer adlis-a."
+          }
+        ],
+        "reponse": 0
+      }
+    ]
+  }
+}

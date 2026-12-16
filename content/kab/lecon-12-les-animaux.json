@@ -1,0 +1,424 @@
+{
+  "type": "lecon",
+  "leconId": "kab.lecon.12",
+  "langue": "kab",
+  "numero": 12,
+  "titre": "Les animaux",
+  "resume": "Parler de son chien ou de son chat, dire ce que l'on voit.",
+  "niveau": "A0",
+  "version": 1,
+  "emoji": "🐶",
+  "situation": {
+    "contexte": "Mary et Tom parlent de leurs animaux et regardent des photos.",
+    "objectif": "Savoir dire que l'on a un chien ou un chat, demander « as-tu un chien ? », et dire « ce chien est à toi »."
+  },
+  "personnages": [
+    {
+      "id": "mary",
+      "nom": "Mary",
+      "emoji": "👩"
+    },
+    {
+      "id": "tom",
+      "nom": "Tom",
+      "emoji": "👨"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "d01",
+      "personnage": "mary",
+      "cible": "Tesεiḍ aqjun?",
+      "fr": "As-tu un chien ?",
+      "audio": "audio/kab/kab-t9256661.mp3"
+    },
+    {
+      "id": "d02",
+      "personnage": "tom",
+      "cible": "Sɛiɣ amcic.",
+      "fr": "J'ai un chat.",
+      "audio": "audio/kab/kab-t7827415.mp3"
+    },
+    {
+      "id": "d03",
+      "personnage": "mary",
+      "cible": "Nesεa aqjun.",
+      "fr": "Nous avons un chien.",
+      "audio": "audio/kab/kab-t11604565.mp3"
+    },
+    {
+      "id": "d04",
+      "personnage": "tom",
+      "cible": "Walaɣ aqjun.",
+      "fr": "Je vois un chien.",
+      "audio": "audio/kab/kab-t7181851.mp3"
+    },
+    {
+      "id": "d05",
+      "personnage": "mary",
+      "cible": "Wa d aqjun.",
+      "fr": "C'est un chien.",
+      "audio": "audio/kab/kab-t7786543.mp3"
+    },
+    {
+      "id": "d06",
+      "personnage": "tom",
+      "cible": "Aqjun-a inem.",
+      "fr": "Ce chien est à toi.",
+      "audio": "audio/kab/kab-t7880493.mp3"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "kab.vocab.animaux.0001",
+      "cible": "Sɛiɣ amcic.",
+      "fr": "j'ai un chat",
+      "audio": "audio/kab/kab-t7827415.mp3",
+      "note": "« amcic » = le chat."
+    },
+    {
+      "id": "kab.vocab.animaux.0002",
+      "cible": "Ɣur-i amcic.",
+      "fr": "j'ai un chat (autre forme)",
+      "audio": "audio/kab/kab-t7827413.mp3",
+      "note": "« ɣur-i » = chez moi, j'ai."
+    },
+    {
+      "id": "kab.vocab.animaux.0003",
+      "cible": "Tesεiḍ aqjun?",
+      "fr": "as-tu un chien ?",
+      "audio": "audio/kab/kab-t9256661.mp3",
+      "note": "« aqjun » = le chien."
+    },
+    {
+      "id": "kab.vocab.animaux.0004",
+      "cible": "Tesεam aqjun?",
+      "fr": "avez-vous un chien ?",
+      "audio": "audio/kab/kab-t7100923.mp3"
+    },
+    {
+      "id": "kab.vocab.animaux.0005",
+      "cible": "Nesεa aqjun.",
+      "fr": "nous avons un chien",
+      "audio": "audio/kab/kab-t11604565.mp3"
+    },
+    {
+      "id": "kab.vocab.animaux.0006",
+      "cible": "Wa d aqjun.",
+      "fr": "c'est un chien",
+      "audio": "audio/kab/kab-t7786543.mp3"
+    },
+    {
+      "id": "kab.vocab.animaux.0007",
+      "cible": "D amcic?",
+      "fr": "est-ce un chat ?",
+      "audio": "audio/kab/kab-t7985474.mp3"
+    },
+    {
+      "id": "kab.vocab.animaux.0008",
+      "cible": "Mačči d aqjun.",
+      "fr": "ce n'est pas un chien",
+      "audio": "audio/kab/kab-t8204791.mp3"
+    },
+    {
+      "id": "kab.vocab.animaux.0009",
+      "cible": "Aqjun-a inek.",
+      "fr": "ce chien est à toi (à un homme)",
+      "audio": "audio/kab/kab-t7880491.mp3"
+    },
+    {
+      "id": "kab.vocab.animaux.0010",
+      "cible": "Aqjun-a inem.",
+      "fr": "ce chien est à toi (à une femme)",
+      "audio": "audio/kab/kab-t7880493.mp3"
+    },
+    {
+      "id": "kab.vocab.animaux.0011",
+      "cible": "Ẓṛiɣ aqjun.",
+      "fr": "j'ai vu un chien",
+      "audio": "audio/kab/kab-t7181850.mp3"
+    },
+    {
+      "id": "kab.vocab.animaux.0012",
+      "cible": "Walaɣ aqjun.",
+      "fr": "je vois un chien",
+      "audio": "audio/kab/kab-t7181851.mp3"
+    },
+    {
+      "id": "kab.vocab.animaux.0013",
+      "cible": "Ttwaliɣ izem.",
+      "fr": "je vois un lion",
+      "audio": "audio/kab/kab-t8193803.mp3",
+      "note": "« izem » = le lion."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "kab12.q1",
+      "type": "qcm",
+      "question": "Écoute. Que demande cette personne ?",
+      "ecoute": {
+        "cible": "Tesεiḍ aqjun?",
+        "audio": "audio/kab/kab-t9256661.mp3"
+      },
+      "options": [
+        "Si tu as un chien",
+        "Si tu as un chat",
+        "Où est le chien"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab12.q2",
+      "type": "qcm",
+      "question": "Écoute. Quel animal cette personne a-t-elle ?",
+      "ecoute": {
+        "cible": "Sɛiɣ amcic.",
+        "audio": "audio/kab/kab-t7827415.mp3"
+      },
+      "options": [
+        "Un chat",
+        "Un chien",
+        "Un lion"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab12.q3",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Mačči d aqjun.",
+        "audio": "audio/kab/kab-t8204791.mp3"
+      },
+      "options": [
+        "Ce n'est pas un chien",
+        "C'est un chien",
+        "J'ai un chien"
+      ],
+      "reponse": 0,
+      "explication": "« mačči » = ce n'est pas."
+    },
+    {
+      "id": "kab12.q4",
+      "type": "qcm",
+      "question": "Écoute. Quel animal voit cette personne ?",
+      "ecoute": {
+        "cible": "Ttwaliɣ izem.",
+        "audio": "audio/kab/kab-t8193803.mp3"
+      },
+      "options": [
+        "Un lion",
+        "Un chat",
+        "Un chien"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab12.q5",
+      "type": "qcm",
+      "question": "Comment dire « nous avons un chien » ?",
+      "options": [
+        {
+          "cible": "Nesεa aqjun."
+        },
+        {
+          "cible": "Sɛiɣ amcic."
+        },
+        {
+          "cible": "Tesεiḍ aqjun?"
+        }
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab12.q6",
+      "type": "ordre",
+      "fr": "J'ai un chat.",
+      "phrase": {
+        "cible": "Sɛiɣ amcic"
+      }
+    },
+    {
+      "id": "kab12.q7",
+      "type": "ordre",
+      "fr": "C'est un chien.",
+      "phrase": {
+        "cible": "Wa d aqjun"
+      }
+    },
+    {
+      "id": "kab12.q8",
+      "type": "association",
+      "paires": [
+        {
+          "gauche": "Sɛiɣ amcic.",
+          "droite": "J'ai un chat"
+        },
+        {
+          "gauche": "Tesεiḍ aqjun?",
+          "droite": "As-tu un chien ?"
+        },
+        {
+          "gauche": "Wa d aqjun.",
+          "droite": "C'est un chien"
+        },
+        {
+          "gauche": "Ttwaliɣ izem.",
+          "droite": "Je vois un lion"
+        }
+      ]
+    }
+  ],
+  "repetition": [
+    "kab.vocab.animaux.0001",
+    "kab.vocab.animaux.0003",
+    "kab.vocab.animaux.0005",
+    "kab.vocab.animaux.0006",
+    "kab.vocab.animaux.0008",
+    "kab.vocab.animaux.0010"
+  ],
+  "grammaire": [
+    {
+      "titre": "Sɛiɣ, tesεiḍ, nesεa : j'ai, tu as, nous avons",
+      "explication": "Le verbe « avoir » change selon la personne : « sɛiɣ » (j'ai, « -ɣ » = je), « tesεiḍ » (tu as, « -ḍ » = tu), « nesεa » (nous avons, « ne- » = nous). Le nom suit directement, sans « un ».",
+      "exemples": [
+        {
+          "cible": "Sɛiɣ amcic.",
+          "fr": "J'ai un chat."
+        },
+        {
+          "cible": "Tesεiḍ aqjun?",
+          "fr": "As-tu un chien ?"
+        },
+        {
+          "cible": "Nesεa aqjun.",
+          "fr": "Nous avons un chien."
+        }
+      ]
+    },
+    {
+      "titre": "Mačči d ... : ce n'est pas",
+      "explication": "« d » = c'est. Pour nier un nom, on dit « mačči d » : « mačči d aqjun » = ce n'est pas un chien. Une question se fait avec la voix : « d amcic ? ».",
+      "exemples": [
+        {
+          "cible": "Wa d aqjun.",
+          "fr": "C'est un chien."
+        },
+        {
+          "cible": "Mačči d aqjun.",
+          "fr": "Ce n'est pas un chien."
+        },
+        {
+          "cible": "D amcic?",
+          "fr": "Est-ce un chat ?"
+        }
+      ]
+    },
+    {
+      "titre": "Aqjun-a inek / inem : ce chien est à toi",
+      "explication": "« -a » après un nom veut dire « ce, cet » : « aqjun-a » = ce chien. « inek » = à toi (homme), « inem » = à toi (femme).",
+      "exemples": [
+        {
+          "cible": "Aqjun-a inek.",
+          "fr": "Ce chien est à toi. (homme)"
+        },
+        {
+          "cible": "Aqjun-a inem.",
+          "fr": "Ce chien est à toi. (femme)"
+        }
+      ]
+    },
+    {
+      "titre": "Ẓṛiɣ, walaɣ : j'ai vu, je vois",
+      "explication": "« ẓṛiɣ » = j'ai vu (passé), « walaɣ » = je vois (présent). Les deux se terminent par « -ɣ » (je).",
+      "exemples": [
+        {
+          "cible": "Ẓṛiɣ aqjun.",
+          "fr": "J'ai vu un chien."
+        },
+        {
+          "cible": "Walaɣ aqjun.",
+          "fr": "Je vois un chien."
+        },
+        {
+          "cible": "Ttwaliɣ izem.",
+          "fr": "Je vois un lion."
+        }
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "On parle d'animaux. Choisis la bonne réponse, sans aide.",
+    "etapes": [
+      {
+        "id": "kab12.m1",
+        "type": "qcm",
+        "question": "Tu dis que tu as un chat.",
+        "options": [
+          {
+            "cible": "Sɛiɣ amcic."
+          },
+          {
+            "cible": "Tesεiḍ aqjun?"
+          },
+          {
+            "cible": "Mačči d aqjun."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab12.m2",
+        "type": "qcm",
+        "question": "Tu demandes à quelqu'un s'il a un chien.",
+        "options": [
+          {
+            "cible": "Tesεiḍ aqjun?"
+          },
+          {
+            "cible": "Sɛiɣ amcic."
+          },
+          {
+            "cible": "Wa d aqjun."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab12.m3",
+        "type": "qcm",
+        "question": "Tu dis que ce n'est pas un chien.",
+        "options": [
+          {
+            "cible": "Mačči d aqjun."
+          },
+          {
+            "cible": "Wa d aqjun."
+          },
+          {
+            "cible": "D amcic?"
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab12.m4",
+        "type": "qcm",
+        "question": "Tu dis que tu vois un chien.",
+        "options": [
+          {
+            "cible": "Walaɣ aqjun."
+          },
+          {
+            "cible": "Ẓṛiɣ aqjun."
+          },
+          {
+            "cible": "Nesεa aqjun."
+          }
+        ],
+        "reponse": 0
+      }
+    ]
+  }
+}

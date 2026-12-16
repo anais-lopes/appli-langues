@@ -1,0 +1,425 @@
+{
+  "type": "lecon",
+  "leconId": "kab.lecon.13",
+  "langue": "kab",
+  "numero": 13,
+  "titre": "Prendre le bus",
+  "resume": "Se dépêcher, courir, monter dans le bus ou le bateau.",
+  "niveau": "A0",
+  "version": 1,
+  "emoji": "🚌",
+  "situation": {
+    "contexte": "Tom et Mary sont en retard. Ils doivent courir pour attraper le bus.",
+    "objectif": "Savoir dire « dépêche-toi », « cours », « monte dans le bus », et dire où l'on mange ou dort (bus, bateau)."
+  },
+  "personnages": [
+    {
+      "id": "mary",
+      "nom": "Mary",
+      "emoji": "👩"
+    },
+    {
+      "id": "tom",
+      "nom": "Tom",
+      "emoji": "👨"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "d01",
+      "personnage": "tom",
+      "cible": "Aṛwaḥ, ɣiwel.",
+      "fr": "Viens, dépêche-toi.",
+      "audio": "audio/kab/kab-t7081712.mp3"
+    },
+    {
+      "id": "d02",
+      "personnage": "mary",
+      "cible": "Azzel-d!",
+      "fr": "Cours vers moi !",
+      "audio": "audio/kab/kab-t7087606.mp3"
+    },
+    {
+      "id": "d03",
+      "personnage": "tom",
+      "cible": "Ali ɣer lkar.",
+      "fr": "Monte dans le bus.",
+      "audio": "audio/kab/kab-t7360323.mp3"
+    },
+    {
+      "id": "d04",
+      "personnage": "mary",
+      "cible": "Tanemmirt annect!",
+      "fr": "Merci beaucoup !",
+      "audio": "audio/kab/kab-t7119658.mp3"
+    },
+    {
+      "id": "d05",
+      "personnage": "tom",
+      "cible": "Qqim da.",
+      "fr": "Assieds-toi ici.",
+      "audio": "audio/kab/kab-t7187563.mp3"
+    },
+    {
+      "id": "d06",
+      "personnage": "mary",
+      "cible": "Ɛyiɣ mliḥ.",
+      "fr": "Je suis très fatiguée.",
+      "audio": "audio/kab/kab-t7080038.mp3"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "kab.vocab.transport.0001",
+      "cible": "Ɣiwel!",
+      "fr": "dépêche-toi !",
+      "audio": "audio/kab/kab-t7223775.mp3"
+    },
+    {
+      "id": "kab.vocab.transport.0002",
+      "cible": "Ɣiwel-d.",
+      "fr": "dépêche-toi de venir",
+      "audio": "audio/kab/kab-t7081713.mp3",
+      "note": "« -d » = vers ici."
+    },
+    {
+      "id": "kab.vocab.transport.0003",
+      "cible": "Aṛwaḥ, ɣiwel.",
+      "fr": "viens, dépêche-toi",
+      "audio": "audio/kab/kab-t7081712.mp3"
+    },
+    {
+      "id": "kab.vocab.transport.0004",
+      "cible": "Azzel!",
+      "fr": "cours !",
+      "audio": "audio/kab/kab-t7125664.mp3"
+    },
+    {
+      "id": "kab.vocab.transport.0005",
+      "cible": "Azzel-d!",
+      "fr": "cours vers moi !",
+      "audio": "audio/kab/kab-t7087606.mp3"
+    },
+    {
+      "id": "kab.vocab.transport.0006",
+      "cible": "Ali ɣer lkar.",
+      "fr": "monte dans le bus",
+      "audio": "audio/kab/kab-t7360323.mp3",
+      "note": "« lkar » = le car, le bus."
+    },
+    {
+      "id": "kab.vocab.transport.0007",
+      "cible": "Ali ɣer lbabuṛ!",
+      "fr": "monte dans le bateau !",
+      "audio": "audio/kab/kab-t8349509.mp3",
+      "note": "« lbabuṛ » = le bateau."
+    },
+    {
+      "id": "kab.vocab.transport.0008",
+      "cible": "Ulint deg lbabuṛ.",
+      "fr": "ils sont montés dans le bateau",
+      "audio": "audio/kab/kab-t8087743.mp3"
+    },
+    {
+      "id": "kab.vocab.transport.0009",
+      "cible": "Bdu tazzla.",
+      "fr": "commence à courir",
+      "audio": "audio/kab/kab-t7187539.mp3",
+      "note": "« tazzla » = la course."
+    },
+    {
+      "id": "kab.vocab.transport.0010",
+      "cible": "Kemmel tazzla!",
+      "fr": "continue de courir !",
+      "audio": "audio/kab/kab-t7187674.mp3"
+    },
+    {
+      "id": "kab.vocab.transport.0011",
+      "cible": "Beṛka tazzla.",
+      "fr": "arrête de courir",
+      "audio": "audio/kab/kab-t10557887.mp3"
+    },
+    {
+      "id": "kab.vocab.transport.0012",
+      "cible": "Ɣiwel s axxam.",
+      "fr": "dépêche-toi de rentrer à la maison",
+      "audio": "audio/kab/kab-t7223885.mp3"
+    },
+    {
+      "id": "kab.vocab.transport.0013",
+      "cible": "Ččiɣ di lkaṛ.",
+      "fr": "j'ai mangé dans le bus",
+      "audio": "audio/kab/kab-t8722031.mp3"
+    },
+    {
+      "id": "kab.vocab.transport.0014",
+      "cible": "Ṭṭseɣ deg lbabuṛ.",
+      "fr": "je dors dans le bateau",
+      "audio": "audio/kab/kab-t10180845.mp3"
+    },
+    {
+      "id": "kab.vocab.transport.0015",
+      "cible": "Ar tikkelt-nniḍen.",
+      "fr": "à la prochaine fois",
+      "audio": "audio/kab/kab-t7081728.mp3",
+      "note": "« tikkelt-nniḍen » = une autre fois."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "kab13.q1",
+      "type": "qcm",
+      "question": "Écoute. Que te demande-t-on ?",
+      "ecoute": {
+        "cible": "Ɣiwel!",
+        "audio": "audio/kab/kab-t7223775.mp3"
+      },
+      "options": [
+        "De te dépêcher",
+        "De t'asseoir",
+        "D'entrer"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab13.q2",
+      "type": "qcm",
+      "question": "Écoute. Que te demande-t-on ?",
+      "ecoute": {
+        "cible": "Azzel!",
+        "audio": "audio/kab/kab-t7125664.mp3"
+      },
+      "options": [
+        "De courir",
+        "De marcher",
+        "De dormir"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab13.q3",
+      "type": "qcm",
+      "question": "Écoute. Où dois-tu monter ?",
+      "ecoute": {
+        "cible": "Ali ɣer lkar.",
+        "audio": "audio/kab/kab-t7360323.mp3"
+      },
+      "options": [
+        "Dans le bus",
+        "Dans le bateau",
+        "Dans la maison"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab13.q4",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Ččiɣ di lkaṛ.",
+        "audio": "audio/kab/kab-t8722031.mp3"
+      },
+      "options": [
+        "Elle a mangé dans le bus",
+        "Elle dort dans le bus",
+        "Elle monte dans le bus"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab13.q5",
+      "type": "qcm",
+      "question": "Comment dire « commence à courir » ?",
+      "options": [
+        {
+          "cible": "Bdu tazzla."
+        },
+        {
+          "cible": "Kemmel tazzla!"
+        },
+        {
+          "cible": "Beṛka tazzla."
+        }
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab13.q6",
+      "type": "ordre",
+      "fr": "Monte dans le bus.",
+      "phrase": {
+        "cible": "Ali ɣer lkar"
+      }
+    },
+    {
+      "id": "kab13.q7",
+      "type": "ordre",
+      "fr": "Dépêche-toi de rentrer à la maison.",
+      "phrase": {
+        "cible": "Ɣiwel s axxam"
+      }
+    },
+    {
+      "id": "kab13.q8",
+      "type": "association",
+      "paires": [
+        {
+          "gauche": "Ɣiwel!",
+          "droite": "Dépêche-toi !"
+        },
+        {
+          "gauche": "Azzel!",
+          "droite": "Cours !"
+        },
+        {
+          "gauche": "Ali ɣer lkar.",
+          "droite": "Monte dans le bus"
+        },
+        {
+          "gauche": "Ar tikkelt-nniḍen.",
+          "droite": "À la prochaine fois"
+        }
+      ]
+    }
+  ],
+  "repetition": [
+    "kab.vocab.transport.0001",
+    "kab.vocab.transport.0004",
+    "kab.vocab.transport.0006",
+    "kab.vocab.transport.0009",
+    "kab.vocab.transport.0013"
+  ],
+  "grammaire": [
+    {
+      "titre": "-d : vers ici",
+      "explication": "La petite particule « -d » ajoutée au verbe indique un mouvement vers celui qui parle : « azzel » (cours) devient « azzel-d » (cours vers moi), « ɣiwel » devient « ɣiwel-d ».",
+      "exemples": [
+        {
+          "cible": "Ɣiwel!",
+          "fr": "Dépêche-toi !"
+        },
+        {
+          "cible": "Ɣiwel-d.",
+          "fr": "Dépêche-toi de venir."
+        },
+        {
+          "cible": "Azzel!",
+          "fr": "Cours !"
+        },
+        {
+          "cible": "Azzel-d!",
+          "fr": "Cours vers moi !"
+        }
+      ]
+    },
+    {
+      "titre": "Ɣer, deg, di : vers, dans",
+      "explication": "« ɣer » = vers (« ali ɣer lkar » = monte vers/dans le bus). « deg » ou « di » = dans, à l'intérieur, pour dire où l'on est ou ce qu'on fait.",
+      "exemples": [
+        {
+          "cible": "Ali ɣer lkar.",
+          "fr": "Monte dans le bus."
+        },
+        {
+          "cible": "Ččiɣ di lkaṛ.",
+          "fr": "J'ai mangé dans le bus."
+        },
+        {
+          "cible": "Ṭṭseɣ deg lbabuṛ.",
+          "fr": "Je dors dans le bateau."
+        }
+      ]
+    },
+    {
+      "titre": "Bdu, kemmel, beṛka : commencer, continuer, arrêter",
+      "explication": "« bdu » = commence, « kemmel » = continue, « beṛka » = arrête, assez. Le mot « tazzla » (la course) suit.",
+      "exemples": [
+        {
+          "cible": "Bdu tazzla.",
+          "fr": "Commence à courir."
+        },
+        {
+          "cible": "Kemmel tazzla!",
+          "fr": "Continue de courir !"
+        },
+        {
+          "cible": "Beṛka tazzla.",
+          "fr": "Arrête de courir."
+        }
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "Vous prenez le bus. Choisis la bonne réponse, sans aide.",
+    "etapes": [
+      {
+        "id": "kab13.m1",
+        "type": "qcm",
+        "question": "Tu es en retard. Tu presses ton ami.",
+        "options": [
+          {
+            "cible": "Ɣiwel!"
+          },
+          {
+            "cible": "Qqim da."
+          },
+          {
+            "cible": "Ar tikkelt-nniḍen."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab13.m2",
+        "type": "qcm",
+        "question": "Tu dis de monter dans le bus.",
+        "options": [
+          {
+            "cible": "Ali ɣer lkar."
+          },
+          {
+            "cible": "Ali ɣer lbabuṛ!"
+          },
+          {
+            "cible": "Azzel!"
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab13.m3",
+        "type": "qcm",
+        "question": "Tu dis de continuer à courir.",
+        "options": [
+          {
+            "cible": "Kemmel tazzla!"
+          },
+          {
+            "cible": "Bdu tazzla."
+          },
+          {
+            "cible": "Beṛka tazzla."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab13.m4",
+        "type": "qcm",
+        "question": "Tu dis « à la prochaine fois ».",
+        "options": [
+          {
+            "cible": "Ar tikkelt-nniḍen."
+          },
+          {
+            "cible": "Ar tufat."
+          },
+          {
+            "cible": "Ɣiwel!"
+          }
+        ],
+        "reponse": 0
+      }
+    ]
+  }
+}

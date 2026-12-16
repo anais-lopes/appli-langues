@@ -1,0 +1,465 @@
+{
+  "type": "lecon",
+  "leconId": "kab.lecon.16",
+  "langue": "kab",
+  "numero": 16,
+  "titre": "Le temps qu'il fait",
+  "resume": "Parler de la météo et des saisons.",
+  "niveau": "A0",
+  "version": 1,
+  "emoji": "🌤️",
+  "situation": {
+    "contexte": "Tom et Mary discutent du temps qu'il fait et de l'été qui arrive.",
+    "objectif": "Savoir dire qu'il fait beau, chaud ou froid, parler du vent et nommer l'été et le printemps."
+  },
+  "personnages": [
+    {
+      "id": "mary",
+      "nom": "Mary",
+      "emoji": "👩"
+    },
+    {
+      "id": "tom",
+      "nom": "Tom",
+      "emoji": "👨"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "d01",
+      "personnage": "tom",
+      "cible": "Yelha lḥal.",
+      "fr": "Il fait beau.",
+      "audio": "audio/kab/kab-t10664564.mp3"
+    },
+    {
+      "id": "d02",
+      "personnage": "mary",
+      "cible": "Iεǧeb-iyi lḥal.",
+      "fr": "J'aime ce temps.",
+      "audio": "audio/kab/kab-t7744210.mp3"
+    },
+    {
+      "id": "d03",
+      "personnage": "tom",
+      "cible": "Yeḥma lḥal.",
+      "fr": "Il fait chaud.",
+      "audio": "audio/kab/kab-t11060227.mp3"
+    },
+    {
+      "id": "d04",
+      "personnage": "mary",
+      "cible": "Ḥemmleɣ anebdu.",
+      "fr": "J'aime l'été.",
+      "audio": "audio/kab/kab-t7373933.mp3"
+    },
+    {
+      "id": "d05",
+      "personnage": "tom",
+      "cible": "Qrib d anebdu.",
+      "fr": "L'été approche.",
+      "audio": "audio/kab/kab-t11487917.mp3"
+    },
+    {
+      "id": "d06",
+      "personnage": "mary",
+      "cible": "Ulac aḍu dayi.",
+      "fr": "Il n'y a pas de vent ici.",
+      "audio": "audio/kab/kab-t8465299.mp3"
+    },
+    {
+      "id": "d07",
+      "personnage": "tom",
+      "cible": "Ulac asemmiḍ.",
+      "fr": "Il ne fait pas froid.",
+      "audio": "audio/kab/kab-t9712763.mp3"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "kab.vocab.meteo.0001",
+      "cible": "Yelha lḥal.",
+      "fr": "il fait beau",
+      "audio": "audio/kab/kab-t10664564.mp3",
+      "note": "« lḥal » = le temps, la météo."
+    },
+    {
+      "id": "kab.vocab.meteo.0002",
+      "cible": "Yecbeḥ lḥal.",
+      "fr": "le temps est magnifique",
+      "audio": "audio/kab/kab-t11060252.mp3"
+    },
+    {
+      "id": "kab.vocab.meteo.0003",
+      "cible": "Iεǧeb-iyi lḥal.",
+      "fr": "j'aime ce temps (litt. le temps me plaît)",
+      "audio": "audio/kab/kab-t7744210.mp3"
+    },
+    {
+      "id": "kab.vocab.meteo.0004",
+      "cible": "Iɛǧeb-ak lḥal?",
+      "fr": "aimes-tu ce temps ? (à un homme)",
+      "audio": "audio/kab/kab-t9446445.mp3"
+    },
+    {
+      "id": "kab.vocab.meteo.0005",
+      "cible": "Yeḥma lḥal.",
+      "fr": "il fait chaud",
+      "audio": "audio/kab/kab-t11060227.mp3"
+    },
+    {
+      "id": "kab.vocab.meteo.0006",
+      "cible": "Mazal yeḥma.",
+      "fr": "il fait encore chaud",
+      "audio": "audio/kab/kab-t7306463.mp3"
+    },
+    {
+      "id": "kab.vocab.meteo.0007",
+      "cible": "D asemmiḍ.",
+      "fr": "il fait froid",
+      "audio": "audio/kab/kab-t7087362.mp3",
+      "note": "« asemmiḍ » = le froid."
+    },
+    {
+      "id": "kab.vocab.meteo.0008",
+      "cible": "D asemmiḍ dayi.",
+      "fr": "il fait froid ici",
+      "audio": "audio/kab/kab-t8123105.mp3"
+    },
+    {
+      "id": "kab.vocab.meteo.0009",
+      "cible": "Ulac asemmiḍ.",
+      "fr": "il ne fait pas froid",
+      "audio": "audio/kab/kab-t9712763.mp3"
+    },
+    {
+      "id": "kab.vocab.meteo.0010",
+      "cible": "Semmeḍ lḥal.",
+      "fr": "le temps se refroidit",
+      "audio": "audio/kab/kab-t6718503.mp3"
+    },
+    {
+      "id": "kab.vocab.meteo.0011",
+      "cible": "Yella waḍu?",
+      "fr": "y a-t-il du vent ?",
+      "audio": "audio/kab/kab-t9472326.mp3",
+      "note": "« aḍu » = le vent."
+    },
+    {
+      "id": "kab.vocab.meteo.0012",
+      "cible": "Yekkat waḍu.",
+      "fr": "le vent souffle",
+      "audio": "audio/kab/kab-t7356392.mp3"
+    },
+    {
+      "id": "kab.vocab.meteo.0013",
+      "cible": "Yeqwa waḍu.",
+      "fr": "le vent est fort",
+      "audio": "audio/kab/kab-t7120073.mp3"
+    },
+    {
+      "id": "kab.vocab.meteo.0014",
+      "cible": "Ulac aḍu dayi.",
+      "fr": "il n'y a pas de vent ici",
+      "audio": "audio/kab/kab-t8465299.mp3"
+    },
+    {
+      "id": "kab.vocab.meteo.0015",
+      "cible": "Qrib d anebdu.",
+      "fr": "l'été approche",
+      "audio": "audio/kab/kab-t11487917.mp3",
+      "note": "« anebdu » = l'été."
+    },
+    {
+      "id": "kab.vocab.meteo.0016",
+      "cible": "Qrib d tafsut.",
+      "fr": "le printemps approche",
+      "audio": "audio/kab/kab-t7836491.mp3",
+      "note": "« tafsut » = le printemps."
+    },
+    {
+      "id": "kab.vocab.meteo.0017",
+      "cible": "Urεad d tafsut.",
+      "fr": "ce n'est pas encore le printemps",
+      "audio": "audio/kab/kab-t11705428.mp3"
+    },
+    {
+      "id": "kab.vocab.meteo.0018",
+      "cible": "Ḥemmleɣ anebdu.",
+      "fr": "j'aime l'été",
+      "audio": "audio/kab/kab-t7373933.mp3"
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "kab16.q1",
+      "type": "qcm",
+      "question": "Écoute. Quel temps fait-il ?",
+      "ecoute": {
+        "cible": "Yeḥma lḥal.",
+        "audio": "audio/kab/kab-t11060227.mp3"
+      },
+      "options": [
+        "Il fait chaud",
+        "Il fait froid",
+        "Il y a du vent"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab16.q2",
+      "type": "qcm",
+      "question": "Écoute. Quel temps fait-il ?",
+      "ecoute": {
+        "cible": "D asemmiḍ.",
+        "audio": "audio/kab/kab-t7087362.mp3"
+      },
+      "options": [
+        "Il fait froid",
+        "Il fait chaud",
+        "Il fait beau"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab16.q3",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Yeqwa waḍu.",
+        "audio": "audio/kab/kab-t7120073.mp3"
+      },
+      "options": [
+        "Le vent est fort",
+        "Il n'y a pas de vent",
+        "Le vent se calme"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab16.q4",
+      "type": "qcm",
+      "question": "Écoute. Quelle saison approche ?",
+      "ecoute": {
+        "cible": "Qrib d tafsut.",
+        "audio": "audio/kab/kab-t7836491.mp3"
+      },
+      "options": [
+        "Le printemps",
+        "L'été",
+        "L'hiver"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab16.q5",
+      "type": "qcm",
+      "question": "Comment dire « il fait beau » ?",
+      "options": [
+        {
+          "cible": "Yelha lḥal."
+        },
+        {
+          "cible": "D asemmiḍ."
+        },
+        {
+          "cible": "Yeḥma lḥal."
+        }
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab16.q6",
+      "type": "ordre",
+      "fr": "Il fait chaud.",
+      "phrase": {
+        "cible": "Yeḥma lḥal"
+      }
+    },
+    {
+      "id": "kab16.q7",
+      "type": "ordre",
+      "fr": "L'été approche.",
+      "phrase": {
+        "cible": "Qrib d anebdu"
+      }
+    },
+    {
+      "id": "kab16.q8",
+      "type": "association",
+      "paires": [
+        {
+          "gauche": "Yelha lḥal.",
+          "droite": "Il fait beau"
+        },
+        {
+          "gauche": "Yeḥma lḥal.",
+          "droite": "Il fait chaud"
+        },
+        {
+          "gauche": "D asemmiḍ.",
+          "droite": "Il fait froid"
+        },
+        {
+          "gauche": "Qrib d anebdu.",
+          "droite": "L'été approche"
+        }
+      ]
+    }
+  ],
+  "repetition": [
+    "kab.vocab.meteo.0001",
+    "kab.vocab.meteo.0005",
+    "kab.vocab.meteo.0007",
+    "kab.vocab.meteo.0011",
+    "kab.vocab.meteo.0015",
+    "kab.vocab.meteo.0016"
+  ],
+  "grammaire": [
+    {
+      "titre": "Lḥal : le temps qu'il fait",
+      "explication": "« lḥal » veut dire le temps, la météo. On lui associe un verbe qui dit comment il est : « yelha » (bon), « yecbeḥ » (beau), « yeḥma » (chaud).",
+      "exemples": [
+        {
+          "cible": "Yelha lḥal.",
+          "fr": "Il fait beau."
+        },
+        {
+          "cible": "Yecbeḥ lḥal.",
+          "fr": "Le temps est magnifique."
+        },
+        {
+          "cible": "Yeḥma lḥal.",
+          "fr": "Il fait chaud."
+        }
+      ]
+    },
+    {
+      "titre": "Qrib d ..., urεad d ... : bientôt, pas encore",
+      "explication": "« qrib d » = c'est bientôt : « qrib d anebdu » = l'été approche. « urεad d » = ce n'est pas encore : « urεad d tafsut » = ce n'est pas encore le printemps.",
+      "exemples": [
+        {
+          "cible": "Qrib d anebdu.",
+          "fr": "L'été approche."
+        },
+        {
+          "cible": "Qrib d tafsut.",
+          "fr": "Le printemps approche."
+        },
+        {
+          "cible": "Urεad d tafsut.",
+          "fr": "Ce n'est pas encore le printemps."
+        }
+      ]
+    },
+    {
+      "titre": "Ulac ... : il n'y a pas de",
+      "explication": "« ulac » dit qu'il n'y a pas quelque chose : « ulac asemmiḍ » = il ne fait pas froid, « ulac aḍu dayi » = il n'y a pas de vent ici. « dayi » = ici.",
+      "exemples": [
+        {
+          "cible": "Ulac asemmiḍ.",
+          "fr": "Il ne fait pas froid."
+        },
+        {
+          "cible": "Ulac aḍu dayi.",
+          "fr": "Il n'y a pas de vent ici."
+        },
+        {
+          "cible": "D asemmiḍ dayi.",
+          "fr": "Il fait froid ici."
+        }
+      ]
+    },
+    {
+      "titre": "Iεǧeb-iyi, iɛǧeb-ak : cela me plaît, te plaît",
+      "explication": "« iɛǧeb » = plaire. On y ajoute « -iyi » (me), « -ak » (te, homme), « -am » (te, femme) : « iεǧeb-iyi lḥal » = ce temps me plaît.",
+      "exemples": [
+        {
+          "cible": "Iεǧeb-iyi lḥal.",
+          "fr": "J'aime ce temps."
+        },
+        {
+          "cible": "Iɛǧeb-ak lḥal?",
+          "fr": "Aimes-tu ce temps ? (homme)"
+        },
+        {
+          "cible": "Iɛǧeb-am lḥal?",
+          "fr": "Aimes-tu ce temps ? (femme)"
+        }
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "On parle de la météo. Choisis la bonne réponse, sans aide.",
+    "etapes": [
+      {
+        "id": "kab16.m1",
+        "type": "qcm",
+        "question": "Tu dis qu'il fait beau.",
+        "options": [
+          {
+            "cible": "Yelha lḥal."
+          },
+          {
+            "cible": "D asemmiḍ."
+          },
+          {
+            "cible": "Yeqwa waḍu."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab16.m2",
+        "type": "qcm",
+        "question": "Tu dis qu'il fait froid.",
+        "options": [
+          {
+            "cible": "D asemmiḍ."
+          },
+          {
+            "cible": "Yeḥma lḥal."
+          },
+          {
+            "cible": "Ulac asemmiḍ."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab16.m3",
+        "type": "qcm",
+        "question": "Tu dis que l'été approche.",
+        "options": [
+          {
+            "cible": "Qrib d anebdu."
+          },
+          {
+            "cible": "Qrib d tafsut."
+          },
+          {
+            "cible": "Ḥemmleɣ anebdu."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab16.m4",
+        "type": "qcm",
+        "question": "Tu dis qu'il n'y a pas de vent ici.",
+        "options": [
+          {
+            "cible": "Ulac aḍu dayi."
+          },
+          {
+            "cible": "Yekkat waḍu."
+          },
+          {
+            "cible": "Yella waḍu?"
+          }
+        ],
+        "reponse": 0
+      }
+    ]
+  }
+}
