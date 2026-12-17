@@ -1,8 +1,8 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { db } from '../db/db';
 import { exportBackup, importBackup, parseBackup } from '../db/backup';
 import { useTheme, type Theme } from '../theme';
-import { driveConfigure, etatSynchro, synchroniser } from '../sync/googleDrive';
+import { driveConfigure, etatSynchro, prechargerGoogle, synchroniser } from '../sync/googleDrive';
 
 function ilYA(ms: number): string {
   const s = Math.round((Date.now() - ms) / 1000);
@@ -26,6 +26,10 @@ export function Reglages() {
   const [etat, setEtat] = useState(etatSynchro());
   const [mdp, setMdp] = useState('');
   const [confirmation, setConfirmation] = useState('');
+
+  useEffect(() => {
+    prechargerGoogle();
+  }, []);
 
   // tant qu'aucune synchro n'a réussi sur cet appareil, on demande de confirmer le mot de passe
   const premiere = etat === null;
