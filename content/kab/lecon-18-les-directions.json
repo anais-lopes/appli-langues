@@ -1,0 +1,432 @@
+{
+  "type": "lecon",
+  "leconId": "kab.lecon.18",
+  "langue": "kab",
+  "numero": 18,
+  "titre": "Les directions",
+  "resume": "Demander son chemin et indiquer où aller.",
+  "niveau": "A0",
+  "version": 1,
+  "emoji": "🧭",
+  "situation": {
+    "contexte": "Tom est perdu. Mary lui explique le chemin.",
+    "objectif": "Comprendre « tout droit », « devant », « derrière » et dire où l'on est."
+  },
+  "personnages": [
+    {
+      "id": "mary",
+      "nom": "Mary",
+      "emoji": "👩"
+    },
+    {
+      "id": "tom",
+      "nom": "Tom",
+      "emoji": "👨"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "d01",
+      "personnage": "tom",
+      "cible": "Mel abrid.",
+      "fr": "Montre-moi le chemin.",
+      "audio": "audio/kab/kab-t8357440.mp3"
+    },
+    {
+      "id": "d02",
+      "personnage": "mary",
+      "cible": "Ddu ar zdat.",
+      "fr": "Va tout droit.",
+      "audio": "audio/kab/kab-t7081928.mp3"
+    },
+    {
+      "id": "d03",
+      "personnage": "tom",
+      "cible": "Aql-i d abrid.",
+      "fr": "Je suis sur le chemin.",
+      "audio": "audio/kab/kab-t10054217.mp3"
+    },
+    {
+      "id": "d04",
+      "personnage": "mary",
+      "cible": "Zger abrid!",
+      "fr": "Traverse la route !",
+      "audio": "audio/kab/kab-t7013981.mp3"
+    },
+    {
+      "id": "d05",
+      "personnage": "tom",
+      "cible": "Wali zdat-k.",
+      "fr": "Regarde devant toi.",
+      "audio": "audio/kab/kab-t7257115.mp3"
+    },
+    {
+      "id": "d06",
+      "personnage": "mary",
+      "cible": "Muqel deffir-k.",
+      "fr": "Regarde derrière toi.",
+      "audio": "audio/kab/kab-t7057621.mp3"
+    },
+    {
+      "id": "d07",
+      "personnage": "tom",
+      "cible": "Aql-iyi sufella.",
+      "fr": "Je suis en haut.",
+      "audio": "audio/kab/kab-t7461810.mp3"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "kab.vocab.direction.0001",
+      "cible": "Mel abrid.",
+      "fr": "montre le chemin",
+      "audio": "audio/kab/kab-t8357440.mp3",
+      "note": "« abrid » = chemin, route."
+    },
+    {
+      "id": "kab.vocab.direction.0002",
+      "cible": "Ssken abrid.",
+      "fr": "montre la route",
+      "audio": "audio/kab/kab-t8357439.mp3"
+    },
+    {
+      "id": "kab.vocab.direction.0003",
+      "cible": "Ddu ar zdat.",
+      "fr": "va tout droit (litt. va devant)",
+      "audio": "audio/kab/kab-t7081928.mp3",
+      "note": "« zdat » = devant."
+    },
+    {
+      "id": "kab.vocab.direction.0004",
+      "cible": "Ddut ar zdat!",
+      "fr": "allez tout droit (à plusieurs)",
+      "audio": "audio/kab/kab-t10634143.mp3"
+    },
+    {
+      "id": "kab.vocab.direction.0005",
+      "cible": "Kemmel ar zdat!",
+      "fr": "continue tout droit !",
+      "audio": "audio/kab/kab-t7081931.mp3"
+    },
+    {
+      "id": "kab.vocab.direction.0006",
+      "cible": "Uɣal ar deffir!",
+      "fr": "reviens en arrière !",
+      "audio": "audio/kab/kab-t7081637.mp3",
+      "note": "« deffir » = derrière."
+    },
+    {
+      "id": "kab.vocab.direction.0007",
+      "cible": "Zger abrid!",
+      "fr": "traverse la route !",
+      "audio": "audio/kab/kab-t7013981.mp3"
+    },
+    {
+      "id": "kab.vocab.direction.0008",
+      "cible": "Qqim zdat.",
+      "fr": "assieds-toi devant",
+      "audio": "audio/kab/kab-t7256893.mp3"
+    },
+    {
+      "id": "kab.vocab.direction.0009",
+      "cible": "Wali zdat-k.",
+      "fr": "regarde devant toi (à un homme)",
+      "audio": "audio/kab/kab-t7257115.mp3"
+    },
+    {
+      "id": "kab.vocab.direction.0010",
+      "cible": "Wali zdat-m.",
+      "fr": "regarde devant toi (à une femme)",
+      "audio": "audio/kab/kab-t7257116.mp3"
+    },
+    {
+      "id": "kab.vocab.direction.0011",
+      "cible": "Muqel deffir-k.",
+      "fr": "regarde derrière toi",
+      "audio": "audio/kab/kab-t7057621.mp3"
+    },
+    {
+      "id": "kab.vocab.direction.0012",
+      "cible": "Aql-i d abrid.",
+      "fr": "je suis sur le chemin",
+      "audio": "audio/kab/kab-t10054217.mp3"
+    },
+    {
+      "id": "kab.vocab.direction.0013",
+      "cible": "Aql-iyi sufella.",
+      "fr": "je suis en haut",
+      "audio": "audio/kab/kab-t7461810.mp3",
+      "note": "« sufella » = en haut."
+    },
+    {
+      "id": "kab.vocab.direction.0014",
+      "cible": "Qqim zdeffir.",
+      "fr": "assieds-toi derrière",
+      "audio": "audio/kab/kab-t7183260.mp3"
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "kab18.q1",
+      "type": "qcm",
+      "question": "Écoute. Que faut-il faire ?",
+      "ecoute": {
+        "cible": "Ddu ar zdat.",
+        "audio": "audio/kab/kab-t7081928.mp3"
+      },
+      "options": [
+        "Aller tout droit",
+        "Revenir en arrière",
+        "Traverser la route"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab18.q2",
+      "type": "qcm",
+      "question": "Écoute. Que faut-il faire ?",
+      "ecoute": {
+        "cible": "Uɣal ar deffir!",
+        "audio": "audio/kab/kab-t7081637.mp3"
+      },
+      "options": [
+        "Revenir en arrière",
+        "Aller tout droit",
+        "S'asseoir devant"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab18.q3",
+      "type": "qcm",
+      "question": "Écoute. Que faut-il faire ?",
+      "ecoute": {
+        "cible": "Zger abrid!",
+        "audio": "audio/kab/kab-t7013981.mp3"
+      },
+      "options": [
+        "Traverser la route",
+        "Montrer le chemin",
+        "Aller tout droit"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab18.q4",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Aql-iyi sufella.",
+        "audio": "audio/kab/kab-t7461810.mp3"
+      },
+      "options": [
+        "Je suis en haut",
+        "Je suis sur le chemin",
+        "Je suis derrière"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab18.q5",
+      "type": "qcm",
+      "question": "Comment dire « regarde derrière toi » ?",
+      "options": [
+        {
+          "cible": "Muqel deffir-k."
+        },
+        {
+          "cible": "Wali zdat-k."
+        },
+        {
+          "cible": "Ddu ar zdat."
+        }
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab18.q6",
+      "type": "ordre",
+      "fr": "Va tout droit.",
+      "phrase": {
+        "cible": "Ddu ar zdat"
+      }
+    },
+    {
+      "id": "kab18.q7",
+      "type": "ordre",
+      "fr": "Montre le chemin.",
+      "phrase": {
+        "cible": "Mel abrid"
+      }
+    },
+    {
+      "id": "kab18.q8",
+      "type": "association",
+      "paires": [
+        {
+          "gauche": "Ddu ar zdat.",
+          "droite": "Va tout droit"
+        },
+        {
+          "gauche": "Uɣal ar deffir!",
+          "droite": "Reviens en arrière"
+        },
+        {
+          "gauche": "Zger abrid!",
+          "droite": "Traverse la route"
+        },
+        {
+          "gauche": "Mel abrid.",
+          "droite": "Montre le chemin"
+        }
+      ]
+    }
+  ],
+  "repetition": [
+    "kab.vocab.direction.0001",
+    "kab.vocab.direction.0003",
+    "kab.vocab.direction.0006",
+    "kab.vocab.direction.0007",
+    "kab.vocab.direction.0011",
+    "kab.vocab.direction.0013"
+  ],
+  "grammaire": [
+    {
+      "titre": "Zdat / deffir : devant, derrière",
+      "explication": "« zdat » = devant, « deffir » = derrière. On y colle « -k » (toi, homme), « -m » (toi, femme) : « zdat-k » = devant toi, « deffir-k » = derrière toi.",
+      "exemples": [
+        {
+          "cible": "Wali zdat-k.",
+          "fr": "Regarde devant toi."
+        },
+        {
+          "cible": "Wali zdat-m.",
+          "fr": "Regarde devant toi. (femme)"
+        },
+        {
+          "cible": "Muqel deffir-k.",
+          "fr": "Regarde derrière toi."
+        }
+      ]
+    },
+    {
+      "titre": "Ar : vers, jusqu'à",
+      "explication": "« ar zdat » = vers l'avant, « ar deffir » = vers l'arrière. Avec « ddu » (va), on dit « va tout droit ».",
+      "exemples": [
+        {
+          "cible": "Ddu ar zdat.",
+          "fr": "Va tout droit."
+        },
+        {
+          "cible": "Uɣal ar deffir!",
+          "fr": "Reviens en arrière !"
+        },
+        {
+          "cible": "Kemmel ar zdat!",
+          "fr": "Continue tout droit !"
+        }
+      ]
+    },
+    {
+      "titre": "Un ordre, plusieurs personnes",
+      "explication": "On ajoute « -t » quand on parle à plusieurs : « ddu » (toi) → « ddut » (vous).",
+      "exemples": [
+        {
+          "cible": "Ddu ar zdat.",
+          "fr": "Va tout droit."
+        },
+        {
+          "cible": "Ddut ar zdat!",
+          "fr": "Allez tout droit !"
+        }
+      ]
+    },
+    {
+      "titre": "Aql-i : me voici",
+      "explication": "« aql-i » = je suis là, me voici : « aql-i d abrid » = je suis sur le chemin ; « aql-iyi sufella » = je suis en haut.",
+      "exemples": [
+        {
+          "cible": "Aql-i d abrid.",
+          "fr": "Je suis sur le chemin."
+        },
+        {
+          "cible": "Aql-iyi sufella.",
+          "fr": "Je suis en haut."
+        }
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "Tu guides un ami dans la rue. Choisis la bonne réponse, sans aide.",
+    "etapes": [
+      {
+        "id": "kab18.m1",
+        "type": "qcm",
+        "question": "Tu dis à quelqu'un d'aller tout droit.",
+        "options": [
+          {
+            "cible": "Ddu ar zdat."
+          },
+          {
+            "cible": "Uɣal ar deffir!"
+          },
+          {
+            "cible": "Zger abrid!"
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab18.m2",
+        "type": "qcm",
+        "question": "Tu dis à quelqu'un de revenir en arrière.",
+        "options": [
+          {
+            "cible": "Uɣal ar deffir!"
+          },
+          {
+            "cible": "Kemmel ar zdat!"
+          },
+          {
+            "cible": "Mel abrid."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab18.m3",
+        "type": "qcm",
+        "question": "Tu dis à quelqu'un de traverser la route.",
+        "options": [
+          {
+            "cible": "Zger abrid!"
+          },
+          {
+            "cible": "Ssken abrid."
+          },
+          {
+            "cible": "Aql-i d abrid."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab18.m4",
+        "type": "qcm",
+        "question": "Tu dis à un groupe d'aller tout droit.",
+        "options": [
+          {
+            "cible": "Ddut ar zdat!"
+          },
+          {
+            "cible": "Ddu ar zdat."
+          },
+          {
+            "cible": "Uɣal ar deffir!"
+          }
+        ],
+        "reponse": 0
+      }
+    ]
+  }
+}

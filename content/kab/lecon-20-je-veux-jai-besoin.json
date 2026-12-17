@@ -1,0 +1,443 @@
+{
+  "type": "lecon",
+  "leconId": "kab.lecon.20",
+  "langue": "kab",
+  "numero": 20,
+  "titre": "Je veux, j'ai besoin",
+  "resume": "Dire ce que l'on veut, ce dont on a besoin et ce que l'on doit faire.",
+  "niveau": "A0",
+  "version": 1,
+  "emoji": "🙋",
+  "situation": {
+    "contexte": "Mary et Tom font des choix et disent ce dont ils ont besoin.",
+    "objectif": "Utiliser « je veux », « j'ai besoin de », « il faut » et « je ne peux pas »."
+  },
+  "personnages": [
+    {
+      "id": "mary",
+      "nom": "Mary",
+      "emoji": "👩"
+    },
+    {
+      "id": "tom",
+      "nom": "Tom",
+      "emoji": "👨"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "d01",
+      "personnage": "tom",
+      "cible": "Bɣiɣ wagi.",
+      "fr": "Je veux celui-ci.",
+      "audio": "audio/kab/kab-t8713068.mp3"
+    },
+    {
+      "id": "d02",
+      "personnage": "mary",
+      "cible": "Bɣiɣ ta.",
+      "fr": "Je veux celle-ci.",
+      "audio": "audio/kab/kab-t8713024.mp3"
+    },
+    {
+      "id": "d03",
+      "personnage": "tom",
+      "cible": "Ḥwaǧeɣ aman.",
+      "fr": "J'ai besoin d'eau.",
+      "audio": "audio/kab/kab-t9466644.mp3"
+    },
+    {
+      "id": "d04",
+      "personnage": "mary",
+      "cible": "Ḥwaǧeɣ učči.",
+      "fr": "J'ai besoin de nourriture.",
+      "audio": "audio/kab/kab-t7204637.mp3"
+    },
+    {
+      "id": "d05",
+      "personnage": "tom",
+      "cible": "Bɣiɣ ugar.",
+      "fr": "J'en veux plus.",
+      "audio": "audio/kab/kab-t8922673.mp3"
+    },
+    {
+      "id": "d06",
+      "personnage": "mary",
+      "cible": "Ilaq akter.",
+      "fr": "Il en faut plus.",
+      "audio": "audio/kab/kab-t7013984.mp3"
+    },
+    {
+      "id": "d07",
+      "personnage": "tom",
+      "cible": "Ur zmireɣ.",
+      "fr": "Je ne peux pas.",
+      "audio": "audio/kab/kab-t7141778.mp3"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "kab.vocab.vouloir.0001",
+      "cible": "Bɣiɣ wagi.",
+      "fr": "je veux celui-ci",
+      "audio": "audio/kab/kab-t8713068.mp3",
+      "note": "« bɣiɣ » = je veux."
+    },
+    {
+      "id": "kab.vocab.vouloir.0002",
+      "cible": "Bɣiɣ ta.",
+      "fr": "je veux celle-ci",
+      "audio": "audio/kab/kab-t8713024.mp3"
+    },
+    {
+      "id": "kab.vocab.vouloir.0003",
+      "cible": "Bɣiɣ tagi.",
+      "fr": "je veux celle-ci (autre mot)",
+      "audio": "audio/kab/kab-t8713032.mp3"
+    },
+    {
+      "id": "kab.vocab.vouloir.0004",
+      "cible": "Bɣiɣ ugar.",
+      "fr": "j'en veux plus",
+      "audio": "audio/kab/kab-t8922673.mp3"
+    },
+    {
+      "id": "kab.vocab.vouloir.0005",
+      "cible": "Bɣiɣ kullec.",
+      "fr": "je veux tout",
+      "audio": "audio/kab/kab-t9354308.mp3"
+    },
+    {
+      "id": "kab.vocab.vouloir.0006",
+      "cible": "Bɣiɣ-k!",
+      "fr": "je t'aime / je te veux (à un homme)",
+      "audio": "audio/kab/kab-t9519899.mp3"
+    },
+    {
+      "id": "kab.vocab.vouloir.0007",
+      "cible": "Bɣiɣ ad dduɣ.",
+      "fr": "je veux y aller",
+      "audio": "audio/kab/kab-t8085593.mp3"
+    },
+    {
+      "id": "kab.vocab.vouloir.0008",
+      "cible": "Ḥwaǧeɣ aya.",
+      "fr": "j'ai besoin de cela",
+      "audio": "audio/kab/kab-t9450710.mp3",
+      "note": "« ḥwaǧeɣ » = j'ai besoin de."
+    },
+    {
+      "id": "kab.vocab.vouloir.0009",
+      "cible": "Ḥwaǧeɣ aman.",
+      "fr": "j'ai besoin d'eau",
+      "audio": "audio/kab/kab-t9466644.mp3"
+    },
+    {
+      "id": "kab.vocab.vouloir.0010",
+      "cible": "Ḥwaǧeɣ učči.",
+      "fr": "j'ai besoin de nourriture",
+      "audio": "audio/kab/kab-t7204637.mp3"
+    },
+    {
+      "id": "kab.vocab.vouloir.0011",
+      "cible": "Ḥwaǧeɣ tafat.",
+      "fr": "j'ai besoin de lumière",
+      "audio": "audio/kab/kab-t9057748.mp3"
+    },
+    {
+      "id": "kab.vocab.vouloir.0012",
+      "cible": "Ḥwaǧeɣ-k.",
+      "fr": "j'ai besoin de toi (à un homme)",
+      "audio": "audio/kab/kab-t8319389.mp3"
+    },
+    {
+      "id": "kab.vocab.vouloir.0013",
+      "cible": "Ilaq akter.",
+      "fr": "il en faut plus",
+      "audio": "audio/kab/kab-t7013984.mp3",
+      "note": "« ilaq » = il faut."
+    },
+    {
+      "id": "kab.vocab.vouloir.0014",
+      "cible": "Ilaq ad ɣṛeɣ.",
+      "fr": "je dois lire / étudier",
+      "audio": "audio/kab/kab-t7316391.mp3"
+    },
+    {
+      "id": "kab.vocab.vouloir.0015",
+      "cible": "Tzemreḍ.",
+      "fr": "tu peux",
+      "audio": "audio/kab/kab-t7351050.mp3"
+    },
+    {
+      "id": "kab.vocab.vouloir.0016",
+      "cible": "Ur zmireɣ.",
+      "fr": "je ne peux pas",
+      "audio": "audio/kab/kab-t7141778.mp3"
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "kab20.q1",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Ḥwaǧeɣ aman.",
+        "audio": "audio/kab/kab-t9466644.mp3"
+      },
+      "options": [
+        "J'ai besoin d'eau",
+        "J'ai besoin de nourriture",
+        "Je veux tout"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab20.q2",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Ḥwaǧeɣ učči.",
+        "audio": "audio/kab/kab-t7204637.mp3"
+      },
+      "options": [
+        "J'ai besoin de nourriture",
+        "J'ai besoin d'eau",
+        "Je ne peux pas"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab20.q3",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Bɣiɣ ugar.",
+        "audio": "audio/kab/kab-t8922673.mp3"
+      },
+      "options": [
+        "J'en veux plus",
+        "Je veux tout",
+        "Je veux celui-ci"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab20.q4",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Ur zmireɣ.",
+        "audio": "audio/kab/kab-t7141778.mp3"
+      },
+      "options": [
+        "Je ne peux pas",
+        "Tu peux",
+        "Il en faut plus"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab20.q5",
+      "type": "qcm",
+      "question": "Comment dire « je veux tout » ?",
+      "options": [
+        {
+          "cible": "Bɣiɣ kullec."
+        },
+        {
+          "cible": "Bɣiɣ ugar."
+        },
+        {
+          "cible": "Bɣiɣ wagi."
+        }
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab20.q6",
+      "type": "ordre",
+      "fr": "J'ai besoin d'eau.",
+      "phrase": {
+        "cible": "Ḥwaǧeɣ aman"
+      }
+    },
+    {
+      "id": "kab20.q7",
+      "type": "ordre",
+      "fr": "Je veux celui-ci.",
+      "phrase": {
+        "cible": "Bɣiɣ wagi"
+      }
+    },
+    {
+      "id": "kab20.q8",
+      "type": "association",
+      "paires": [
+        {
+          "gauche": "Ḥwaǧeɣ aman.",
+          "droite": "J'ai besoin d'eau"
+        },
+        {
+          "gauche": "Bɣiɣ wagi.",
+          "droite": "Je veux celui-ci"
+        },
+        {
+          "gauche": "Ur zmireɣ.",
+          "droite": "Je ne peux pas"
+        },
+        {
+          "gauche": "Ilaq akter.",
+          "droite": "Il en faut plus"
+        }
+      ]
+    }
+  ],
+  "repetition": [
+    "kab.vocab.vouloir.0001",
+    "kab.vocab.vouloir.0004",
+    "kab.vocab.vouloir.0005",
+    "kab.vocab.vouloir.0009",
+    "kab.vocab.vouloir.0013",
+    "kab.vocab.vouloir.0016"
+  ],
+  "grammaire": [
+    {
+      "titre": "Bɣiɣ : je veux",
+      "explication": "« bɣiɣ » + ce qu'on veut : « bɣiɣ ugar » = j'en veux plus, « bɣiɣ kullec » = je veux tout. Pour « celui-ci » : « wagi » (masculin), « tagi » (féminin).",
+      "exemples": [
+        {
+          "cible": "Bɣiɣ wagi.",
+          "fr": "Je veux celui-ci."
+        },
+        {
+          "cible": "Bɣiɣ tagi.",
+          "fr": "Je veux celle-ci."
+        },
+        {
+          "cible": "Bɣiɣ kullec.",
+          "fr": "Je veux tout."
+        }
+      ]
+    },
+    {
+      "titre": "Ḥwaǧeɣ : j'ai besoin de",
+      "explication": "« ḥwaǧeɣ » + le nom : « ḥwaǧeɣ aman » = j'ai besoin d'eau. On peut coller « -k » (toi, homme) ou « -kem » (toi, femme).",
+      "exemples": [
+        {
+          "cible": "Ḥwaǧeɣ aman.",
+          "fr": "J'ai besoin d'eau."
+        },
+        {
+          "cible": "Ḥwaǧeɣ učči.",
+          "fr": "J'ai besoin de nourriture."
+        },
+        {
+          "cible": "Ḥwaǧeɣ-k.",
+          "fr": "J'ai besoin de toi."
+        }
+      ]
+    },
+    {
+      "titre": "Ilaq : il faut",
+      "explication": "« ilaq » = il faut. Avec « ad » + verbe on dit ce qu'il faut faire : « ilaq ad ɣṛeɣ » = je dois lire.",
+      "exemples": [
+        {
+          "cible": "Ilaq akter.",
+          "fr": "Il en faut plus."
+        },
+        {
+          "cible": "Ilaq ad ɣṛeɣ.",
+          "fr": "Je dois lire."
+        }
+      ]
+    },
+    {
+      "titre": "Zemreɣ, ur zmireɣ : pouvoir",
+      "explication": "« tzemreḍ » = tu peux. « ur zmireɣ » = je ne peux pas : « ur » devant le verbe pour nier.",
+      "exemples": [
+        {
+          "cible": "Tzemreḍ.",
+          "fr": "Tu peux."
+        },
+        {
+          "cible": "Ur zmireɣ.",
+          "fr": "Je ne peux pas."
+        }
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "Tu fais tes choix. Choisis la bonne réponse, sans aide.",
+    "etapes": [
+      {
+        "id": "kab20.m1",
+        "type": "qcm",
+        "question": "Tu dis que tu veux celui-ci.",
+        "options": [
+          {
+            "cible": "Bɣiɣ wagi."
+          },
+          {
+            "cible": "Bɣiɣ ta."
+          },
+          {
+            "cible": "Bɣiɣ kullec."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab20.m2",
+        "type": "qcm",
+        "question": "Tu dis que tu as besoin d'eau.",
+        "options": [
+          {
+            "cible": "Ḥwaǧeɣ aman."
+          },
+          {
+            "cible": "Ḥwaǧeɣ učči."
+          },
+          {
+            "cible": "Ḥwaǧeɣ tafat."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab20.m3",
+        "type": "qcm",
+        "question": "Tu dis que tu ne peux pas.",
+        "options": [
+          {
+            "cible": "Ur zmireɣ."
+          },
+          {
+            "cible": "Tzemreḍ."
+          },
+          {
+            "cible": "Ilaq akter."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab20.m4",
+        "type": "qcm",
+        "question": "Tu dis que tu en veux plus.",
+        "options": [
+          {
+            "cible": "Bɣiɣ ugar."
+          },
+          {
+            "cible": "Bɣiɣ kullec."
+          },
+          {
+            "cible": "Bɣiɣ wagi."
+          }
+        ],
+        "reponse": 0
+      }
+    ]
+  }
+}

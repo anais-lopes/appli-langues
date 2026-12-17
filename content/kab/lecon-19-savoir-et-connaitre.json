@@ -1,0 +1,456 @@
+{
+  "type": "lecon",
+  "leconId": "kab.lecon.19",
+  "langue": "kab",
+  "numero": 19,
+  "titre": "Savoir et connaître",
+  "resume": "Dire qu'on sait, qu'on connaît quelqu'un, et essayer.",
+  "niveau": "A0",
+  "version": 1,
+  "emoji": "💡",
+  "situation": {
+    "contexte": "Tom et Mary font connaissance et parlent de ce qu'ils savent déjà.",
+    "objectif": "Dire « je sais », « je te connais », « déjà » et « pas encore », et dire « essaie »."
+  },
+  "personnages": [
+    {
+      "id": "mary",
+      "nom": "Mary",
+      "emoji": "👩"
+    },
+    {
+      "id": "tom",
+      "nom": "Tom",
+      "emoji": "👨"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "d01",
+      "personnage": "mary",
+      "cible": "Isem-ik?",
+      "fr": "Ton prénom ?",
+      "audio": "audio/kab/kab-t7038250.mp3"
+    },
+    {
+      "id": "d02",
+      "personnage": "tom",
+      "cible": "Isem-iw Tom.",
+      "fr": "Je m'appelle Tom.",
+      "audio": "audio/kab/kab-t8062754.mp3"
+    },
+    {
+      "id": "d03",
+      "personnage": "mary",
+      "cible": "Ssneɣ-k.",
+      "fr": "Je te connais.",
+      "audio": "audio/kab/kab-t7216614.mp3"
+    },
+    {
+      "id": "d04",
+      "personnage": "tom",
+      "cible": "Ssneɣ-kem.",
+      "fr": "Je te connais. (à une femme)",
+      "audio": "audio/kab/kab-t7216615.mp3"
+    },
+    {
+      "id": "d05",
+      "personnage": "mary",
+      "cible": "Ẓriɣ yakan.",
+      "fr": "Je sais déjà.",
+      "audio": "audio/kab/kab-t11224478.mp3"
+    },
+    {
+      "id": "d06",
+      "personnage": "tom",
+      "cible": "Ɛṛeḍ-it.",
+      "fr": "Essaie-le.",
+      "audio": "audio/kab/kab-t7274035.mp3"
+    },
+    {
+      "id": "d07",
+      "personnage": "mary",
+      "cible": "Ur εad ččiɣ.",
+      "fr": "Je n'ai pas encore mangé.",
+      "audio": "audio/kab/kab-t8204799.mp3"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "kab.vocab.savoir.0001",
+      "cible": "Isem-ik?",
+      "fr": "ton prénom ?",
+      "audio": "audio/kab/kab-t7038250.mp3",
+      "note": "« isem » = nom, prénom."
+    },
+    {
+      "id": "kab.vocab.savoir.0002",
+      "cible": "Isem-iw Tom.",
+      "fr": "je m'appelle Tom",
+      "audio": "audio/kab/kab-t8062754.mp3"
+    },
+    {
+      "id": "kab.vocab.savoir.0003",
+      "cible": "Aru isem-ik.",
+      "fr": "écris ton nom (à un homme)",
+      "audio": "audio/kab/kab-t7358444.mp3"
+    },
+    {
+      "id": "kab.vocab.savoir.0004",
+      "cible": "Ẓriɣ.",
+      "fr": "je sais",
+      "audio": "audio/kab/kab-t8175855.mp3"
+    },
+    {
+      "id": "kab.vocab.savoir.0005",
+      "cible": "Ẓriɣ aya.",
+      "fr": "je sais cela",
+      "audio": "audio/kab/kab-t10520930.mp3"
+    },
+    {
+      "id": "kab.vocab.savoir.0006",
+      "cible": "Ẓriɣ yakan.",
+      "fr": "je sais déjà",
+      "audio": "audio/kab/kab-t11224478.mp3",
+      "note": "« yakan » = déjà."
+    },
+    {
+      "id": "kab.vocab.savoir.0007",
+      "cible": "Ẓriɣ-t.",
+      "fr": "je le sais",
+      "audio": "audio/kab/kab-t8273115.mp3"
+    },
+    {
+      "id": "kab.vocab.savoir.0008",
+      "cible": "Ssneɣ-k.",
+      "fr": "je te connais (à un homme)",
+      "audio": "audio/kab/kab-t7216614.mp3",
+      "note": "« ssneɣ » = je connais."
+    },
+    {
+      "id": "kab.vocab.savoir.0009",
+      "cible": "Ssneɣ-kem.",
+      "fr": "je te connais (à une femme)",
+      "audio": "audio/kab/kab-t7216615.mp3"
+    },
+    {
+      "id": "kab.vocab.savoir.0010",
+      "cible": "Ssneɣ-t?",
+      "fr": "tu le connais ?",
+      "audio": "audio/kab/kab-t9583849.mp3"
+    },
+    {
+      "id": "kab.vocab.savoir.0011",
+      "cible": "Ssneɣ-tt.",
+      "fr": "je la connais",
+      "audio": "audio/kab/kab-t7428775.mp3"
+    },
+    {
+      "id": "kab.vocab.savoir.0012",
+      "cible": "Ɛṛeḍ!",
+      "fr": "essaie !",
+      "audio": "audio/kab/kab-t7081664.mp3"
+    },
+    {
+      "id": "kab.vocab.savoir.0013",
+      "cible": "Ɛṛeḍ-it.",
+      "fr": "essaie-le",
+      "audio": "audio/kab/kab-t7274035.mp3"
+    },
+    {
+      "id": "kab.vocab.savoir.0014",
+      "cible": "Ɛṛeḍ ugar.",
+      "fr": "essaie encore",
+      "audio": "audio/kab/kab-t7322022.mp3"
+    },
+    {
+      "id": "kab.vocab.savoir.0015",
+      "cible": "Ččiɣ yakan.",
+      "fr": "j'ai déjà mangé",
+      "audio": "audio/kab/kab-t8611423.mp3"
+    },
+    {
+      "id": "kab.vocab.savoir.0016",
+      "cible": "Ur εad ččiɣ.",
+      "fr": "je n'ai pas encore mangé",
+      "audio": "audio/kab/kab-t8204799.mp3",
+      "note": "« ur εad » = pas encore."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "kab19.q1",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Ẓriɣ.",
+        "audio": "audio/kab/kab-t8175855.mp3"
+      },
+      "options": [
+        "Je sais",
+        "Je mange",
+        "Essaie"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab19.q2",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Ssneɣ-k.",
+        "audio": "audio/kab/kab-t7216614.mp3"
+      },
+      "options": [
+        "Je te connais",
+        "Je sais déjà",
+        "Essaie-le"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab19.q3",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Ččiɣ yakan.",
+        "audio": "audio/kab/kab-t8611423.mp3"
+      },
+      "options": [
+        "J'ai déjà mangé",
+        "Je n'ai pas encore mangé",
+        "Je sais"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab19.q4",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Ur εad ččiɣ.",
+        "audio": "audio/kab/kab-t8204799.mp3"
+      },
+      "options": [
+        "Je n'ai pas encore mangé",
+        "J'ai déjà mangé",
+        "Je te connais"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab19.q5",
+      "type": "qcm",
+      "question": "Comment dire « essaie ! » ?",
+      "options": [
+        {
+          "cible": "Ɛṛeḍ!"
+        },
+        {
+          "cible": "Ẓriɣ."
+        },
+        {
+          "cible": "Ssneɣ-k."
+        }
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab19.q6",
+      "type": "ordre",
+      "fr": "Je sais cela.",
+      "phrase": {
+        "cible": "Ẓriɣ aya"
+      }
+    },
+    {
+      "id": "kab19.q7",
+      "type": "ordre",
+      "fr": "Je sais déjà.",
+      "phrase": {
+        "cible": "Ẓriɣ yakan"
+      }
+    },
+    {
+      "id": "kab19.q8",
+      "type": "association",
+      "paires": [
+        {
+          "gauche": "Ẓriɣ.",
+          "droite": "Je sais"
+        },
+        {
+          "gauche": "Ssneɣ-k.",
+          "droite": "Je te connais"
+        },
+        {
+          "gauche": "Ɛṛeḍ!",
+          "droite": "Essaie !"
+        },
+        {
+          "gauche": "Ččiɣ yakan.",
+          "droite": "J'ai déjà mangé"
+        }
+      ]
+    }
+  ],
+  "repetition": [
+    "kab.vocab.savoir.0004",
+    "kab.vocab.savoir.0006",
+    "kab.vocab.savoir.0008",
+    "kab.vocab.savoir.0012",
+    "kab.vocab.savoir.0015",
+    "kab.vocab.savoir.0016"
+  ],
+  "grammaire": [
+    {
+      "titre": "Ẓriɣ, ssneɣ : savoir, connaître",
+      "explication": "Deux verbes : « ẓriɣ » = je sais (un fait) ; « ssneɣ » = je connais (quelqu'un). Le « -ɣ » final = je.",
+      "exemples": [
+        {
+          "cible": "Ẓriɣ.",
+          "fr": "Je sais."
+        },
+        {
+          "cible": "Ẓriɣ aya.",
+          "fr": "Je sais cela."
+        },
+        {
+          "cible": "Ssneɣ-k.",
+          "fr": "Je te connais."
+        }
+      ]
+    },
+    {
+      "titre": "-k, -kem, -t, -tt : te, le, la",
+      "explication": "Collés au verbe : « -k » = te (homme), « -kem » = te (femme), « -t » = le, « -tt » = la.",
+      "exemples": [
+        {
+          "cible": "Ssneɣ-k.",
+          "fr": "Je te connais. (homme)"
+        },
+        {
+          "cible": "Ssneɣ-kem.",
+          "fr": "Je te connais. (femme)"
+        },
+        {
+          "cible": "Ssneɣ-t?",
+          "fr": "Tu le connais ?"
+        },
+        {
+          "cible": "Ssneɣ-tt.",
+          "fr": "Je la connais."
+        }
+      ]
+    },
+    {
+      "titre": "Yakan, ur εad : déjà, pas encore",
+      "explication": "« yakan » = déjà. « ur εad » + verbe = pas encore.",
+      "exemples": [
+        {
+          "cible": "Ẓriɣ yakan.",
+          "fr": "Je sais déjà."
+        },
+        {
+          "cible": "Ččiɣ yakan.",
+          "fr": "J'ai déjà mangé."
+        },
+        {
+          "cible": "Ur εad ččiɣ.",
+          "fr": "Je n'ai pas encore mangé."
+        }
+      ]
+    },
+    {
+      "titre": "Ɛṛeḍ : essaie",
+      "explication": "« ɛṛeḍ » = essaie. Avec « -it » : « ɛṛeḍ-it » = essaie-le ; « ugar » = plus : « ɛṛeḍ ugar » = essaie encore.",
+      "exemples": [
+        {
+          "cible": "Ɛṛeḍ!",
+          "fr": "Essaie !"
+        },
+        {
+          "cible": "Ɛṛeḍ-it.",
+          "fr": "Essaie-le."
+        },
+        {
+          "cible": "Ɛṛeḍ ugar.",
+          "fr": "Essaie encore."
+        }
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "Tu discutes avec quelqu'un que tu rencontres. Choisis la bonne réponse, sans aide.",
+    "etapes": [
+      {
+        "id": "kab19.m1",
+        "type": "qcm",
+        "question": "Tu dis que tu sais.",
+        "options": [
+          {
+            "cible": "Ẓriɣ."
+          },
+          {
+            "cible": "Ssneɣ-k."
+          },
+          {
+            "cible": "Ɛṛeḍ!"
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab19.m2",
+        "type": "qcm",
+        "question": "Tu dis à un homme que tu le connais.",
+        "options": [
+          {
+            "cible": "Ssneɣ-k."
+          },
+          {
+            "cible": "Ssneɣ-kem."
+          },
+          {
+            "cible": "Ssneɣ-tt."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab19.m3",
+        "type": "qcm",
+        "question": "Tu dis que tu n'as pas encore mangé.",
+        "options": [
+          {
+            "cible": "Ur εad ččiɣ."
+          },
+          {
+            "cible": "Ččiɣ yakan."
+          },
+          {
+            "cible": "Ččiɣ."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab19.m4",
+        "type": "qcm",
+        "question": "Tu dis à quelqu'un d'essayer encore.",
+        "options": [
+          {
+            "cible": "Ɛṛeḍ ugar."
+          },
+          {
+            "cible": "Ɛṛeḍ!"
+          },
+          {
+            "cible": "Ɛṛeḍ-it."
+          }
+        ],
+        "reponse": 0
+      }
+    ]
+  }
+}
