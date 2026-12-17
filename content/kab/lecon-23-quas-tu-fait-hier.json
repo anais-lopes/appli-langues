@@ -1,0 +1,628 @@
+{
+  "type": "lecon",
+  "leconId": "kab.lecon.23",
+  "langue": "kab",
+  "numero": 23,
+  "titre": "Qu'as-tu fait hier ?",
+  "resume": "Raconter ce qui s'est passé hier et poser des questions au passé.",
+  "niveau": "A1",
+  "version": 1,
+  "emoji": "⏪",
+  "situation": {
+    "contexte": "Mary et Tom se racontent leur journée d'hier.",
+    "objectif": "Utiliser le passé avec iḍelli (hier), poser des questions (anda, d acu, acimi) et nier au passé."
+  },
+  "personnages": [
+    {
+      "id": "mary",
+      "nom": "Mary",
+      "emoji": "👩"
+    },
+    {
+      "id": "tom",
+      "nom": "Tom",
+      "emoji": "👨"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "d01",
+      "personnage": "mary",
+      "cible": "Anda telliḍ iḍelli?",
+      "fr": "Où étais-tu hier ?",
+      "audio": "audio/kab/kab-t7138793.mp3"
+    },
+    {
+      "id": "d02",
+      "personnage": "tom",
+      "cible": "Nruḥ nɛumm deg wasif iḍelli.",
+      "fr": "Nous sommes allés nager dans la rivière hier.",
+      "audio": "audio/kab/kab-t7254178.mp3"
+    },
+    {
+      "id": "d03",
+      "personnage": "mary",
+      "cible": "D acu i teččiḍ iḍelli?",
+      "fr": "Qu'as-tu mangé hier ?",
+      "audio": "audio/kab/kab-t7261285.mp3"
+    },
+    {
+      "id": "d04",
+      "personnage": "tom",
+      "cible": "Iḍelli ur ččiɣ ara imensi.",
+      "fr": "Hier, je n'ai pas mangé de dîner.",
+      "audio": "audio/kab/kab-t7123484.mp3"
+    },
+    {
+      "id": "d05",
+      "personnage": "mary",
+      "cible": "Lliɣ εyiɣ mliḥ iḍelli deg yiḍ.",
+      "fr": "J'étais très fatiguée hier soir.",
+      "audio": "audio/kab/kab-t7100759.mp3"
+    },
+    {
+      "id": "d06",
+      "personnage": "tom",
+      "cible": "Anda teṭṭseḍ iḍelli?",
+      "fr": "Où as-tu dormi hier ?",
+      "audio": "audio/kab/kab-t7196461.mp3"
+    },
+    {
+      "id": "d07",
+      "personnage": "mary",
+      "cible": "Lliɣ dinna iḍelli.",
+      "fr": "J'étais là-bas hier.",
+      "audio": "audio/kab/kab-t7247940.mp3"
+    },
+    {
+      "id": "d08",
+      "personnage": "tom",
+      "cible": "Acimi ur iyi-d-tsawleḍ ara iḍelli tameddit?",
+      "fr": "Pourquoi ne m'as-tu pas appelé hier soir ?",
+      "audio": "audio/kab/kab-t7280370.mp3"
+    },
+    {
+      "id": "d09",
+      "personnage": "mary",
+      "cible": "Ur εummeɣ ara iḍelli.",
+      "fr": "Je n'ai pas nagé hier.",
+      "audio": "audio/kab/kab-t7272766.mp3"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "kab.vocab.hier.0001",
+      "cible": "Anda telliḍ iḍelli?",
+      "fr": "où étais-tu hier ?",
+      "audio": "audio/kab/kab-t7138793.mp3",
+      "note": "« iḍelli » = hier ; « anda » = où."
+    },
+    {
+      "id": "kab.vocab.hier.0002",
+      "cible": "Lliɣ dinna iḍelli.",
+      "fr": "j'étais là-bas hier",
+      "audio": "audio/kab/kab-t7247940.mp3"
+    },
+    {
+      "id": "kab.vocab.hier.0003",
+      "cible": "Telliḍ deg uxxam iḍelli?",
+      "fr": "étais-tu à la maison hier ? (à une personne)",
+      "audio": "audio/kab/kab-t7293238.mp3"
+    },
+    {
+      "id": "kab.vocab.hier.0004",
+      "cible": "Nruḥ nɛumm deg wasif iḍelli.",
+      "fr": "nous sommes allés nager dans la rivière hier",
+      "audio": "audio/kab/kab-t7254178.mp3"
+    },
+    {
+      "id": "kab.vocab.hier.0005",
+      "cible": "Anida i tεummeḍ iḍelli?",
+      "fr": "où as-tu nagé hier ?",
+      "audio": "audio/kab/kab-t7272898.mp3"
+    },
+    {
+      "id": "kab.vocab.hier.0006",
+      "cible": "Ur εummeɣ ara iḍelli.",
+      "fr": "je n'ai pas nagé hier",
+      "audio": "audio/kab/kab-t7272766.mp3"
+    },
+    {
+      "id": "kab.vocab.hier.0007",
+      "cible": "D acu i teččiḍ iḍelli?",
+      "fr": "qu'as-tu mangé hier ?",
+      "audio": "audio/kab/kab-t7261285.mp3",
+      "note": "« d acu » = quoi, qu'est-ce que."
+    },
+    {
+      "id": "kab.vocab.hier.0008",
+      "cible": "Iḍelli ur ččiɣ ara imensi.",
+      "fr": "hier, je n'ai pas mangé de dîner",
+      "audio": "audio/kab/kab-t7123484.mp3"
+    },
+    {
+      "id": "kab.vocab.hier.0009",
+      "cible": "Anda teṭṭseḍ iḍelli?",
+      "fr": "où as-tu dormi hier ?",
+      "audio": "audio/kab/kab-t7196461.mp3"
+    },
+    {
+      "id": "kab.vocab.hier.0010",
+      "cible": "Lliɣ εyiɣ mliḥ iḍelli deg yiḍ.",
+      "fr": "j'étais très fatigué(e) hier soir",
+      "audio": "audio/kab/kab-t7100759.mp3",
+      "note": "« deg yiḍ » = la nuit."
+    },
+    {
+      "id": "kab.vocab.hier.0011",
+      "cible": "Acimi ur iyi-d-tsawleḍ ara iḍelli tameddit?",
+      "fr": "pourquoi ne m'as-tu pas appelé hier soir ?",
+      "audio": "audio/kab/kab-t7280370.mp3",
+      "note": "« acimi » = pourquoi."
+    },
+    {
+      "id": "kab.vocab.hier.0012",
+      "cible": "Tṛuḥeḍ ar uɣeṛbaz iḍelli.",
+      "fr": "tu es allé à l'école hier",
+      "audio": "audio/kab/kab-t7063081.mp3"
+    },
+    {
+      "id": "kab.vocab.hier.0013",
+      "cible": "Usiɣ-d iḍelli.",
+      "fr": "je suis venu hier",
+      "audio": "audio/kab/kab-t7356540.mp3"
+    },
+    {
+      "id": "kab.vocab.hier.0014",
+      "cible": "Tanemmirt ḥeqqa ɣef yiḍelli.",
+      "fr": "merci pour hier",
+      "audio": "audio/kab/kab-t7188775.mp3"
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "kab23.q1",
+      "type": "qcm",
+      "question": "Écoute. Quelle est la question ?",
+      "ecoute": {
+        "cible": "Anda telliḍ iḍelli?",
+        "audio": "audio/kab/kab-t7138793.mp3"
+      },
+      "options": [
+        "Où étais-tu hier ?",
+        "Qu'as-tu mangé hier ?",
+        "Où as-tu dormi hier ?"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab23.q2",
+      "type": "qcm",
+      "question": "Écoute. Quelle est la question ?",
+      "ecoute": {
+        "cible": "D acu i teččiḍ iḍelli?",
+        "audio": "audio/kab/kab-t7261285.mp3"
+      },
+      "options": [
+        "Qu'as-tu mangé hier ?",
+        "Où étais-tu hier ?",
+        "Pourquoi ne m'as-tu pas appelé ?"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab23.q3",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Iḍelli ur ččiɣ ara imensi.",
+        "audio": "audio/kab/kab-t7123484.mp3"
+      },
+      "options": [
+        "Hier, je n'ai pas mangé de dîner",
+        "Hier, j'ai bien mangé",
+        "Je n'ai pas nagé hier"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab23.q4",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Nruḥ nɛumm deg wasif iḍelli.",
+        "audio": "audio/kab/kab-t7254178.mp3"
+      },
+      "options": [
+        "Nous sommes allés nager hier",
+        "Je n'ai pas nagé hier",
+        "J'étais là-bas hier"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab23.q5",
+      "type": "qcm",
+      "question": "Comment dire « j'étais là-bas hier » ?",
+      "options": [
+        {
+          "cible": "Lliɣ dinna iḍelli."
+        },
+        {
+          "cible": "Anda telliḍ iḍelli?"
+        },
+        {
+          "cible": "Ur εummeɣ ara iḍelli."
+        }
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab23.q6",
+      "type": "ordre",
+      "fr": "Où étais-tu hier ?",
+      "phrase": {
+        "cible": "Anda telliḍ iḍelli"
+      }
+    },
+    {
+      "id": "kab23.q7",
+      "type": "ordre",
+      "fr": "Je n'ai pas nagé hier.",
+      "phrase": {
+        "cible": "Ur εummeɣ ara iḍelli"
+      }
+    },
+    {
+      "id": "kab23.q8",
+      "type": "association",
+      "paires": [
+        {
+          "gauche": "Anda telliḍ iḍelli?",
+          "droite": "Où étais-tu hier ?"
+        },
+        {
+          "gauche": "D acu i teččiḍ iḍelli?",
+          "droite": "Qu'as-tu mangé hier ?"
+        },
+        {
+          "gauche": "Anda teṭṭseḍ iḍelli?",
+          "droite": "Où as-tu dormi hier ?"
+        },
+        {
+          "gauche": "Acimi ur iyi-d-tsawleḍ ara iḍelli tameddit?",
+          "droite": "Pourquoi ne m'as-tu pas appelé ?"
+        },
+        {
+          "gauche": "Lliɣ dinna iḍelli.",
+          "droite": "J'étais là-bas hier"
+        },
+        {
+          "gauche": "Lliɣ εyiɣ mliḥ iḍelli deg yiḍ.",
+          "droite": "J'étais très fatigué(e) hier soir"
+        }
+      ]
+    },
+    {
+      "id": "kab23.r1",
+      "type": "qcm",
+      "question": "Révision. Écoute : que dit cette personne ?",
+      "ecoute": {
+        "cible": "Azekka ad ruḥeɣ ɣer Paris.",
+        "audio": "audio/kab/kab-t7064430.mp3"
+      },
+      "options": [
+        "Demain, je vais à Paris",
+        "Je serai ici lundi",
+        "Je reviens dans un moment"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab23.r2",
+      "type": "qcm",
+      "question": "Révision. Écoute : que dit cette personne ?",
+      "ecoute": {
+        "cible": "Ttεummuɣ dagi yal ass.",
+        "audio": "audio/kab/kab-t7272791.mp3"
+      },
+      "options": [
+        "Je nage ici chaque jour",
+        "Je vais courir",
+        "Je mange des fruits"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab23.r3",
+      "type": "qcm",
+      "question": "Révision. Comment dire « je ne peux pas » ?",
+      "options": [
+        {
+          "cible": "Ur zmireɣ."
+        },
+        {
+          "cible": "Tzemreḍ."
+        },
+        {
+          "cible": "Ẓriɣ."
+        }
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab23.r4",
+      "type": "qcm",
+      "question": "Révision. Comment dire « il fait froid » ?",
+      "options": [
+        {
+          "cible": "D asemmiḍ."
+        },
+        {
+          "cible": "Yeḥma lḥal."
+        },
+        {
+          "cible": "Yelha lḥal."
+        }
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab23.r5",
+      "type": "association",
+      "paires": [
+        {
+          "gauche": "Amek telliḍ?",
+          "droite": "Comment vas-tu ?"
+        },
+        {
+          "gauche": "Tebɣiḍ lqahwa?",
+          "droite": "Veux-tu un café ?"
+        },
+        {
+          "gauche": "Ruḥeɣ ɣer ssuq.",
+          "droite": "Je vais au marché"
+        },
+        {
+          "gauche": "Hatan baba.",
+          "droite": "Voilà papa"
+        },
+        {
+          "gauche": "Mdel tawwurt.",
+          "droite": "Ferme la porte"
+        },
+        {
+          "gauche": "Sɛiɣ amcic.",
+          "droite": "J'ai un chat"
+        }
+      ]
+    }
+  ],
+  "repetition": [
+    "kab.vocab.hier.0001",
+    "kab.vocab.hier.0002",
+    "kab.vocab.hier.0004",
+    "kab.vocab.hier.0007",
+    "kab.vocab.hier.0008",
+    "kab.vocab.hier.0011"
+  ],
+  "grammaire": [
+    {
+      "titre": "Iḍelli : hier",
+      "explication": "« iḍelli » = hier. Il se place le plus souvent à la fin : « lliɣ dinna iḍelli » = j'étais là-bas hier. Avec « deg yiḍ » on précise la nuit, avec « tameddit » le soir.",
+      "exemples": [
+        {
+          "cible": "Lliɣ dinna iḍelli.",
+          "fr": "J'étais là-bas hier."
+        },
+        {
+          "cible": "Lliɣ εyiɣ mliḥ iḍelli deg yiḍ.",
+          "fr": "J'étais très fatigué(e) hier soir."
+        },
+        {
+          "cible": "Nruḥ nɛumm deg wasif iḍelli.",
+          "fr": "Nous sommes allés nager hier."
+        }
+      ]
+    },
+    {
+      "titre": "Le passé : -iɣ, -eḍ, n-",
+      "explication": "Au passé, la fin du verbe change selon la personne : « -iɣ / -eɣ » = je (lliɣ, ččiɣ), « -eḍ / -iḍ » = tu (telliḍ, teččiḍ), « n- » devant = nous (nruḥ = nous sommes allés).",
+      "exemples": [
+        {
+          "cible": "Lliɣ dinna iḍelli.",
+          "fr": "J'étais là-bas hier."
+        },
+        {
+          "cible": "Anda telliḍ iḍelli?",
+          "fr": "Où étais-tu hier ?"
+        },
+        {
+          "cible": "Nruḥ nɛumm deg wasif iḍelli.",
+          "fr": "Nous sommes allés nager hier."
+        }
+      ]
+    },
+    {
+      "titre": "Anda, d acu, acimi : où, quoi, pourquoi",
+      "explication": "« anda » = où, « d acu » = quoi / qu'est-ce que, « acimi » = pourquoi. Ils se placent en début de phrase : « anda telliḍ ? », « d acu i teččiḍ ? ».",
+      "exemples": [
+        {
+          "cible": "Anda telliḍ iḍelli?",
+          "fr": "Où étais-tu hier ?"
+        },
+        {
+          "cible": "D acu i teččiḍ iḍelli?",
+          "fr": "Qu'as-tu mangé hier ?"
+        },
+        {
+          "cible": "Acimi ur iyi-d-tsawleḍ ara iḍelli tameddit?",
+          "fr": "Pourquoi ne m'as-tu pas appelé ?"
+        }
+      ]
+    },
+    {
+      "titre": "Ur … ara au passé",
+      "explication": "La négation reste la même : « ur » avant, « ara » après le verbe. « ur εummeɣ ara » = je n'ai pas nagé.",
+      "exemples": [
+        {
+          "cible": "Ur εummeɣ ara iḍelli.",
+          "fr": "Je n'ai pas nagé hier."
+        },
+        {
+          "cible": "Iḍelli ur ččiɣ ara imensi.",
+          "fr": "Hier, je n'ai pas mangé de dîner."
+        }
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "Tu discutes de ta journée d'hier. Choisis la bonne réponse, sans aide.",
+    "etapes": [
+      {
+        "id": "kab23.m1",
+        "type": "qcm",
+        "question": "Tu demandes à quelqu'un où il était hier.",
+        "options": [
+          {
+            "cible": "Anda telliḍ iḍelli?"
+          },
+          {
+            "cible": "D acu i teččiḍ iḍelli?"
+          },
+          {
+            "cible": "Anda teṭṭseḍ iḍelli?"
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab23.m2",
+        "type": "qcm",
+        "question": "Tu demandes à quelqu'un ce qu'il a mangé hier.",
+        "options": [
+          {
+            "cible": "D acu i teččiḍ iḍelli?"
+          },
+          {
+            "cible": "Anda telliḍ iḍelli?"
+          },
+          {
+            "cible": "Anda teṭṭseḍ iḍelli?"
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab23.m3",
+        "type": "qcm",
+        "question": "Tu dis que tu n'as pas nagé hier.",
+        "options": [
+          {
+            "cible": "Ur εummeɣ ara iḍelli."
+          },
+          {
+            "cible": "Iḍelli ur ččiɣ ara imensi."
+          },
+          {
+            "cible": "Nruḥ nɛumm deg wasif iḍelli."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab23.m4",
+        "type": "qcm",
+        "question": "Tu demandes pourquoi on ne t'a pas appelé hier soir.",
+        "options": [
+          {
+            "cible": "Acimi ur iyi-d-tsawleḍ ara iḍelli tameddit?"
+          },
+          {
+            "cible": "Anda telliḍ iḍelli?"
+          },
+          {
+            "cible": "D acu i teččiḍ iḍelli?"
+          }
+        ],
+        "reponse": 0
+      }
+    ]
+  },
+  "lecture": {
+    "titre": "Hier",
+    "consigne": "Lis le texte, puis réponds aux questions.",
+    "texte": [
+      {
+        "cible": "Nruḥ nɛumm deg wasif iḍelli.",
+        "fr": "Nous sommes allés nager dans la rivière hier."
+      },
+      {
+        "cible": "Iḍelli ur ččiɣ ara imensi.",
+        "fr": "Hier, je n'ai pas mangé de dîner."
+      },
+      {
+        "cible": "Lliɣ εyiɣ mliḥ iḍelli deg yiḍ.",
+        "fr": "J'étais très fatigué(e) hier soir."
+      },
+      {
+        "cible": "Ur εummeɣ ara iḍelli.",
+        "fr": "Je n'ai pas nagé hier."
+      },
+      {
+        "cible": "Acimi ur iyi-d-tsawleḍ ara iḍelli tameddit?",
+        "fr": "Pourquoi ne m'as-tu pas appelé hier soir ?"
+      }
+    ],
+    "questions": [
+      {
+        "id": "kab23.l1",
+        "type": "qcm",
+        "question": "Où sont-ils allés nager ?",
+        "options": [
+          "Dans la rivière",
+          "À la mer",
+          "À la piscine"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab23.l2",
+        "type": "qcm",
+        "question": "Quel repas la personne n'a-t-elle pas mangé hier ?",
+        "options": [
+          "Le dîner",
+          "Le déjeuner",
+          "Le petit-déjeuner"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab23.l3",
+        "type": "qcm",
+        "question": "Quelle question pose la dernière phrase ?",
+        "options": [
+          "Pourquoi tu ne m'as pas appelé ?",
+          "Où étais-tu ?",
+          "Qu'as-tu mangé ?"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab23.l4",
+        "type": "qcm",
+        "question": "Écoute : de quelle phrase s'agit-il ?",
+        "ecoute": {
+          "cible": "Iḍelli ur ččiɣ ara imensi.",
+          "audio": "audio/kab/kab-t7123484.mp3"
+        },
+        "options": [
+          "Hier, je n'ai pas mangé de dîner",
+          "Hier, je suis allé nager",
+          "Je serai ici lundi"
+        ],
+        "reponse": 0
+      }
+    ]
+  }
+}

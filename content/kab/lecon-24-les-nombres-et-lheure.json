@@ -1,0 +1,616 @@
+{
+  "type": "lecon",
+  "leconId": "kab.lecon.24",
+  "langue": "kab",
+  "numero": 24,
+  "titre": "Les nombres et l'heure",
+  "resume": "Compter un peu, demander et dire l'heure, parler du nombre de langues et d'années.",
+  "niveau": "A1",
+  "version": 1,
+  "emoji": "⏰",
+  "situation": {
+    "contexte": "Mary et Tom parlent d'heures, d'années et de langues.",
+    "objectif": "Utiliser sin (2), kraḍ (3), semmus (5), sḍis (6), demander « à quelle heure ? » et dire « une durée »."
+  },
+  "personnages": [
+    {
+      "id": "mary",
+      "nom": "Mary",
+      "emoji": "👩"
+    },
+    {
+      "id": "tom",
+      "nom": "Tom",
+      "emoji": "👨"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "d01",
+      "personnage": "mary",
+      "cible": "Ɣef acḥal n ssaɛa i tettṛuḥuḍ s aɣerbaz?",
+      "fr": "À quelle heure vas-tu à l'école ?",
+      "audio": "audio/kab/kab-t7301820.mp3"
+    },
+    {
+      "id": "d02",
+      "personnage": "tom",
+      "cible": "Ad d-ffɣeɣ seg yixeddim ɣef tis sḍis.",
+      "fr": "Je quitterai le travail à six heures.",
+      "audio": "audio/kab/kab-t7371915.mp3"
+    },
+    {
+      "id": "d03",
+      "personnage": "mary",
+      "cible": "Ɣef wacḥal ssaɛa ara teččeḍ?",
+      "fr": "À quelle heure vas-tu manger ?",
+      "audio": "audio/kab/kab-t7253855.mp3"
+    },
+    {
+      "id": "d04",
+      "personnage": "tom",
+      "cible": "Qqimeɣ di Boston kraḍ iseggasen.",
+      "fr": "Je suis resté trois ans à Boston.",
+      "audio": "audio/kab/kab-t7105951.mp3"
+    },
+    {
+      "id": "d05",
+      "personnage": "mary",
+      "cible": "Ttmeslayeɣ kraḍ n tutlayin.",
+      "fr": "Je parle trois langues.",
+      "audio": "audio/kab/kab-t7206581.mp3"
+    },
+    {
+      "id": "d06",
+      "personnage": "tom",
+      "cible": "Ittmeslay semmus n tutlayin.",
+      "fr": "Il parle cinq langues.",
+      "audio": "audio/kab/kab-t7206571.mp3"
+    },
+    {
+      "id": "d07",
+      "personnage": "mary",
+      "cible": "Acḥal ssaεa dinna?",
+      "fr": "Quelle heure est-il là-bas ?",
+      "audio": "audio/kab/kab-t7295262.mp3"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "kab.vocab.heure.0001",
+      "cible": "Ɣef acḥal n ssaɛa i tettṛuḥuḍ s aɣerbaz?",
+      "fr": "à quelle heure vas-tu à l'école ?",
+      "audio": "audio/kab/kab-t7301820.mp3",
+      "note": "« ssaɛa » = heure ; « ɣef acḥal ssaɛa » = à quelle heure."
+    },
+    {
+      "id": "kab.vocab.heure.0002",
+      "cible": "Ɣef wacḥal ssaɛa ara teččeḍ?",
+      "fr": "à quelle heure vas-tu manger ?",
+      "audio": "audio/kab/kab-t7253855.mp3"
+    },
+    {
+      "id": "kab.vocab.heure.0003",
+      "cible": "Ɣef wacḥal ssaɛa i tebɣiḍ ad teččeḍ?",
+      "fr": "à quelle heure veux-tu manger ? (à un homme)",
+      "audio": "audio/kab/kab-t7253868.mp3"
+    },
+    {
+      "id": "kab.vocab.heure.0004",
+      "cible": "Ɣef acḥal ssaɛa i iṛuḥ Tom?",
+      "fr": "à quelle heure Tom est-il parti ?",
+      "audio": "audio/kab/kab-t7225972.mp3"
+    },
+    {
+      "id": "kab.vocab.heure.0005",
+      "cible": "Acḥal ssaεa dinna?",
+      "fr": "quelle heure est-il là-bas ?",
+      "audio": "audio/kab/kab-t7295262.mp3"
+    },
+    {
+      "id": "kab.vocab.heure.0006",
+      "cible": "Ad d-ffɣeɣ seg yixeddim ɣef tis sḍis.",
+      "fr": "je quitterai le travail à six heures",
+      "audio": "audio/kab/kab-t7371915.mp3",
+      "note": "« tis sḍis » = la sixième, donc « à six heures »."
+    },
+    {
+      "id": "kab.vocab.heure.0007",
+      "cible": "Ad yili da Tom deg azgen n ssaɛa.",
+      "fr": "Tom sera ici dans une demi-heure",
+      "audio": "audio/kab/kab-t7295329.mp3",
+      "note": "« azgen n ssaɛa » = une demi-heure."
+    },
+    {
+      "id": "kab.vocab.heure.0008",
+      "cible": "Tom akked Mary ṛuḥen azal n ssaɛa-ya.",
+      "fr": "Tom et Mary sont partis il y a environ une heure",
+      "audio": "audio/kab/kab-t7234272.mp3"
+    },
+    {
+      "id": "kab.vocab.heure.0009",
+      "cible": "Ttmeslayeɣ kraḍ n tutlayin.",
+      "fr": "je parle trois langues",
+      "audio": "audio/kab/kab-t7206581.mp3",
+      "note": "« kraḍ » = 3."
+    },
+    {
+      "id": "kab.vocab.heure.0010",
+      "cible": "Ittmeslay semmus n tutlayin.",
+      "fr": "il parle cinq langues",
+      "audio": "audio/kab/kab-t7206571.mp3",
+      "note": "« semmus » = 5."
+    },
+    {
+      "id": "kab.vocab.heure.0011",
+      "cible": "Qqimeɣ di Boston kraḍ iseggasen.",
+      "fr": "je suis resté trois ans à Boston",
+      "audio": "audio/kab/kab-t7105951.mp3"
+    },
+    {
+      "id": "kab.vocab.heure.0012",
+      "cible": "Sɛiɣ sin ifassen.",
+      "fr": "j'ai deux mains",
+      "audio": "audio/kab/kab-t7024292.mp3",
+      "note": "« sin » = 2."
+    },
+    {
+      "id": "kab.vocab.heure.0013",
+      "cible": "Yeṛḍel-iyi sin n yedlisen.",
+      "fr": "il m'a prêté deux livres",
+      "audio": "audio/kab/kab-t7341275.mp3"
+    },
+    {
+      "id": "kab.vocab.heure.0014",
+      "cible": "Yesεa Tom kraḍ iselkimen.",
+      "fr": "Tom a trois ordinateurs",
+      "audio": "audio/kab/kab-t7295015.mp3"
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "kab24.q1",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Ttmeslayeɣ kraḍ n tutlayin.",
+        "audio": "audio/kab/kab-t7206581.mp3"
+      },
+      "options": [
+        "Je parle trois langues",
+        "Il parle cinq langues",
+        "J'ai deux mains"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab24.q2",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Ittmeslay semmus n tutlayin.",
+        "audio": "audio/kab/kab-t7206571.mp3"
+      },
+      "options": [
+        "Il parle cinq langues",
+        "Je parle trois langues",
+        "Je suis resté trois ans à Boston"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab24.q3",
+      "type": "qcm",
+      "question": "Écoute. Quelle est la question ?",
+      "ecoute": {
+        "cible": "Ɣef acḥal n ssaɛa i tettṛuḥuḍ s aɣerbaz?",
+        "audio": "audio/kab/kab-t7301820.mp3"
+      },
+      "options": [
+        "À quelle heure vas-tu à l'école ?",
+        "À quelle heure vas-tu manger ?",
+        "Quelle heure est-il là-bas ?"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab24.q4",
+      "type": "qcm",
+      "question": "Écoute. À quelle heure quitte-t-il le travail ?",
+      "ecoute": {
+        "cible": "Ad d-ffɣeɣ seg yixeddim ɣef tis sḍis.",
+        "audio": "audio/kab/kab-t7371915.mp3"
+      },
+      "options": [
+        "À six heures",
+        "À trois heures",
+        "À cinq heures"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab24.q5",
+      "type": "qcm",
+      "question": "Comment dire « j'ai deux mains » ?",
+      "options": [
+        {
+          "cible": "Sɛiɣ sin ifassen."
+        },
+        {
+          "cible": "Ttmeslayeɣ kraḍ n tutlayin."
+        },
+        {
+          "cible": "Yesεa Tom kraḍ iselkimen."
+        }
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab24.q6",
+      "type": "ordre",
+      "fr": "Je parle trois langues.",
+      "phrase": {
+        "cible": "Ttmeslayeɣ kraḍ n tutlayin"
+      }
+    },
+    {
+      "id": "kab24.q7",
+      "type": "ordre",
+      "fr": "Quelle heure est-il là-bas ?",
+      "phrase": {
+        "cible": "Acḥal ssaεa dinna"
+      }
+    },
+    {
+      "id": "kab24.q8",
+      "type": "association",
+      "paires": [
+        {
+          "gauche": "Sɛiɣ sin ifassen.",
+          "droite": "J'ai deux mains"
+        },
+        {
+          "gauche": "Ttmeslayeɣ kraḍ n tutlayin.",
+          "droite": "Je parle trois langues"
+        },
+        {
+          "gauche": "Ittmeslay semmus n tutlayin.",
+          "droite": "Il parle cinq langues"
+        },
+        {
+          "gauche": "Qqimeɣ di Boston kraḍ iseggasen.",
+          "droite": "Je suis resté trois ans à Boston"
+        },
+        {
+          "gauche": "Ad d-ffɣeɣ seg yixeddim ɣef tis sḍis.",
+          "droite": "Je quitterai le travail à six heures"
+        },
+        {
+          "gauche": "Acḥal ssaεa dinna?",
+          "droite": "Quelle heure est-il là-bas ?"
+        }
+      ]
+    },
+    {
+      "id": "kab24.r1",
+      "type": "qcm",
+      "question": "Révision. Écoute : que dit cette personne ?",
+      "ecoute": {
+        "cible": "Anda telliḍ iḍelli?",
+        "audio": "audio/kab/kab-t7138793.mp3"
+      },
+      "options": [
+        "Où étais-tu hier ?",
+        "Qu'as-tu mangé hier ?",
+        "Où as-tu dormi ?"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab24.r2",
+      "type": "qcm",
+      "question": "Révision. Écoute : que dit cette personne ?",
+      "ecoute": {
+        "cible": "Ad d-uɣaleɣ azekka ma zemreɣ.",
+        "audio": "audio/kab/kab-t7076533.mp3"
+      },
+      "options": [
+        "Je reviendrai demain si je peux",
+        "Je reviens dans un moment",
+        "Je serai ici lundi"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab24.r3",
+      "type": "qcm",
+      "question": "Révision. Comment dire « chaque jour, je mange des fruits » ?",
+      "options": [
+        {
+          "cible": "Yal ass tetteɣ lfakya."
+        },
+        {
+          "cible": "Ttεummuɣ dagi yal ass."
+        },
+        {
+          "cible": "Ttruḥeɣ ad azzleɣ yal ass."
+        }
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab24.r4",
+      "type": "qcm",
+      "question": "Révision. Comment dire « j'ai besoin d'eau » ?",
+      "options": [
+        {
+          "cible": "Ḥwaǧeɣ aman."
+        },
+        {
+          "cible": "Ḥwaǧeɣ učči."
+        },
+        {
+          "cible": "Bɣiɣ kullec."
+        }
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab24.r5",
+      "type": "association",
+      "paires": [
+        {
+          "gauche": "Ɛyiɣ.",
+          "droite": "Je suis fatigué(e)"
+        },
+        {
+          "gauche": "Ḥemmleɣ iḍes.",
+          "droite": "J'aime dormir"
+        },
+        {
+          "gauche": "Tesεiḍ aqjun?",
+          "droite": "As-tu un chien ?"
+        },
+        {
+          "gauche": "Azzel!",
+          "droite": "Cours !"
+        },
+        {
+          "gauche": "Sew lqahwa.",
+          "droite": "Bois le café"
+        },
+        {
+          "gauche": "Anda lliɣ?",
+          "droite": "Où suis-je ?"
+        }
+      ]
+    }
+  ],
+  "repetition": [
+    "kab.vocab.heure.0001",
+    "kab.vocab.heure.0005",
+    "kab.vocab.heure.0006",
+    "kab.vocab.heure.0009",
+    "kab.vocab.heure.0010",
+    "kab.vocab.heure.0011"
+  ],
+  "grammaire": [
+    {
+      "titre": "Les nombres : sin, kraḍ, semmus, sḍis",
+      "explication": "2 = sin, 3 = kraḍ, 5 = semmus, 6 = sḍis. Après le nombre, on met souvent « n » puis le nom au pluriel : « kraḍ n tutlayin » = trois langues.",
+      "exemples": [
+        {
+          "cible": "Ttmeslayeɣ kraḍ n tutlayin.",
+          "fr": "Je parle trois langues."
+        },
+        {
+          "cible": "Ittmeslay semmus n tutlayin.",
+          "fr": "Il parle cinq langues."
+        },
+        {
+          "cible": "Sɛiɣ sin ifassen.",
+          "fr": "J'ai deux mains."
+        }
+      ]
+    },
+    {
+      "titre": "Ɣef acḥal ssaɛa : à quelle heure",
+      "explication": "« acḥal » = combien, « ssaɛa » = heure. « Ɣef acḥal ssaɛa i … ? » = à quelle heure … ? Pour demander l'heure : « acḥal ssaεa ? ».",
+      "exemples": [
+        {
+          "cible": "Ɣef acḥal n ssaɛa i tettṛuḥuḍ s aɣerbaz?",
+          "fr": "À quelle heure vas-tu à l'école ?"
+        },
+        {
+          "cible": "Acḥal ssaεa dinna?",
+          "fr": "Quelle heure est-il là-bas ?"
+        },
+        {
+          "cible": "Ɣef acḥal ssaɛa i iṛuḥ Tom?",
+          "fr": "À quelle heure Tom est-il parti ?"
+        }
+      ]
+    },
+    {
+      "titre": "Dire l'heure et la durée",
+      "explication": "« azgen » = la moitié : « azgen n ssaɛa » = une demi-heure. Pour une durée on dit « kraḍ iseggasen » = trois ans. « Tis sḍis » (la sixième) = à six heures.",
+      "exemples": [
+        {
+          "cible": "Ad yili da Tom deg azgen n ssaɛa.",
+          "fr": "Tom sera ici dans une demi-heure."
+        },
+        {
+          "cible": "Qqimeɣ di Boston kraḍ iseggasen.",
+          "fr": "Je suis resté trois ans à Boston."
+        },
+        {
+          "cible": "Ad d-ffɣeɣ seg yixeddim ɣef tis sḍis.",
+          "fr": "Je quitterai le travail à six heures."
+        }
+      ]
+    },
+    {
+      "titre": "Sɛiɣ : j'ai (avec un nombre)",
+      "explication": "« sɛiɣ » = j'ai. On le suit du nombre : « sɛiɣ sin ifassen » = j'ai deux mains ; « yesεa Tom kraḍ iselkimen » = Tom a trois ordinateurs.",
+      "exemples": [
+        {
+          "cible": "Sɛiɣ sin ifassen.",
+          "fr": "J'ai deux mains."
+        },
+        {
+          "cible": "Yesεa Tom kraḍ iselkimen.",
+          "fr": "Tom a trois ordinateurs."
+        }
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "Tu parles d'heures, d'années et de langues. Choisis la bonne réponse, sans aide.",
+    "etapes": [
+      {
+        "id": "kab24.m1",
+        "type": "qcm",
+        "question": "Tu dis que tu parles trois langues.",
+        "options": [
+          {
+            "cible": "Ttmeslayeɣ kraḍ n tutlayin."
+          },
+          {
+            "cible": "Ittmeslay semmus n tutlayin."
+          },
+          {
+            "cible": "Qqimeɣ di Boston kraḍ iseggasen."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab24.m2",
+        "type": "qcm",
+        "question": "Tu demandes quelle heure il est là-bas.",
+        "options": [
+          {
+            "cible": "Acḥal ssaεa dinna?"
+          },
+          {
+            "cible": "Ɣef acḥal n ssaɛa i tettṛuḥuḍ s aɣerbaz?"
+          },
+          {
+            "cible": "Ɣef wacḥal ssaɛa ara teččeḍ?"
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab24.m3",
+        "type": "qcm",
+        "question": "Tu demandes à quelqu'un à quelle heure il va à l'école.",
+        "options": [
+          {
+            "cible": "Ɣef acḥal n ssaɛa i tettṛuḥuḍ s aɣerbaz?"
+          },
+          {
+            "cible": "Ɣef wacḥal ssaɛa ara teččeḍ?"
+          },
+          {
+            "cible": "Ɣef acḥal ssaɛa i iṛuḥ Tom?"
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab24.m4",
+        "type": "qcm",
+        "question": "Tu dis que tu as deux mains.",
+        "options": [
+          {
+            "cible": "Sɛiɣ sin ifassen."
+          },
+          {
+            "cible": "Yesεa Tom kraḍ iselkimen."
+          },
+          {
+            "cible": "Yeṛḍel-iyi sin n yedlisen."
+          }
+        ],
+        "reponse": 0
+      }
+    ]
+  },
+  "lecture": {
+    "titre": "Quelques chiffres",
+    "consigne": "Lis le texte, puis réponds aux questions.",
+    "texte": [
+      {
+        "cible": "Ttmeslayeɣ kraḍ n tutlayin.",
+        "fr": "Je parle trois langues."
+      },
+      {
+        "cible": "Ittmeslay semmus n tutlayin.",
+        "fr": "Il parle cinq langues."
+      },
+      {
+        "cible": "Qqimeɣ di Boston kraḍ iseggasen.",
+        "fr": "Je suis resté trois ans à Boston."
+      },
+      {
+        "cible": "Yesεa Tom kraḍ iselkimen.",
+        "fr": "Tom a trois ordinateurs."
+      },
+      {
+        "cible": "Ad d-ffɣeɣ seg yixeddim ɣef tis sḍis.",
+        "fr": "Je quitterai le travail à six heures."
+      }
+    ],
+    "questions": [
+      {
+        "id": "kab24.l1",
+        "type": "qcm",
+        "question": "Combien de langues parle la première personne ?",
+        "options": [
+          "Trois",
+          "Cinq",
+          "Deux"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab24.l2",
+        "type": "qcm",
+        "question": "Combien de temps est-elle restée à Boston ?",
+        "options": [
+          "Trois ans",
+          "Cinq ans",
+          "Six ans"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab24.l3",
+        "type": "qcm",
+        "question": "À quelle heure quitte-t-elle le travail ?",
+        "options": [
+          "À six heures",
+          "À trois heures",
+          "À cinq heures"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab24.l4",
+        "type": "qcm",
+        "question": "Écoute : de quelle phrase s'agit-il ?",
+        "ecoute": {
+          "cible": "Yesεa Tom kraḍ iselkimen.",
+          "audio": "audio/kab/kab-t7295015.mp3"
+        },
+        "options": [
+          "Tom a trois ordinateurs",
+          "J'ai deux mains",
+          "Il parle cinq langues"
+        ],
+        "reponse": 0
+      }
+    ]
+  }
+}

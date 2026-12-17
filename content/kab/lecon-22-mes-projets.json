@@ -1,0 +1,623 @@
+{
+  "type": "lecon",
+  "leconId": "kab.lecon.22",
+  "langue": "kab",
+  "numero": 22,
+  "titre": "Mes projets",
+  "resume": "Parler de ce que l'on va faire demain et plus tard.",
+  "niveau": "A1",
+  "version": 1,
+  "emoji": "🗓️",
+  "situation": {
+    "contexte": "Tom et Mary parlent de leurs projets des prochains jours.",
+    "objectif": "Dire ce que l'on va faire (ad + verbe), situer dans le temps (azekka, tura) et dire « si je peux »."
+  },
+  "personnages": [
+    {
+      "id": "mary",
+      "nom": "Mary",
+      "emoji": "👩"
+    },
+    {
+      "id": "tom",
+      "nom": "Tom",
+      "emoji": "👨"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "d01",
+      "personnage": "tom",
+      "cible": "Azekka ur ttiliɣ ara da.",
+      "fr": "Demain, je ne serai pas ici.",
+      "audio": "audio/kab/kab-t7055244.mp3"
+    },
+    {
+      "id": "d02",
+      "personnage": "mary",
+      "cible": "Azekka ad ruḥeɣ ɣer Paris.",
+      "fr": "Demain, je vais à Paris.",
+      "audio": "audio/kab/kab-t7064430.mp3"
+    },
+    {
+      "id": "d03",
+      "personnage": "tom",
+      "cible": "Ad iliɣ da ass n letnayen.",
+      "fr": "Je serai ici lundi.",
+      "audio": "audio/kab/kab-t7080855.mp3"
+    },
+    {
+      "id": "d04",
+      "personnage": "mary",
+      "cible": "Ad d-uɣaleɣ azekka ma zemreɣ.",
+      "fr": "Je reviendrai demain si je peux.",
+      "audio": "audio/kab/kab-t7076533.mp3"
+    },
+    {
+      "id": "d05",
+      "personnage": "tom",
+      "cible": "Ad as-d-fkeɣ taktubt-nni azekka.",
+      "fr": "Je lui donnerai la lettre demain.",
+      "audio": "audio/kab/kab-t7081164.mp3"
+    },
+    {
+      "id": "d06",
+      "personnage": "mary",
+      "cible": "Ad lemdeɣ tafransist tura.",
+      "fr": "Je vais apprendre le français maintenant.",
+      "audio": "audio/kab/kab-t7079467.mp3"
+    },
+    {
+      "id": "d07",
+      "personnage": "tom",
+      "cible": "Ad ssewweɣ ciṭṭ n lqahwa.",
+      "fr": "Je vais faire un peu de café.",
+      "audio": "audio/kab/kab-t7062652.mp3"
+    },
+    {
+      "id": "d08",
+      "personnage": "mary",
+      "cible": "Ad d-uɣaleɣ cwit akka.",
+      "fr": "Je reviens dans un moment.",
+      "audio": "audio/kab/kab-t7099636.mp3"
+    },
+    {
+      "id": "d09",
+      "personnage": "tom",
+      "cible": "Ad iliɣ deg texxamt-iw.",
+      "fr": "Je serai dans ma chambre.",
+      "audio": "audio/kab/kab-t7088946.mp3"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "kab.vocab.projets.0001",
+      "cible": "Azekka ad ruḥeɣ ɣer Paris.",
+      "fr": "demain, je vais à Paris",
+      "audio": "audio/kab/kab-t7064430.mp3",
+      "note": "« azekka » = demain ; « ad » + verbe = futur."
+    },
+    {
+      "id": "kab.vocab.projets.0002",
+      "cible": "Ad ṛuḥeɣ ar Lpari azekka.",
+      "fr": "je vais à Paris demain",
+      "audio": "audio/kab/kab-t7074287.mp3",
+      "note": "« azekka » peut aller à la fin."
+    },
+    {
+      "id": "kab.vocab.projets.0003",
+      "cible": "Azekka ur ttiliɣ ara da.",
+      "fr": "demain, je ne serai pas ici",
+      "audio": "audio/kab/kab-t7055244.mp3"
+    },
+    {
+      "id": "kab.vocab.projets.0004",
+      "cible": "Azekka ad iliɣ din.",
+      "fr": "demain, je serai là-bas",
+      "audio": "audio/kab/kab-t7158174.mp3",
+      "note": "« din » = là-bas."
+    },
+    {
+      "id": "kab.vocab.projets.0005",
+      "cible": "Ad iliɣ da ass n letnayen.",
+      "fr": "je serai ici lundi",
+      "audio": "audio/kab/kab-t7080855.mp3",
+      "note": "« ass n letnayen » = lundi."
+    },
+    {
+      "id": "kab.vocab.projets.0006",
+      "cible": "Ad iliɣ deg texxamt-iw.",
+      "fr": "je serai dans ma chambre",
+      "audio": "audio/kab/kab-t7088946.mp3"
+    },
+    {
+      "id": "kab.vocab.projets.0007",
+      "cible": "Ad d-uɣaleɣ azekka ma zemreɣ.",
+      "fr": "je reviendrai demain si je peux",
+      "audio": "audio/kab/kab-t7076533.mp3",
+      "note": "« ma zemreɣ » = si je peux."
+    },
+    {
+      "id": "kab.vocab.projets.0008",
+      "cible": "Ad d-uɣaleɣ cwit akka.",
+      "fr": "je reviens dans un moment",
+      "audio": "audio/kab/kab-t7099636.mp3"
+    },
+    {
+      "id": "kab.vocab.projets.0009",
+      "cible": "Ad as-d-fkeɣ taktubt-nni azekka.",
+      "fr": "je lui donnerai la lettre demain",
+      "audio": "audio/kab/kab-t7081164.mp3"
+    },
+    {
+      "id": "kab.vocab.projets.0010",
+      "cible": "Ad as-d-fkeɣ adlis-nni azekka.",
+      "fr": "je lui donnerai le livre demain",
+      "audio": "audio/kab/kab-t7081165.mp3"
+    },
+    {
+      "id": "kab.vocab.projets.0011",
+      "cible": "Ad lemdeɣ tafransist tura.",
+      "fr": "je vais apprendre le français maintenant",
+      "audio": "audio/kab/kab-t7079467.mp3",
+      "note": "« tura » = maintenant."
+    },
+    {
+      "id": "kab.vocab.projets.0012",
+      "cible": "Ad ssewweɣ ciṭṭ n lqahwa.",
+      "fr": "je vais faire un peu de café",
+      "audio": "audio/kab/kab-t7062652.mp3"
+    },
+    {
+      "id": "kab.vocab.projets.0013",
+      "cible": "Ad qimeɣ tura deg Lustṛali.",
+      "fr": "je vais rester en Australie maintenant",
+      "audio": "audio/kab/kab-t7157438.mp3"
+    },
+    {
+      "id": "kab.vocab.projets.0014",
+      "cible": "Ad d-yuɣal Tom ssmana i d-iteddun.",
+      "fr": "Tom reviendra la semaine prochaine",
+      "audio": "audio/kab/kab-t7148419.mp3",
+      "note": "« ssmana i d-iteddun » = la semaine prochaine."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "kab22.q1",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Azekka ad ruḥeɣ ɣer Paris.",
+        "audio": "audio/kab/kab-t7064430.mp3"
+      },
+      "options": [
+        "Demain, je vais à Paris",
+        "Demain, je serai là-bas",
+        "Je serai ici lundi"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab22.q2",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Azekka ur ttiliɣ ara da.",
+        "audio": "audio/kab/kab-t7055244.mp3"
+      },
+      "options": [
+        "Demain, je ne serai pas ici",
+        "Demain, je serai là-bas",
+        "Je reviens dans un moment"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab22.q3",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Ad d-uɣaleɣ azekka ma zemreɣ.",
+        "audio": "audio/kab/kab-t7076533.mp3"
+      },
+      "options": [
+        "Je reviendrai demain si je peux",
+        "Je reviens dans un moment",
+        "Je lui donnerai la lettre"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab22.q4",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Ad d-yuɣal Tom ssmana i d-iteddun.",
+        "audio": "audio/kab/kab-t7148419.mp3"
+      },
+      "options": [
+        "Tom reviendra la semaine prochaine",
+        "Tom reviendra demain",
+        "Tom est à Paris"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab22.q5",
+      "type": "qcm",
+      "question": "Comment dire « je vais apprendre le français maintenant » ?",
+      "options": [
+        {
+          "cible": "Ad lemdeɣ tafransist tura."
+        },
+        {
+          "cible": "Ad ssewweɣ ciṭṭ n lqahwa."
+        },
+        {
+          "cible": "Ad qimeɣ tura deg Lustṛali."
+        }
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab22.q6",
+      "type": "ordre",
+      "fr": "Demain, je vais à Paris.",
+      "phrase": {
+        "cible": "Azekka ad ruḥeɣ ɣer Paris"
+      }
+    },
+    {
+      "id": "kab22.q7",
+      "type": "ordre",
+      "fr": "Je serai dans ma chambre.",
+      "phrase": {
+        "cible": "Ad iliɣ deg texxamt-iw"
+      }
+    },
+    {
+      "id": "kab22.q8",
+      "type": "association",
+      "paires": [
+        {
+          "gauche": "Azekka ad ruḥeɣ ɣer Paris.",
+          "droite": "Demain, je vais à Paris"
+        },
+        {
+          "gauche": "Ad iliɣ da ass n letnayen.",
+          "droite": "Je serai ici lundi"
+        },
+        {
+          "gauche": "Ad d-uɣaleɣ cwit akka.",
+          "droite": "Je reviens dans un moment"
+        },
+        {
+          "gauche": "Ad ssewweɣ ciṭṭ n lqahwa.",
+          "droite": "Je vais faire un peu de café"
+        },
+        {
+          "gauche": "Ad as-d-fkeɣ taktubt-nni azekka.",
+          "droite": "Je lui donnerai la lettre demain"
+        },
+        {
+          "gauche": "Ad lemdeɣ tafransist tura.",
+          "droite": "Je vais apprendre le français"
+        }
+      ]
+    },
+    {
+      "id": "kab22.r1",
+      "type": "qcm",
+      "question": "Révision. Écoute : que dit cette personne ?",
+      "ecoute": {
+        "cible": "Tetteɣ lfakya yal ass.",
+        "audio": "audio/kab/kab-t7244347.mp3"
+      },
+      "options": [
+        "Je mange des fruits chaque jour",
+        "Je nage chaque jour",
+        "Je vais courir"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab22.r2",
+      "type": "qcm",
+      "question": "Révision. Écoute : que te dit-on de faire ?",
+      "ecoute": {
+        "cible": "Ddu ar zdat.",
+        "audio": "audio/kab/kab-t7081928.mp3"
+      },
+      "options": [
+        "Aller tout droit",
+        "Revenir en arrière",
+        "Traverser"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab22.r3",
+      "type": "qcm",
+      "question": "Révision. Comment dire « je veux celui-ci » ?",
+      "options": [
+        {
+          "cible": "Bɣiɣ wagi."
+        },
+        {
+          "cible": "Bɣiɣ kullec."
+        },
+        {
+          "cible": "Bɣiɣ ugar."
+        }
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab22.r4",
+      "type": "qcm",
+      "question": "Révision. Comment dire « il fait beau » ?",
+      "options": [
+        {
+          "cible": "Yelha lḥal."
+        },
+        {
+          "cible": "Yeḥma lḥal."
+        },
+        {
+          "cible": "D asemmiḍ."
+        }
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab22.r5",
+      "type": "association",
+      "paires": [
+        {
+          "gauche": "Ḥwaǧeɣ aman.",
+          "droite": "J'ai besoin d'eau"
+        },
+        {
+          "gauche": "Ur zmireɣ.",
+          "droite": "Je ne peux pas"
+        },
+        {
+          "gauche": "Ssneɣ-k.",
+          "droite": "Je te connais"
+        },
+        {
+          "gauche": "Tebɣiḍ kra?",
+          "droite": "Tu veux quelque chose ?"
+        },
+        {
+          "gauche": "Azul!",
+          "droite": "Bonjour"
+        },
+        {
+          "gauche": "Tanemmirt annect!",
+          "droite": "Merci beaucoup"
+        }
+      ]
+    }
+  ],
+  "repetition": [
+    "kab.vocab.projets.0001",
+    "kab.vocab.projets.0003",
+    "kab.vocab.projets.0005",
+    "kab.vocab.projets.0007",
+    "kab.vocab.projets.0008",
+    "kab.vocab.projets.0011"
+  ],
+  "grammaire": [
+    {
+      "titre": "Ad + verbe : le futur",
+      "explication": "« ad » devant le verbe donne le futur ou l'intention : « ad ruḥeɣ » = je vais aller, « ad iliɣ » = je serai.",
+      "exemples": [
+        {
+          "cible": "Azekka ad ruḥeɣ ɣer Paris.",
+          "fr": "Demain, je vais à Paris."
+        },
+        {
+          "cible": "Ad iliɣ deg texxamt-iw.",
+          "fr": "Je serai dans ma chambre."
+        },
+        {
+          "cible": "Ad ssewweɣ ciṭṭ n lqahwa.",
+          "fr": "Je vais faire un peu de café."
+        }
+      ]
+    },
+    {
+      "titre": "Azekka, tura : demain, maintenant",
+      "explication": "« azekka » = demain, « tura » = maintenant. On peut les placer au début ou à la fin de la phrase.",
+      "exemples": [
+        {
+          "cible": "Azekka ad ruḥeɣ ɣer Paris.",
+          "fr": "Demain, je vais à Paris."
+        },
+        {
+          "cible": "Ad ṛuḥeɣ ar Lpari azekka.",
+          "fr": "Je vais à Paris demain."
+        },
+        {
+          "cible": "Ad lemdeɣ tafransist tura.",
+          "fr": "Je vais apprendre le français maintenant."
+        }
+      ]
+    },
+    {
+      "titre": "Ma zemreɣ : si je peux",
+      "explication": "« ma » = si. « ma zemreɣ » = si je peux. On met « ma » devant une condition.",
+      "exemples": [
+        {
+          "cible": "Ad d-uɣaleɣ azekka ma zemreɣ.",
+          "fr": "Je reviendrai demain si je peux."
+        }
+      ]
+    },
+    {
+      "titre": "-nni : « dont on a parlé »",
+      "explication": "« -nni » collé à un nom veut dire « celui dont on parle » : « taktubt-nni » = la lettre en question. « as » = à lui/à elle : « ad as-d-fkeɣ » = je lui donnerai.",
+      "exemples": [
+        {
+          "cible": "Ad as-d-fkeɣ taktubt-nni azekka.",
+          "fr": "Je lui donnerai la lettre demain."
+        },
+        {
+          "cible": "Ad as-d-fkeɣ adlis-nni azekka.",
+          "fr": "Je lui donnerai le livre demain."
+        }
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "Tu fais des projets pour demain. Choisis la bonne réponse, sans aide.",
+    "etapes": [
+      {
+        "id": "kab22.m1",
+        "type": "qcm",
+        "question": "Tu dis que tu vas à Paris demain.",
+        "options": [
+          {
+            "cible": "Azekka ad ruḥeɣ ɣer Paris."
+          },
+          {
+            "cible": "Azekka ur ttiliɣ ara da."
+          },
+          {
+            "cible": "Azekka ad iliɣ din."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab22.m2",
+        "type": "qcm",
+        "question": "Tu dis que tu ne seras pas ici demain.",
+        "options": [
+          {
+            "cible": "Azekka ur ttiliɣ ara da."
+          },
+          {
+            "cible": "Azekka ad iliɣ din."
+          },
+          {
+            "cible": "Ad iliɣ da ass n letnayen."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab22.m3",
+        "type": "qcm",
+        "question": "Tu dis que tu reviendras demain si tu peux.",
+        "options": [
+          {
+            "cible": "Ad d-uɣaleɣ azekka ma zemreɣ."
+          },
+          {
+            "cible": "Ad d-uɣaleɣ cwit akka."
+          },
+          {
+            "cible": "Azekka ad ruḥeɣ ɣer Paris."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab22.m4",
+        "type": "qcm",
+        "question": "Tu dis que tu vas apprendre le français maintenant.",
+        "options": [
+          {
+            "cible": "Ad lemdeɣ tafransist tura."
+          },
+          {
+            "cible": "Ad ssewweɣ ciṭṭ n lqahwa."
+          },
+          {
+            "cible": "Ad qimeɣ tura deg Lustṛali."
+          }
+        ],
+        "reponse": 0
+      }
+    ]
+  },
+  "lecture": {
+    "titre": "Une semaine chargée",
+    "consigne": "Lis le texte, puis réponds aux questions.",
+    "texte": [
+      {
+        "cible": "Azekka ur ttiliɣ ara da.",
+        "fr": "Demain, je ne serai pas ici."
+      },
+      {
+        "cible": "Ad ṛuḥeɣ ar Lpari azekka.",
+        "fr": "Je vais à Paris demain."
+      },
+      {
+        "cible": "Ad d-uɣaleɣ azekka ma zemreɣ.",
+        "fr": "Je reviendrai demain si je peux."
+      },
+      {
+        "cible": "Ad iliɣ da ass n letnayen.",
+        "fr": "Je serai ici lundi."
+      },
+      {
+        "cible": "Ad d-yuɣal Tom ssmana i d-iteddun.",
+        "fr": "Tom reviendra la semaine prochaine."
+      }
+    ],
+    "questions": [
+      {
+        "id": "kab22.l1",
+        "type": "qcm",
+        "question": "Où va la personne demain ?",
+        "options": [
+          "À Paris",
+          "Dans sa chambre",
+          "En Australie"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab22.l2",
+        "type": "qcm",
+        "question": "Quand sera-t-elle de retour ici ?",
+        "options": [
+          "Lundi",
+          "Demain soir",
+          "Dans un an"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab22.l3",
+        "type": "qcm",
+        "question": "Quand Tom reviendra-t-il ?",
+        "options": [
+          "La semaine prochaine",
+          "Demain",
+          "Lundi"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab22.l4",
+        "type": "qcm",
+        "question": "Écoute : de quelle phrase s'agit-il ?",
+        "ecoute": {
+          "cible": "Ad iliɣ da ass n letnayen.",
+          "audio": "audio/kab/kab-t7080855.mp3"
+        },
+        "options": [
+          "Je serai ici lundi",
+          "Je vais à Paris",
+          "Je ne serai pas ici"
+        ],
+        "reponse": 0
+      }
+    ]
+  }
+}

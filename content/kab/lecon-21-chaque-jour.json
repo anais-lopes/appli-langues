@@ -1,0 +1,632 @@
+{
+  "type": "lecon",
+  "leconId": "kab.lecon.21",
+  "langue": "kab",
+  "numero": 21,
+  "titre": "Chaque jour",
+  "resume": "Parler de ses habitudes : ce que l'on fait chaque jour.",
+  "niveau": "A1",
+  "version": 1,
+  "emoji": "📅",
+  "situation": {
+    "contexte": "Tom et Mary se racontent leurs habitudes de tous les jours.",
+    "objectif": "Dire ce qu'on fait chaque jour (yal ass), poser la question et nier (ur … ara)."
+  },
+  "personnages": [
+    {
+      "id": "mary",
+      "nom": "Mary",
+      "emoji": "👩"
+    },
+    {
+      "id": "tom",
+      "nom": "Tom",
+      "emoji": "👨"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "d01",
+      "personnage": "mary",
+      "cible": "Ttetteḍ lxeḍra yal ass?",
+      "fr": "Tu manges des légumes chaque jour ?",
+      "audio": "audio/kab/kab-t7247738.mp3"
+    },
+    {
+      "id": "d02",
+      "personnage": "tom",
+      "cible": "Tetteɣ lfakya yal ass.",
+      "fr": "Je mange des fruits chaque jour.",
+      "audio": "audio/kab/kab-t7244347.mp3"
+    },
+    {
+      "id": "d03",
+      "personnage": "mary",
+      "cible": "Ttetteḍ aɣrum yal ass?",
+      "fr": "Tu manges du pain chaque jour ?",
+      "audio": "audio/kab/kab-t7253835.mp3"
+    },
+    {
+      "id": "d04",
+      "personnage": "tom",
+      "cible": "Ur tetteɣ ara ṛṛuz yal ass.",
+      "fr": "Je ne mange pas de riz chaque jour.",
+      "audio": "audio/kab/kab-t7247768.mp3"
+    },
+    {
+      "id": "d05",
+      "personnage": "mary",
+      "cible": "Ttεummuɣ dagi yal ass.",
+      "fr": "Je nage ici chaque jour.",
+      "audio": "audio/kab/kab-t7272791.mp3"
+    },
+    {
+      "id": "d06",
+      "personnage": "tom",
+      "cible": "Ttruḥeɣ ad azzleɣ yal ass.",
+      "fr": "Je vais courir chaque jour.",
+      "audio": "audio/kab/kab-t8322694.mp3"
+    },
+    {
+      "id": "d07",
+      "personnage": "mary",
+      "cible": "Ssexdameɣ aselkim yal ass.",
+      "fr": "J'utilise l'ordinateur chaque jour.",
+      "audio": "audio/kab/kab-t7262945.mp3"
+    },
+    {
+      "id": "d08",
+      "personnage": "tom",
+      "cible": "Nettwali tilivizyu yal tameddit.",
+      "fr": "Nous regardons la télévision chaque soir.",
+      "audio": "audio/kab/kab-t7128080.mp3"
+    },
+    {
+      "id": "d09",
+      "personnage": "mary",
+      "cible": "Ilaq ad tetteḍ tiremt n ssbeḥ yal ass.",
+      "fr": "Tu dois manger le petit-déjeuner chaque jour.",
+      "audio": "audio/kab/kab-t7234340.mp3"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "kab.vocab.chaquejour.0001",
+      "cible": "Tetteɣ lfakya yal ass.",
+      "fr": "je mange des fruits chaque jour",
+      "audio": "audio/kab/kab-t7244347.mp3",
+      "note": "« yal ass » = chaque jour."
+    },
+    {
+      "id": "kab.vocab.chaquejour.0002",
+      "cible": "Yal ass tetteɣ lfakya.",
+      "fr": "chaque jour, je mange des fruits",
+      "audio": "audio/kab/kab-t7244348.mp3",
+      "note": "On peut mettre « yal ass » au début."
+    },
+    {
+      "id": "kab.vocab.chaquejour.0003",
+      "cible": "Ttetteḍ lxeḍra yal ass?",
+      "fr": "tu manges des légumes chaque jour ? (à un homme)",
+      "audio": "audio/kab/kab-t7247738.mp3"
+    },
+    {
+      "id": "kab.vocab.chaquejour.0004",
+      "cible": "Ttetteḍ aɣrum yal ass?",
+      "fr": "tu manges du pain chaque jour ?",
+      "audio": "audio/kab/kab-t7253835.mp3"
+    },
+    {
+      "id": "kab.vocab.chaquejour.0005",
+      "cible": "Ur tetteɣ ara ṛṛuz yal ass.",
+      "fr": "je ne mange pas de riz chaque jour",
+      "audio": "audio/kab/kab-t7247768.mp3"
+    },
+    {
+      "id": "kab.vocab.chaquejour.0006",
+      "cible": "Ur tetteɣ ara aksum yal ass.",
+      "fr": "je ne mange pas de viande chaque jour",
+      "audio": "audio/kab/kab-t7253834.mp3"
+    },
+    {
+      "id": "kab.vocab.chaquejour.0007",
+      "cible": "Ttεummuɣ dagi yal ass.",
+      "fr": "je nage ici chaque jour",
+      "audio": "audio/kab/kab-t7272791.mp3"
+    },
+    {
+      "id": "kab.vocab.chaquejour.0008",
+      "cible": "Ttruḥeɣ ad azzleɣ yal ass.",
+      "fr": "je vais courir chaque jour",
+      "audio": "audio/kab/kab-t8322694.mp3"
+    },
+    {
+      "id": "kab.vocab.chaquejour.0009",
+      "cible": "Ssexdameɣ aselkim yal ass.",
+      "fr": "j'utilise l'ordinateur chaque jour",
+      "audio": "audio/kab/kab-t7262945.mp3"
+    },
+    {
+      "id": "kab.vocab.chaquejour.0010",
+      "cible": "Ur ssexdameɣ ara aselkim yal ass.",
+      "fr": "je n'utilise pas l'ordinateur chaque jour",
+      "audio": "audio/kab/kab-t7263556.mp3"
+    },
+    {
+      "id": "kab.vocab.chaquejour.0011",
+      "cible": "Nettwali tilivizyu yal tameddit.",
+      "fr": "nous regardons la télévision chaque soir",
+      "audio": "audio/kab/kab-t7128080.mp3",
+      "note": "« tameddit » = le soir."
+    },
+    {
+      "id": "kab.vocab.chaquejour.0012",
+      "cible": "S uvilu i ttruḥeɣ ɣer lxedma.",
+      "fr": "je vais au travail à vélo",
+      "audio": "audio/kab/kab-t8397090.mp3"
+    },
+    {
+      "id": "kab.vocab.chaquejour.0013",
+      "cible": "Yal anebdu ttruḥeɣ ɣer tmurt.",
+      "fr": "chaque été, je vais au pays",
+      "audio": "audio/kab/kab-t9016159.mp3",
+      "note": "« yal anebdu » = chaque été."
+    },
+    {
+      "id": "kab.vocab.chaquejour.0014",
+      "cible": "Ilaq ad tetteḍ tiremt n ssbeḥ yal ass.",
+      "fr": "tu dois manger le petit-déjeuner chaque jour",
+      "audio": "audio/kab/kab-t7234340.mp3"
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "kab21.q1",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Tetteɣ lfakya yal ass.",
+        "audio": "audio/kab/kab-t7244347.mp3"
+      },
+      "options": [
+        "Je mange des fruits chaque jour",
+        "Je mange du pain chaque jour",
+        "Je nage chaque jour"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab21.q2",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Ur tetteɣ ara ṛṛuz yal ass.",
+        "audio": "audio/kab/kab-t7247768.mp3"
+      },
+      "options": [
+        "Je ne mange pas de riz chaque jour",
+        "Je mange du riz chaque jour",
+        "Tu manges du riz ?"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab21.q3",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Ttruḥeɣ ad azzleɣ yal ass.",
+        "audio": "audio/kab/kab-t8322694.mp3"
+      },
+      "options": [
+        "Je vais courir chaque jour",
+        "Je nage chaque jour",
+        "J'utilise l'ordinateur"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab21.q4",
+      "type": "qcm",
+      "question": "Écoute. Que demande cette personne ?",
+      "ecoute": {
+        "cible": "Ttetteḍ aɣrum yal ass?",
+        "audio": "audio/kab/kab-t7253835.mp3"
+      },
+      "options": [
+        "Tu manges du pain chaque jour ?",
+        "Tu manges des légumes chaque jour ?",
+        "Tu nages chaque jour ?"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab21.q5",
+      "type": "qcm",
+      "question": "Comment dire « je nage ici chaque jour » ?",
+      "options": [
+        {
+          "cible": "Ttεummuɣ dagi yal ass."
+        },
+        {
+          "cible": "Ttruḥeɣ ad azzleɣ yal ass."
+        },
+        {
+          "cible": "Ssexdameɣ aselkim yal ass."
+        }
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab21.q6",
+      "type": "ordre",
+      "fr": "Je mange des fruits chaque jour.",
+      "phrase": {
+        "cible": "Tetteɣ lfakya yal ass"
+      }
+    },
+    {
+      "id": "kab21.q7",
+      "type": "ordre",
+      "fr": "Je n'utilise pas l'ordinateur chaque jour.",
+      "phrase": {
+        "cible": "Ur ssexdameɣ ara aselkim yal ass"
+      }
+    },
+    {
+      "id": "kab21.q8",
+      "type": "association",
+      "paires": [
+        {
+          "gauche": "Tetteɣ lfakya yal ass.",
+          "droite": "Je mange des fruits chaque jour"
+        },
+        {
+          "gauche": "Ttεummuɣ dagi yal ass.",
+          "droite": "Je nage ici chaque jour"
+        },
+        {
+          "gauche": "Ttruḥeɣ ad azzleɣ yal ass.",
+          "droite": "Je vais courir chaque jour"
+        },
+        {
+          "gauche": "Nettwali tilivizyu yal tameddit.",
+          "droite": "Nous regardons la télé chaque soir"
+        },
+        {
+          "gauche": "S uvilu i ttruḥeɣ ɣer lxedma.",
+          "droite": "Je vais au travail à vélo"
+        },
+        {
+          "gauche": "Yal anebdu ttruḥeɣ ɣer tmurt.",
+          "droite": "Chaque été, je vais au pays"
+        }
+      ]
+    },
+    {
+      "id": "kab21.r1",
+      "type": "qcm",
+      "question": "Révision. Écoute : quel temps fait-il ?",
+      "ecoute": {
+        "cible": "Yeḥma lḥal.",
+        "audio": "audio/kab/kab-t11060227.mp3"
+      },
+      "options": [
+        "Il fait chaud",
+        "Il fait froid",
+        "Il fait beau"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab21.r2",
+      "type": "qcm",
+      "question": "Révision. Écoute : que dit cette personne ?",
+      "ecoute": {
+        "cible": "Ḥwaǧeɣ aman.",
+        "audio": "audio/kab/kab-t9466644.mp3"
+      },
+      "options": [
+        "J'ai besoin d'eau",
+        "J'ai besoin de nourriture",
+        "Je veux tout"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab21.r3",
+      "type": "qcm",
+      "question": "Révision. Comment dire « merci beaucoup » ?",
+      "options": [
+        {
+          "cible": "Tanemmirt annect!"
+        },
+        {
+          "cible": "Azul!"
+        },
+        {
+          "cible": "Ala, tanemmirt."
+        }
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab21.r4",
+      "type": "qcm",
+      "question": "Révision. Comment dire « va tout droit » ?",
+      "options": [
+        {
+          "cible": "Ddu ar zdat."
+        },
+        {
+          "cible": "Uɣal ar deffir!"
+        },
+        {
+          "cible": "Zger abrid!"
+        }
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab21.r5",
+      "type": "association",
+      "paires": [
+        {
+          "gauche": "Tetteɣ aksum.",
+          "droite": "Je mange de la viande"
+        },
+        {
+          "gauche": "Ɛyiɣ.",
+          "droite": "Je suis fatigué(e)"
+        },
+        {
+          "gauche": "Ḥemmleɣ iḍes.",
+          "droite": "J'aime dormir"
+        },
+        {
+          "gauche": "Sɛiɣ amcic.",
+          "droite": "J'ai un chat"
+        },
+        {
+          "gauche": "Ẓriɣ.",
+          "droite": "Je sais"
+        },
+        {
+          "gauche": "Ldi tawwurt.",
+          "droite": "Ouvre la porte"
+        }
+      ]
+    }
+  ],
+  "repetition": [
+    "kab.vocab.chaquejour.0001",
+    "kab.vocab.chaquejour.0005",
+    "kab.vocab.chaquejour.0007",
+    "kab.vocab.chaquejour.0008",
+    "kab.vocab.chaquejour.0011",
+    "kab.vocab.chaquejour.0014"
+  ],
+  "grammaire": [
+    {
+      "titre": "Yal : chaque",
+      "explication": "« yal » = chaque. « yal ass » = chaque jour, « yal tameddit » = chaque soir, « yal anebdu » = chaque été, « yal ayyur » = chaque mois.",
+      "exemples": [
+        {
+          "cible": "Tetteɣ lfakya yal ass.",
+          "fr": "Je mange des fruits chaque jour."
+        },
+        {
+          "cible": "Nettwali tilivizyu yal tameddit.",
+          "fr": "Nous regardons la télévision chaque soir."
+        },
+        {
+          "cible": "Yal anebdu ttruḥeɣ ɣer tmurt.",
+          "fr": "Chaque été, je vais au pays."
+        }
+      ]
+    },
+    {
+      "titre": "L'habitude : le verbe à la forme répétée",
+      "explication": "Pour une habitude, le verbe change un peu : « ttetteɣ » (je mange, souvent) à côté de « ččiɣ » (j'ai mangé). Ici on retient surtout la phrase entière.",
+      "exemples": [
+        {
+          "cible": "Tetteɣ lfakya yal ass.",
+          "fr": "Je mange des fruits chaque jour."
+        },
+        {
+          "cible": "Ttεummuɣ dagi yal ass.",
+          "fr": "Je nage ici chaque jour."
+        },
+        {
+          "cible": "Ttruḥeɣ ad azzleɣ yal ass.",
+          "fr": "Je vais courir chaque jour."
+        }
+      ]
+    },
+    {
+      "titre": "Ur … ara : ne … pas",
+      "explication": "La négation entoure le verbe : « ur » avant, « ara » après. « ur tetteɣ ara ṛṛuz » = je ne mange pas de riz.",
+      "exemples": [
+        {
+          "cible": "Ur tetteɣ ara ṛṛuz yal ass.",
+          "fr": "Je ne mange pas de riz chaque jour."
+        },
+        {
+          "cible": "Ur tetteɣ ara aksum yal ass.",
+          "fr": "Je ne mange pas de viande chaque jour."
+        },
+        {
+          "cible": "Ur ssexdameɣ ara aselkim yal ass.",
+          "fr": "Je n'utilise pas l'ordinateur chaque jour."
+        }
+      ]
+    },
+    {
+      "titre": "Poser la question",
+      "explication": "À l'oral, la question garde la même forme que l'affirmation. La personne est marquée par la fin du verbe : « -eɣ » = je, « -eḍ » = tu.",
+      "exemples": [
+        {
+          "cible": "Ttetteḍ lxeḍra yal ass?",
+          "fr": "Tu manges des légumes chaque jour ?"
+        },
+        {
+          "cible": "Ttetteḍ aɣrum yal ass?",
+          "fr": "Tu manges du pain chaque jour ?"
+        },
+        {
+          "cible": "Tetteɣ lfakya yal ass.",
+          "fr": "Je mange des fruits chaque jour."
+        }
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "Tu parles de tes habitudes. Choisis la bonne réponse, sans aide.",
+    "etapes": [
+      {
+        "id": "kab21.m1",
+        "type": "qcm",
+        "question": "Tu dis que tu manges des fruits chaque jour.",
+        "options": [
+          {
+            "cible": "Tetteɣ lfakya yal ass."
+          },
+          {
+            "cible": "Ur tetteɣ ara ṛṛuz yal ass."
+          },
+          {
+            "cible": "Ttεummuɣ dagi yal ass."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab21.m2",
+        "type": "qcm",
+        "question": "Tu dis que tu ne manges pas de riz chaque jour.",
+        "options": [
+          {
+            "cible": "Ur tetteɣ ara ṛṛuz yal ass."
+          },
+          {
+            "cible": "Ur tetteɣ ara aksum yal ass."
+          },
+          {
+            "cible": "Tetteɣ lfakya yal ass."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab21.m3",
+        "type": "qcm",
+        "question": "Tu demandes à un homme s'il mange du pain chaque jour.",
+        "options": [
+          {
+            "cible": "Ttetteḍ aɣrum yal ass?"
+          },
+          {
+            "cible": "Ttetteḍ lxeḍra yal ass?"
+          },
+          {
+            "cible": "Tetteɣ lfakya yal ass."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab21.m4",
+        "type": "qcm",
+        "question": "Tu dis que tu vas courir chaque jour.",
+        "options": [
+          {
+            "cible": "Ttruḥeɣ ad azzleɣ yal ass."
+          },
+          {
+            "cible": "Ttεummuɣ dagi yal ass."
+          },
+          {
+            "cible": "Ssexdameɣ aselkim yal ass."
+          }
+        ],
+        "reponse": 0
+      }
+    ]
+  },
+  "lecture": {
+    "titre": "Ma journée",
+    "consigne": "Lis le texte, puis réponds aux questions.",
+    "texte": [
+      {
+        "cible": "S uvilu i ttruḥeɣ ɣer lxedma.",
+        "fr": "Je vais au travail à vélo."
+      },
+      {
+        "cible": "Tetteɣ lfakya yal ass.",
+        "fr": "Je mange des fruits chaque jour."
+      },
+      {
+        "cible": "Ttruḥeɣ ad azzleɣ yal ass.",
+        "fr": "Je vais courir chaque jour."
+      },
+      {
+        "cible": "Nettwali tilivizyu yal tameddit.",
+        "fr": "Nous regardons la télévision chaque soir."
+      },
+      {
+        "cible": "Yal anebdu ttruḥeɣ ɣer tmurt.",
+        "fr": "Chaque été, je vais au pays."
+      }
+    ],
+    "questions": [
+      {
+        "id": "kab21.l1",
+        "type": "qcm",
+        "question": "Comment la personne va-t-elle au travail ?",
+        "options": [
+          "À vélo",
+          "En bus",
+          "À pied"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab21.l2",
+        "type": "qcm",
+        "question": "Que fait-elle chaque soir ?",
+        "options": [
+          "Elle regarde la télévision",
+          "Elle court",
+          "Elle nage"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab21.l3",
+        "type": "qcm",
+        "question": "Quand va-t-elle au pays ?",
+        "options": [
+          "Chaque été",
+          "Chaque jour",
+          "Chaque soir"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab21.l4",
+        "type": "qcm",
+        "question": "Écoute : de quelle phrase s'agit-il ?",
+        "ecoute": {
+          "cible": "Ttruḥeɣ ad azzleɣ yal ass.",
+          "audio": "audio/kab/kab-t8322694.mp3"
+        },
+        "options": [
+          "Je vais courir chaque jour",
+          "Je mange des fruits chaque jour",
+          "Je vais au pays"
+        ],
+        "reponse": 0
+      }
+    ]
+  }
+}

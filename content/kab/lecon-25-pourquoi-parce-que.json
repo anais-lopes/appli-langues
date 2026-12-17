@@ -1,0 +1,591 @@
+{
+  "type": "lecon",
+  "leconId": "kab.lecon.25",
+  "langue": "kab",
+  "numero": 25,
+  "titre": "Pourquoi ? Parce que…",
+  "resume": "Expliquer pourquoi, remercier, s'excuser et dire « mais ».",
+  "niveau": "A1",
+  "version": 1,
+  "emoji": "🤔",
+  "situation": {
+    "contexte": "Tom et Mary expliquent leurs raisons et se remercient.",
+    "objectif": "Utiliser imi, acku, axaṭer (parce que), maca (mais) et remercier ou s'excuser avec une raison."
+  },
+  "personnages": [
+    {
+      "id": "mary",
+      "nom": "Mary",
+      "emoji": "👩"
+    },
+    {
+      "id": "tom",
+      "nom": "Tom",
+      "emoji": "👨"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "d01",
+      "personnage": "tom",
+      "cible": "Luẓeɣ imi ddiɣ aṭas.",
+      "fr": "J'ai faim parce que j'ai beaucoup marché.",
+      "audio": "audio/kab/kab-t7124727.mp3"
+    },
+    {
+      "id": "d02",
+      "personnage": "mary",
+      "cible": "Sutreɣ-d lqahwa kan, axaṭer ur lluẓeɣ ara.",
+      "fr": "J'ai demandé seulement un café, car je n'ai pas faim.",
+      "audio": "audio/kab/kab-t7063605.mp3"
+    },
+    {
+      "id": "d03",
+      "personnage": "tom",
+      "cible": "Ṭṭfeɣ aṭaksi acku lkar iεeṭṭel.",
+      "fr": "J'ai pris un taxi parce que le bus était en retard.",
+      "audio": "audio/kab/kab-t7089642.mp3"
+    },
+    {
+      "id": "d04",
+      "personnage": "mary",
+      "cible": "Suref-iyi imi k-d-ssawleɣ zik.",
+      "fr": "Excuse-moi de t'avoir appelé tôt.",
+      "audio": "audio/kab/kab-t7277229.mp3"
+    },
+    {
+      "id": "d05",
+      "personnage": "tom",
+      "cible": "Tanemmirt imi iyi-d-tsawleḍ di lawan.",
+      "fr": "Merci de m'avoir appelé à temps.",
+      "audio": "audio/kab/kab-t7280378.mp3"
+    },
+    {
+      "id": "d06",
+      "personnage": "mary",
+      "cible": "Tura imi nfuk učči, ad nekker ad nruḥ.",
+      "fr": "Maintenant qu'on a fini de manger, on se lève et on part.",
+      "audio": "audio/kab/kab-t7062558.mp3"
+    },
+    {
+      "id": "d07",
+      "personnage": "tom",
+      "cible": "Ferḥeɣ imi ulac ḥedd da.",
+      "fr": "Je suis content qu'il n'y ait personne ici.",
+      "audio": "audio/kab/kab-t7186810.mp3"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "kab.vocab.parceque.0001",
+      "cible": "Luẓeɣ imi ddiɣ aṭas.",
+      "fr": "j'ai faim parce que j'ai beaucoup marché",
+      "audio": "audio/kab/kab-t7124727.mp3",
+      "note": "« imi » = parce que."
+    },
+    {
+      "id": "kab.vocab.parceque.0002",
+      "cible": "Sutreɣ-d lqahwa kan, axaṭer ur lluẓeɣ ara.",
+      "fr": "j'ai demandé seulement un café, car je n'ai pas faim",
+      "audio": "audio/kab/kab-t7063605.mp3",
+      "note": "« axaṭer » = car, parce que."
+    },
+    {
+      "id": "kab.vocab.parceque.0003",
+      "cible": "Ṭṭfeɣ aṭaksi acku lkar iεeṭṭel.",
+      "fr": "j'ai pris un taxi parce que le bus était en retard",
+      "audio": "audio/kab/kab-t7089642.mp3",
+      "note": "« acku » = parce que."
+    },
+    {
+      "id": "kab.vocab.parceque.0004",
+      "cible": "Ur yettili ara Tom da ass-a, acku yuḍen.",
+      "fr": "Tom n'est pas là aujourd'hui, car il est malade",
+      "audio": "audio/kab/kab-t7142556.mp3"
+    },
+    {
+      "id": "kab.vocab.parceque.0005",
+      "cible": "Suref-iyi imi k-d-ssawleɣ zik.",
+      "fr": "excuse-moi de t'avoir appelé tôt (à un homme)",
+      "audio": "audio/kab/kab-t7277229.mp3",
+      "note": "« imi » = « du fait que »."
+    },
+    {
+      "id": "kab.vocab.parceque.0006",
+      "cible": "Suref-iyi imi m-d-ssawleɣ zik.",
+      "fr": "excuse-moi de t'avoir appelé tôt (à une femme)",
+      "audio": "audio/kab/kab-t7277230.mp3"
+    },
+    {
+      "id": "kab.vocab.parceque.0007",
+      "cible": "Tanemmirt imi iyi-d-tsawleḍ di lawan.",
+      "fr": "merci de m'avoir appelé à temps",
+      "audio": "audio/kab/kab-t7280378.mp3"
+    },
+    {
+      "id": "kab.vocab.parceque.0008",
+      "cible": "Sḥassfeɣ imi ur iyi-d-tenniḍ ara aya.",
+      "fr": "je suis désolé que tu ne me l'aies pas dit",
+      "audio": "audio/kab/kab-t7188206.mp3"
+    },
+    {
+      "id": "kab.vocab.parceque.0009",
+      "cible": "Ferḥeɣ imi tellam da.",
+      "fr": "je suis content que vous soyez ici",
+      "audio": "audio/kab/kab-t7063760.mp3"
+    },
+    {
+      "id": "kab.vocab.parceque.0010",
+      "cible": "Ferḥeɣ imi ulac ḥedd da.",
+      "fr": "je suis content qu'il n'y ait personne ici",
+      "audio": "audio/kab/kab-t7186810.mp3"
+    },
+    {
+      "id": "kab.vocab.parceque.0011",
+      "cible": "Tura imi nfuk učči, ad nekker ad nruḥ.",
+      "fr": "maintenant qu'on a fini de manger, on se lève et on part",
+      "audio": "audio/kab/kab-t7062558.mp3"
+    },
+    {
+      "id": "kab.vocab.parceque.0012",
+      "cible": "Ur ẓriɣ ara maca ad t-id-afeɣ.",
+      "fr": "je ne sais pas, mais je le trouverai",
+      "audio": "audio/kab/kab-t7210758.mp3",
+      "note": "« maca » = mais."
+    }
+  ],
+  "comprehension": [
+    {
+      "id": "kab25.q1",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Luẓeɣ imi ddiɣ aṭas.",
+        "audio": "audio/kab/kab-t7124727.mp3"
+      },
+      "options": [
+        "J'ai faim parce que j'ai beaucoup marché",
+        "Je n'ai pas faim",
+        "J'ai pris un taxi"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab25.q2",
+      "type": "qcm",
+      "question": "Écoute. Pourquoi a-t-il pris un taxi ?",
+      "ecoute": {
+        "cible": "Ṭṭfeɣ aṭaksi acku lkar iεeṭṭel.",
+        "audio": "audio/kab/kab-t7089642.mp3"
+      },
+      "options": [
+        "Le bus était en retard",
+        "Il avait faim",
+        "Il était malade"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab25.q3",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Tanemmirt imi iyi-d-tsawleḍ di lawan.",
+        "audio": "audio/kab/kab-t7280378.mp3"
+      },
+      "options": [
+        "Merci de m'avoir appelé à temps",
+        "Excuse-moi de t'avoir appelé",
+        "Je suis content d'être ici"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab25.q4",
+      "type": "qcm",
+      "question": "Écoute. Que dit cette personne ?",
+      "ecoute": {
+        "cible": "Ur ẓriɣ ara maca ad t-id-afeɣ.",
+        "audio": "audio/kab/kab-t7210758.mp3"
+      },
+      "options": [
+        "Je ne sais pas, mais je le trouverai",
+        "Je sais déjà",
+        "Je ne peux pas"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab25.q5",
+      "type": "qcm",
+      "question": "Comment dire « excuse-moi de t'avoir appelé tôt » ?",
+      "options": [
+        {
+          "cible": "Suref-iyi imi k-d-ssawleɣ zik."
+        },
+        {
+          "cible": "Tanemmirt imi iyi-d-tsawleḍ di lawan."
+        },
+        {
+          "cible": "Sḥassfeɣ imi ur iyi-d-tenniḍ ara aya."
+        }
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab25.q6",
+      "type": "ordre",
+      "fr": "J'ai pris un taxi parce que le bus était en retard.",
+      "phrase": {
+        "cible": "Ṭṭfeɣ aṭaksi acku lkar iεeṭṭel"
+      }
+    },
+    {
+      "id": "kab25.q7",
+      "type": "ordre",
+      "fr": "Merci de m'avoir appelé à temps.",
+      "phrase": {
+        "cible": "Tanemmirt imi iyi-d-tsawleḍ di lawan"
+      }
+    },
+    {
+      "id": "kab25.q8",
+      "type": "association",
+      "paires": [
+        {
+          "gauche": "Luẓeɣ imi ddiɣ aṭas.",
+          "droite": "J'ai faim parce que j'ai marché"
+        },
+        {
+          "gauche": "Sutreɣ-d lqahwa kan, axaṭer ur lluẓeɣ ara.",
+          "droite": "Un café seulement, car pas faim"
+        },
+        {
+          "gauche": "Ṭṭfeɣ aṭaksi acku lkar iεeṭṭel.",
+          "droite": "Taxi, car le bus est en retard"
+        },
+        {
+          "gauche": "Ur yettili ara Tom da ass-a, acku yuḍen.",
+          "droite": "Tom est absent, car il est malade"
+        },
+        {
+          "gauche": "Suref-iyi imi k-d-ssawleɣ zik.",
+          "droite": "Excuse-moi de t'avoir appelé tôt"
+        },
+        {
+          "gauche": "Tanemmirt imi iyi-d-tsawleḍ di lawan.",
+          "droite": "Merci de m'avoir appelé à temps"
+        }
+      ]
+    },
+    {
+      "id": "kab25.r1",
+      "type": "qcm",
+      "question": "Révision. Écoute : que dit cette personne ?",
+      "ecoute": {
+        "cible": "Ttmeslayeɣ kraḍ n tutlayin.",
+        "audio": "audio/kab/kab-t7206581.mp3"
+      },
+      "options": [
+        "Je parle trois langues",
+        "Il parle cinq langues",
+        "J'ai deux mains"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab25.r2",
+      "type": "qcm",
+      "question": "Révision. Écoute : que dit cette personne ?",
+      "ecoute": {
+        "cible": "Iḍelli ur ččiɣ ara imensi.",
+        "audio": "audio/kab/kab-t7123484.mp3"
+      },
+      "options": [
+        "Hier, je n'ai pas mangé de dîner",
+        "Je n'ai pas nagé hier",
+        "Où étais-tu hier ?"
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab25.r3",
+      "type": "qcm",
+      "question": "Révision. Comment dire « demain, je vais à Paris » ?",
+      "options": [
+        {
+          "cible": "Azekka ad ruḥeɣ ɣer Paris."
+        },
+        {
+          "cible": "Azekka ur ttiliɣ ara da."
+        },
+        {
+          "cible": "Azekka ad iliɣ din."
+        }
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab25.r4",
+      "type": "qcm",
+      "question": "Révision. Comment dire « il fait chaud » ?",
+      "options": [
+        {
+          "cible": "Yeḥma lḥal."
+        },
+        {
+          "cible": "D asemmiḍ."
+        },
+        {
+          "cible": "Yelha lḥal."
+        }
+      ],
+      "reponse": 0
+    },
+    {
+      "id": "kab25.r5",
+      "type": "association",
+      "paires": [
+        {
+          "gauche": "Bɣiɣ wagi.",
+          "droite": "Je veux celui-ci"
+        },
+        {
+          "gauche": "Ḥwaǧeɣ učči.",
+          "droite": "J'ai besoin de nourriture"
+        },
+        {
+          "gauche": "Ɣur-i adlis.",
+          "droite": "J'ai un livre"
+        },
+        {
+          "gauche": "Uɣal ar deffir!",
+          "droite": "Reviens en arrière"
+        },
+        {
+          "gauche": "Labas i lliɣ.",
+          "droite": "Ça va bien"
+        },
+        {
+          "gauche": "Aksum, ma ulac aɣilif.",
+          "droite": "De la viande, s'il te plaît"
+        }
+      ]
+    }
+  ],
+  "repetition": [
+    "kab.vocab.parceque.0001",
+    "kab.vocab.parceque.0002",
+    "kab.vocab.parceque.0003",
+    "kab.vocab.parceque.0005",
+    "kab.vocab.parceque.0007",
+    "kab.vocab.parceque.0012"
+  ],
+  "grammaire": [
+    {
+      "titre": "Imi, acku, axaṭer : parce que",
+      "explication": "Trois mots pour « parce que » : « imi », « acku » et « axaṭer ». Ils suivent la phrase principale et introduisent la raison.",
+      "exemples": [
+        {
+          "cible": "Luẓeɣ imi ddiɣ aṭas.",
+          "fr": "J'ai faim parce que j'ai beaucoup marché."
+        },
+        {
+          "cible": "Ṭṭfeɣ aṭaksi acku lkar iεeṭṭel.",
+          "fr": "J'ai pris un taxi parce que le bus était en retard."
+        },
+        {
+          "cible": "Sutreɣ-d lqahwa kan, axaṭer ur lluẓeɣ ara.",
+          "fr": "Un café seulement, car je n'ai pas faim."
+        }
+      ]
+    },
+    {
+      "titre": "Imi après un sentiment : merci, désolé, content",
+      "explication": "Après « tanemmirt » (merci), « suref-iyi » (excuse-moi), « ferḥeɣ » (je suis content), « imi » veut dire « que / d'avoir ».",
+      "exemples": [
+        {
+          "cible": "Tanemmirt imi iyi-d-tsawleḍ di lawan.",
+          "fr": "Merci de m'avoir appelé à temps."
+        },
+        {
+          "cible": "Suref-iyi imi k-d-ssawleɣ zik.",
+          "fr": "Excuse-moi de t'avoir appelé tôt."
+        },
+        {
+          "cible": "Ferḥeɣ imi tellam da.",
+          "fr": "Je suis content que vous soyez ici."
+        }
+      ]
+    },
+    {
+      "titre": "Maca : mais",
+      "explication": "« maca » = mais. Il relie deux idées opposées : « ur ẓriɣ ara maca ad t-id-afeɣ » = je ne sais pas, mais je le trouverai.",
+      "exemples": [
+        {
+          "cible": "Ur ẓriɣ ara maca ad t-id-afeɣ.",
+          "fr": "Je ne sais pas, mais je le trouverai."
+        }
+      ]
+    },
+    {
+      "titre": "Tura imi : maintenant que",
+      "explication": "« tura imi » = maintenant que. On l'utilise pour une situation qui vient de changer : « tura imi nfuk učči » = maintenant qu'on a fini de manger.",
+      "exemples": [
+        {
+          "cible": "Tura imi nfuk učči, ad nekker ad nruḥ.",
+          "fr": "Maintenant qu'on a fini de manger, on se lève et on part."
+        }
+      ]
+    }
+  ],
+  "miseEnSituation": {
+    "contexte": "Tu expliques tes raisons. Choisis la bonne réponse, sans aide.",
+    "etapes": [
+      {
+        "id": "kab25.m1",
+        "type": "qcm",
+        "question": "Tu dis que tu as faim parce que tu as beaucoup marché.",
+        "options": [
+          {
+            "cible": "Luẓeɣ imi ddiɣ aṭas."
+          },
+          {
+            "cible": "Sutreɣ-d lqahwa kan, axaṭer ur lluẓeɣ ara."
+          },
+          {
+            "cible": "Ṭṭfeɣ aṭaksi acku lkar iεeṭṭel."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab25.m2",
+        "type": "qcm",
+        "question": "Tu dis que tu as pris un taxi parce que le bus était en retard.",
+        "options": [
+          {
+            "cible": "Ṭṭfeɣ aṭaksi acku lkar iεeṭṭel."
+          },
+          {
+            "cible": "Luẓeɣ imi ddiɣ aṭas."
+          },
+          {
+            "cible": "Ur yettili ara Tom da ass-a, acku yuḍen."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab25.m3",
+        "type": "qcm",
+        "question": "Tu remercies quelqu'un de t'avoir appelé à temps.",
+        "options": [
+          {
+            "cible": "Tanemmirt imi iyi-d-tsawleḍ di lawan."
+          },
+          {
+            "cible": "Suref-iyi imi k-d-ssawleɣ zik."
+          },
+          {
+            "cible": "Sḥassfeɣ imi ur iyi-d-tenniḍ ara aya."
+          }
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab25.m4",
+        "type": "qcm",
+        "question": "Tu t'excuses auprès d'un homme de l'avoir appelé tôt.",
+        "options": [
+          {
+            "cible": "Suref-iyi imi k-d-ssawleɣ zik."
+          },
+          {
+            "cible": "Suref-iyi imi m-d-ssawleɣ zik."
+          },
+          {
+            "cible": "Tanemmirt imi iyi-d-tsawleḍ di lawan."
+          }
+        ],
+        "reponse": 0
+      }
+    ]
+  },
+  "lecture": {
+    "titre": "Les raisons",
+    "consigne": "Lis le texte, puis réponds aux questions.",
+    "texte": [
+      {
+        "cible": "Luẓeɣ imi ddiɣ aṭas.",
+        "fr": "J'ai faim parce que j'ai beaucoup marché."
+      },
+      {
+        "cible": "Sutreɣ-d lqahwa kan, axaṭer ur lluẓeɣ ara.",
+        "fr": "J'ai demandé seulement un café, car je n'ai pas faim."
+      },
+      {
+        "cible": "Ṭṭfeɣ aṭaksi acku lkar iεeṭṭel.",
+        "fr": "J'ai pris un taxi parce que le bus était en retard."
+      },
+      {
+        "cible": "Ur yettili ara Tom da ass-a, acku yuḍen.",
+        "fr": "Tom n'est pas là aujourd'hui, car il est malade."
+      },
+      {
+        "cible": "Tanemmirt imi iyi-d-tsawleḍ di lawan.",
+        "fr": "Merci de m'avoir appelé à temps."
+      }
+    ],
+    "questions": [
+      {
+        "id": "kab25.l1",
+        "type": "qcm",
+        "question": "Pourquoi la personne a-t-elle pris un taxi ?",
+        "options": [
+          "Le bus était en retard",
+          "Elle était fatiguée",
+          "Il pleuvait"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab25.l2",
+        "type": "qcm",
+        "question": "Pourquoi Tom n'est-il pas là ?",
+        "options": [
+          "Il est malade",
+          "Il travaille",
+          "Il dort"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab25.l3",
+        "type": "qcm",
+        "question": "Pourquoi la personne n'a-t-elle commandé qu'un café ?",
+        "options": [
+          "Elle n'a pas faim",
+          "Elle n'a pas d'argent",
+          "Elle est pressée"
+        ],
+        "reponse": 0
+      },
+      {
+        "id": "kab25.l4",
+        "type": "qcm",
+        "question": "Écoute : de quelle phrase s'agit-il ?",
+        "ecoute": {
+          "cible": "Ur yettili ara Tom da ass-a, acku yuḍen.",
+          "audio": "audio/kab/kab-t7142556.mp3"
+        },
+        "options": [
+          "Tom n'est pas là, car il est malade",
+          "J'ai pris un taxi",
+          "J'ai faim"
+        ],
+        "reponse": 0
+      }
+    ]
+  }
+}
