@@ -90,13 +90,19 @@ function chargerGis(): Promise<void> {
   return scriptPromesse;
 }
 
+/** À appeler dès l'ouverture des Réglages : le script Google doit être chargé AVANT le clic,
+ *  sinon Safari (iPhone) bloque silencieusement la fenêtre de connexion. */
+export function prechargerGoogle(): void {
+  if (CLIENT_ID) chargerGis().catch(() => undefined);
+}
+
 let jetonCache: { valeur: string; expire: number } | null = null;
 
 async function obtenirJeton(): Promise<string> {
   if (!CLIENT_ID) throw new Error('Google Drive n\'est pas configuré (VITE_GOOGLE_CLIENT_ID manquant).');
   if (jetonCache && jetonCache.expire > Date.now() + 60_000) return jetonCache.valeur;
   await chargerGis();
-  return new Promise<string>((resolve, reject) => {
+  const attente = new Promise<string>((resolve, reject) => {
     const client = gis()!.accounts.oauth2.initTokenClient({
       client_id: CLIENT_ID,
       scope: SCOPE,
@@ -112,6 +118,21 @@ async function obtenirJeton(): Promise<string> {
     });
     client.requestAccessToken({ prompt: '' });
   });
+  // sur iPhone la fenêtre Google peut ne jamais répondre : on abandonne au bout de 90 s
+  return Promise.race([
+    attente,
+    new Promise<never>((_, reject) =>
+      setTimeout(
+        () =>
+          reject(
+            new Error(
+              'Google n\'a pas répondu (fenêtre de connexion bloquée ?). Réessaie, ou ouvre l\'appli dans Safari plutôt que depuis l\'icône.',
+            ),
+          ),
+        90_000,
+      ),
+    ),
+  ]);
 }
 
 /* ---------- appels Drive ---------- */
