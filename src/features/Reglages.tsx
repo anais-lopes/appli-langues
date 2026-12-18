@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { db } from '../db/db';
 import { exportBackup, importBackup, parseBackup } from '../db/backup';
 import { useTheme, type Theme } from '../theme';
+import { chercherMiseAJour, reinitialiserCacheAppli, VERSION_APPLI } from '../miseAJour';
 import { driveConfigure, etatSynchro, prechargerGoogle, synchroniser } from '../sync/googleDrive';
 
 function ilYA(ms: number): string {
@@ -26,6 +27,7 @@ export function Reglages() {
   const [etat, setEtat] = useState(etatSynchro());
   const [mdp, setMdp] = useState('');
   const [confirmation, setConfirmation] = useState('');
+  const [majEnCours, setMajEnCours] = useState(false);
 
   useEffect(() => {
     prechargerGoogle();
@@ -179,6 +181,45 @@ export function Reglages() {
             Importer
             <input type="file" accept="application/json" hidden onChange={(e) => importer(e.target.files?.[0])} />
           </label>
+        </div>
+      </section>
+
+      <section className="carte-ui" style={{ marginTop: 12 }}>
+        <strong>Mises à jour</strong>
+        <p className="muted">
+          Version installée : {new Date(VERSION_APPLI.date).toLocaleString('fr-FR', { dateStyle: 'short', timeStyle: 'short' })}
+          {VERSION_APPLI.commit !== 'local' && ` (${VERSION_APPLI.commit})`}. L'appli cherche seule une nouvelle version à
+          chaque retour au premier plan.
+        </p>
+        <div className="rangee">
+          <button
+            disabled={majEnCours}
+            onClick={async () => {
+              setMajEnCours(true);
+              const r = await chercherMiseAJour();
+              setMajEnCours(false);
+              setMessage({
+                texte:
+                  r === 'nouvelle-version'
+                    ? 'Nouvelle version trouvée : l\'appli va se recharger.'
+                    : r === 'a-jour'
+                      ? 'Tu as déjà la dernière version.'
+                      : r === 'hors-ligne'
+                        ? 'Pas de connexion : impossible de vérifier.'
+                        : 'La vérification n\'est pas disponible pour l\'instant, réessaie dans quelques secondes.',
+                erreur: r === 'hors-ligne' || r === 'indisponible',
+              });
+            }}
+          >
+            {majEnCours ? 'Vérification…' : 'Rechercher une mise à jour'}
+          </button>
+          <button
+            onClick={() => {
+              if (window.confirm('Recharger l\'appli depuis Internet ? Tes données ne sont pas touchées.')) void reinitialiserCacheAppli();
+            }}
+          >
+            Forcer le rechargement
+          </button>
         </div>
       </section>
 
