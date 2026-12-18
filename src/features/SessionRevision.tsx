@@ -10,6 +10,7 @@ import { noterCarte, type Note } from '../srs/fsrs';
 import { CarteFlash, construireFaces } from '../revision/faces';
 import { construireSession, phrasesEtudiables, type Etape } from '../revision/plan';
 import { Ordre, Qcm, type Repondre } from './lecons/Exercices';
+import { Dictee, OrdreEcoute } from './EcouteExercices';
 
 interface Props {
   langue: Langue;
@@ -165,7 +166,7 @@ export function SessionRevision({ langue, packs, lecons, minutes, onFini, onSegm
       itemId: etape.phrase.id,
       langue,
       competence,
-      type: `${type}-n${etape.phrase.niveau}`,
+      type: `${type}-n${etape.genre === 'ecoute' ? etape.niveau : etape.phrase.niveau}`,
       correct,
       reponse,
       ms: Date.now() - debutEtape.current,
@@ -199,6 +200,18 @@ export function SessionRevision({ langue, packs, lecons, minutes, onFini, onSegm
           reponse: 0,
         }
       : null;
+  // écoute aux paliers 1 et 2 : on entend la phrase et on choisit sa traduction
+  const exEcouteQcm: Exercice | null =
+    etape.genre === 'ecoute' && etape.options
+      ? {
+          id: etape.phrase.id,
+          type: 'qcm',
+          question: 'Écoute, puis choisis la bonne traduction.',
+          options: etape.options,
+          reponse: 0,
+          ecoute: { cible: etape.phrase.cible, audio: etape.phrase.audio },
+        }
+      : null;
 
   return (
     <section className="carte-ui flash">
@@ -218,6 +231,21 @@ export function SessionRevision({ langue, packs, lecons, minutes, onFini, onSegm
       {exQcm && exQcm.type === 'qcm' && (
         <div key={`${exQcm.id}-${vus}`}>
           <Qcm ex={exQcm} langue={langue} onRepondre={repondre('qcm', 'lecture')} />
+        </div>
+      )}
+      {exEcouteQcm && exEcouteQcm.type === 'qcm' && (
+        <div key={`${exEcouteQcm.id}-${vus}`}>
+          <Qcm ex={exEcouteQcm} langue={langue} onRepondre={repondre('ecoute', 'ecoute')} />
+        </div>
+      )}
+      {etape.genre === 'ecoute' && !etape.options && etape.niveau === 3 && (
+        <div key={`${etape.phrase.id}-${vus}`}>
+          <OrdreEcoute phrase={etape.phrase} langue={langue} onRepondre={repondre('ecoute', 'ecoute')} />
+        </div>
+      )}
+      {etape.genre === 'ecoute' && !etape.options && etape.niveau === 4 && (
+        <div key={`${etape.phrase.id}-${vus}`}>
+          <Dictee phrase={etape.phrase} langue={langue} onRepondre={repondre('ecoute', 'ecoute')} />
         </div>
       )}
       {repondu !== null && (
