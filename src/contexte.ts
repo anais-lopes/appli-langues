@@ -72,15 +72,20 @@ const MAX_MOTS = 12;
 const MAX_CONTEXTES = 4;
 
 export function phrasesDesLecons(lecons: readonly Lecon[]): Phrase[] {
-  const vues = new Set<string>();
+  const vues = new Map<string, Phrase>();
   const r: Phrase[] = [];
   const ajouter = (cible: string, fr: string, audio?: string) => {
     const jetons = decouper(cible);
     if (jetons.length === 0 || jetons.length > MAX_MOTS) return;
     const clePhrase = jetons.map((j) => j.norm).join(' ');
-    if (vues.has(clePhrase)) return;
-    vues.add(clePhrase);
-    r.push({ cible, fr, clePhrase, audio });
+    const deja = vues.get(clePhrase);
+    if (deja) {
+      if (!deja.audio && audio) deja.audio = audio; // la même phrase, vue ailleurs avec son enregistrement
+      return;
+    }
+    const p: Phrase = { cible, fr, clePhrase, audio };
+    vues.set(clePhrase, p);
+    r.push(p);
   };
   // les phrases « naturelles » d'abord (dialogues, lectures, grammaire), puis les expressions
   for (const l of lecons) for (const d of l.dialogue) ajouter(d.cible, d.fr, d.audio);
