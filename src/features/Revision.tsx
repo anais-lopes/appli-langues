@@ -1,9 +1,10 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { db } from '../db/db';
 import type { Card, Competence, Langue } from '../db/schema';
 import type { Lecon } from '../content/lecon';
 import type { Pack, VocabItem } from '../content/schema';
 import { elementsGrammaire, type ElementGram, type Famille } from '../grammaire';
+import { choisirContexte, comparerSaisie, contextesParItem, LANGUES_CONTEXTE, type Contexte } from '../contexte';
 import { noterCarte, type Note } from '../srs/fsrs';
 import { choisirCartes, type ModeRevision } from '../srs/session';
 import { Mot } from '../ui/Mot';
@@ -48,6 +49,19 @@ interface Faces {
   audio?: { texte: string; fichier?: string };
   details: ReactNode;
   resume: { node: ReactNode; fr: string };
+  /** Mot à écrire (révision en contexte, sens fr → langue apprise) : affiche un champ de saisie. */
+  saisie?: string;
+}
+
+/** La phrase d'un contexte, avec le mot surligné ou remplacé par un trou. */
+function PhraseContexte({ c, trou = false }: { c: Contexte; trou?: boolean }) {
+  return (
+    <span className="latin">
+      {c.cible.slice(0, c.debut)}
+      {trou ? <span className="trou">{'_____'}</span> : <mark className="surbrillance">{c.cible.slice(c.debut, c.fin)}</mark>}
+      {c.cible.slice(c.fin)}
+    </span>
+  );
 }
 
 /** Une session de révision : au plus TAILLE_SESSION cartes, les cartes ratées reviennent dans la session. */
@@ -59,6 +73,7 @@ export function Revision({ langue, packs, lecons, famille, mode, itemIds, onFini
   const [bonnes, setBonnes] = useState(0);
   const [retourne, setRetourne] = useState(false);
   const [ratees, setRatees] = useState<string[]>([]);
+  const [saisie, setSaisie] = useState('');
   const enNotation = useRef(false);
   const debut = useRef(Date.now());
   const dejaNotees = useRef(new Set<string>());
@@ -66,10 +81,15 @@ export function Revision({ langue, packs, lecons, famille, mode, itemIds, onFini
   const items = new Map<string, VocabItem>();
   packs.forEach((p) => p.vocabulaire.forEach((v) => items.set(v.id, v)));
   const gram = famille === 'grammaire' ? elementsGrammaire(lecons.filter((l) => l.langue === langue)) : new Map<string, ElementGram>();
+  // phrases de contexte (kabyle) : pour chaque mot, les autres phrases des leçons où il réapparaît
+  const contextes = useMemo(
+    () => (famille === 'vocab' && LANGUES_CONTEXTE.includes(langue) ? contextesParItem(lecons, langue) : new Map<string, Contexte[]>()),
+    [lecons, langue, famille],
+  );
   const connu = (id?: string | null): boolean => Boolean(id) && (famille === 'grammaire' ? gram.has(id!) : items.has(id!));
 
   /** Ce qu'on affiche pour une carte : recto, verso, audio éventuel, détails et résumé (liste des cartes ratées). */
-  const faces = (id: string, sens: Card['sens']): Faces | null => {
+  const faces = (id: string, sens: Card['sens'], reps = 0): Faces | null => {
     const g = gram.get(id);
     if (g) {
       const ex = g.exemple;
@@ -110,6 +130,53 @@ export function Revision({ langue, packs, lecons, famille, mode, itemIds, onFini
     }
     const v = items.get(id);
     if (!v) return null;
+    const ctx = choisirContexte(contextes.get(id), reps);
+    if (ctx) {
+      const attendu = ctx.cible.slice(ctx.debut, ctx.fin);
+      const phrase = (
+        <div className="exemple">
+          <PhraseContexte c={ctx} />
+          <div className="muted">{ctx.fr}</div>
+        </div>
+      );
+      const note = v.note && <div className="muted">{v.note}</div>;
+      return sens === 'cible-fr'
+        ? {
+            etiquette: 'Que veut dire le mot en surbrillance ?',
+            recto: <PhraseContexte c={ctx} />,
+            verso: v.fr,
+            long: true,
+            audio: { texte: v.ecriture ?? v.cible, fichier: v.audio },
+            details: (
+              <>
+                {phrase}
+                {note}
+              </>
+            ),
+            resume: { node: <Mot m={v} />, fr: v.fr },
+          }
+        : {
+            etiquette: 'Écris le mot qui manque',
+            recto: (
+              <>
+                <span className="fr-phrase">{ctx.fr}</span>
+                <PhraseContexte c={ctx} trou />
+              </>
+            ),
+            verso: <span className="latin">{attendu}</span>,
+            long: true,
+            audio: { texte: v.ecriture ?? v.cible, fichier: v.audio },
+            saisie: attendu,
+            details: (
+              <>
+                {phrase}
+                <div className="muted">Le mot de la carte : {v.cible} — {v.fr}</div>
+                {note}
+              </>
+            ),
+            resume: { node: <Mot m={v} />, fr: v.fr },
+          };
+    }
     const cible = <Mot m={v} grand />;
     return {
       recto: sens === 'cible-fr' ? cible : v.fr,
@@ -186,7 +253,7 @@ export function Revision({ langue, packs, lecons, famille, mode, itemIds, onFini
   }
 
   const carte = file[0];
-  const f = carte.itemId ? faces(carte.itemId, carte.sens) : null;
+  const f = carte.itemId ? faces(carte.itemId, carte.sens, carte.fsrs.reps) : null;
   if (!f) return null;
 
   const total = initial + rejouees;
@@ -209,6 +276,7 @@ export function Revision({ langue, packs, lecons, famille, mode, itemIds, onFini
     }
     setVus((v) => v + 1);
     setRetourne(false);
+    setSaisie('');
     debut.current = Date.now();
     setFile(reste);
     enNotation.current = false;
@@ -223,8 +291,28 @@ export function Revision({ langue, packs, lecons, famille, mode, itemIds, onFini
       </div>
       {f.etiquette && <div className="etiquette">{f.etiquette}</div>}
       <div className={`recto ${f.long ? 'long' : ''}`}>{f.recto}</div>
+      {f.saisie !== undefined && !retourne && (
+        <form
+          onSubmit={(e) => {
+            e.preventDefault();
+            setRetourne(true);
+          }}
+        >
+          <input
+            className="recherche"
+            type="text"
+            placeholder="Écris le mot (facultatif)"
+            value={saisie}
+            autoCapitalize="off"
+            autoCorrect="off"
+            spellCheck={false}
+            onChange={(e) => setSaisie(e.target.value)}
+          />
+        </form>
+      )}
       {retourne ? (
         <>
+          {f.saisie !== undefined && <Verdict saisie={saisie} attendu={f.saisie} />}
           <div className={`verso ${f.long ? 'long' : ''}`}>{f.verso}</div>
           {f.audio && <BoutonAudio texte={f.audio.texte} langue={langue} fichier={f.audio.fichier} />}
           {f.details}
@@ -262,5 +350,16 @@ export function Revision({ langue, packs, lecons, famille, mode, itemIds, onFini
         <button className="primaire large" onClick={() => setRetourne(true)}>Voir la réponse</button>
       )}
     </section>
+  );
+}
+
+function Verdict({ saisie, attendu }: { saisie: string; attendu: string }) {
+  const v = comparerSaisie(saisie, attendu);
+  if (v === 'vide') return null;
+  if (v === 'faux') return <div style={{ color: '#e03131', fontWeight: 700 }}>✗ Tu as écrit : {saisie}</div>;
+  return (
+    <div style={{ color: '#2f9e44', fontWeight: 700 }}>
+      {v === 'exact' ? '✓ Parfait' : '✓ Juste — vérifie les accents et les lettres spéciales'}
+    </div>
   );
 }
