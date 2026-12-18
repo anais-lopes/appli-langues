@@ -282,7 +282,7 @@ export function RevisionHub({ packs, lecons, langue, onLangue, onLecon, onSegmen
               </div>
               <p className="muted">
                 {dues > 0 ? `${dues} carte(s) à revoir aujourd'hui. ` : 'Tu es à jour. '}
-                La session mélange cartes, phrases à assembler et phrases à comprendre.
+                La session mélange cartes, écoute, phrases à assembler et phrases à comprendre.
               </p>
             </>
           )}
@@ -325,3 +325,4 @@ export function RevisionHub({ packs, lecons, langue, onLangue, onLecon, onSegmen
     </>
   );
 }
+
