@@ -14,7 +14,7 @@ interface Props {
   onTermine: (scorePct: number) => void;
 }
 
-type Repondre = (correct: boolean, reponse: string) => void;
+export type Repondre = (correct: boolean, reponse: string) => void;
 
 function melangerIndices(n: number, eviterIdentite: boolean): number[] {
   const idx = Array.from({ length: n }, (_, i) => i);
@@ -29,7 +29,7 @@ function melangerIndices(n: number, eviterIdentite: boolean): number[] {
 }
 
 /* ---------- QCM (les options sont mélangées : la bonne réponse change de place) ---------- */
-function Qcm({ ex, langue, onRepondre }: { ex: Extract<Exercice, { type: 'qcm' }>; langue: Langue; onRepondre: Repondre }) {
+export function Qcm({ ex, langue, onRepondre }: { ex: Extract<Exercice, { type: 'qcm' }>; langue: Langue; onRepondre: Repondre }) {
   const [choix, setChoix] = useState<number | null>(null);
   const [texte, setTexte] = useState(false);
   const ordre = useMemo(() => melangerIndices(ex.options.length, false), [ex]);
@@ -70,7 +70,7 @@ function Qcm({ ex, langue, onRepondre }: { ex: Extract<Exercice, { type: 'qcm' }
 }
 
 /* ---------- Remise en ordre ---------- */
-function Ordre({ ex, langue, onRepondre }: { ex: Extract<Exercice, { type: 'ordre' }>; langue: Langue; onRepondre: Repondre }) {
+export function Ordre({ ex, langue, onRepondre }: { ex: Extract<Exercice, { type: 'ordre' }>; langue: Langue; onRepondre: Repondre }) {
   const mots = useMemo(() => ex.phrase.cible.trim().split(/\s+/), [ex]);
   const melange = useMemo(() => melangerIndices(mots.length, true), [mots]);
   const [choisis, setChoisis] = useState<number[]>([]);
