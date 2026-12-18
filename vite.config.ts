@@ -9,6 +9,11 @@ const base = process.env.VITE_BASE ?? '/';
 
 export default defineConfig({
   base,
+  // numéro de version affiché dans les Réglages (date de construction + commit)
+  define: {
+    __BUILD_DATE__: JSON.stringify(new Date().toISOString()),
+    __COMMIT__: JSON.stringify((process.env.GITHUB_SHA ?? 'local').slice(0, 7)),
+  },
   plugins: [
     react(),
     VitePWA({
