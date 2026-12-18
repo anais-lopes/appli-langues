@@ -6,6 +6,7 @@ import type { Pack, VocabItem } from '../content/schema';
 import { contextesParItem, LANGUES_CONTEXTE } from '../contexte';
 import { elementsGrammaire, estCarteGrammaire } from '../grammaire';
 import { enregistrerTentative } from '../progression';
+import { assurerCartes } from '../revision/cartes';
 import { noterCarte, type Note } from '../srs/fsrs';
 import { CarteFlash, construireFaces } from '../revision/faces';
 import { construireSession, phrasesEtudiables, type Etape } from '../revision/plan';
@@ -62,6 +63,7 @@ export function SessionRevision({ langue, packs, lecons, minutes, onFini, onSegm
   useEffect(() => {
     void (async () => {
       await onSegment('revision');
+      await assurerCartes(langue, packs, lecons);
       const now = Date.now();
       const toutes = await db.cards.where('langue').equals(langue).toArray();
       const connues = toutes.filter((c) => c.itemId && (gram.has(c.itemId) || items.has(c.itemId)));
