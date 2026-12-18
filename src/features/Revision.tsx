@@ -13,7 +13,8 @@ interface Props {
   langue: Langue;
   packs: Pack[];
   lecons: Lecon[];
-  famille: Famille;
+  /** 'tout' : vocabulaire et grammaire ensemble (revoir une leçon). */
+  famille: Famille | 'tout';
   mode: ModeRevision;
   /** Ids des mots ciblés (modes « derniere » et « lecon »). */
   itemIds: string[];
@@ -35,13 +36,14 @@ export function Revision({ langue, packs, lecons, famille, mode, itemIds, onFini
 
   const items = new Map<string, VocabItem>();
   packs.forEach((p) => p.vocabulaire.forEach((v) => items.set(v.id, v)));
-  const gram = famille === 'grammaire' ? elementsGrammaire(lecons.filter((l) => l.langue === langue)) : new Map<string, ElementGram>();
+  const gram = famille === 'vocab' ? new Map<string, ElementGram>() : elementsGrammaire(lecons.filter((l) => l.langue === langue));
   // phrases de contexte (kabyle) : pour chaque mot, les autres phrases des leçons où il réapparaît
   const contextes = useMemo(
-    () => (famille === 'vocab' && LANGUES_CONTEXTE.includes(langue) ? contextesParItem(lecons, langue) : new Map<string, Contexte[]>()),
+    () => (famille !== 'grammaire' && LANGUES_CONTEXTE.includes(langue) ? contextesParItem(lecons, langue) : new Map<string, Contexte[]>()),
     [lecons, langue, famille],
   );
-  const connu = (id?: string | null): boolean => Boolean(id) && (famille === 'grammaire' ? gram.has(id!) : items.has(id!));
+  const connu = (id?: string | null): boolean =>
+    Boolean(id) && ((famille !== 'grammaire' && items.has(id!)) || (famille !== 'vocab' && gram.has(id!)));
 
   const source = { items, gram, contextes };
   const faces = (id: string, sens: Card['sens'], reps = 0) => construireFaces(source, id, sens, reps);
