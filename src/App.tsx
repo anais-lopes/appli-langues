@@ -8,6 +8,8 @@ import { etatLecon, lireProgressions } from './progression';
 import { useTracker } from './tracking/useTracker';
 import { Reglages } from './features/Reglages';
 import { RevisionHub } from './features/RevisionHub';
+import { ReviserLangues } from './features/ReviserLangues';
+import { SessionRevision } from './features/SessionRevision';
 import { Dictionnaire } from './features/Dictionnaire';
 import { Progres } from './features/Progres';
 import { useTheme } from './theme';
@@ -83,6 +85,9 @@ export function App() {
   const [lecon, setLecon] = useState<LeconT | null>(null);
   const [progs, setProgs] = useState<Map<string, Progress>>(new Map());
   const [reglages, setReglages] = useState(false);
+  // bouton « Réviser » de l'accueil : page de choix de la langue, puis session chronométrée
+  const [pageReviser, setPageReviser] = useState(false);
+  const [sessionReviser, setSessionReviser] = useState<{ langue: Langue; minutes: number; run: number } | null>(null);
   // langue affichée dans Révision, Dictionnaire et Progrès (suit la dernière langue ouverte)
   const [langueOutils, setLangueOutils] = useState<Langue>('ar');
 
@@ -93,6 +98,8 @@ export function App() {
 
   const aller = (o: Onglet) => {
     setReglages(false);
+    setPageReviser(false);
+    setSessionReviser(null);
     setOnglet(o);
   };
 
@@ -111,30 +118,61 @@ export function App() {
   const nbMots = (l: Langue) =>
     packsRevision.filter((p) => p.langue === l).reduce((n, p) => n + p.vocabulaire.length, 0);
 
-  const retour = reglages || (onglet === 'cours' && (langue || lecon));
+  const retour = reglages || (onglet === 'cours' && (langue || lecon || pageReviser || sessionReviser));
 
   const contenuCours = () => {
+    if (sessionReviser) {
+      const l = sessionReviser.langue;
+      return (
+        <>
+          <h2>Réviser · {infoLangue(l).court}</h2>
+          <SessionRevision
+            key={`${l}-${sessionReviser.run}`}
+            langue={l}
+            packs={packsRevision.filter((p) => p.langue === l)}
+            lecons={lecons.filter((x) => x.langue === l)}
+            minutes={sessionReviser.minutes}
+            onFini={() => setSessionReviser(null)}
+            onSegment={(c) => tracker.commencerSegment(l, c)}
+          />
+        </>
+      );
+    }
+
+    if (pageReviser) {
+      return (
+        <ReviserLangues
+          onLancer={(l, minutes) => {
+            setLangueOutils(l);
+            setSessionReviser({ langue: l, minutes, run: Date.now() });
+            setPageReviser(false);
+          }}
+        />
+      );
+    }
+
     if (!langue) {
       return (
         <>
           <h3>Mes langues</h3>
-          <div className="cartes-langues">
+          <div className="langues-icones">
             {LANGUES.map((l) => (
               <button
                 key={l.code}
-                className="carte-langue"
+                type="button"
+                className="icone-langue"
                 style={{ ['--fond' as string]: l.fond, ['--couleur' as string]: l.couleur }}
+                aria-label={`${l.nom} : ${nbMots(l.code)} mots`}
                 onClick={() => ouvrirLangue(l.code)}
               >
-                <span className="badge" aria-hidden="true">{l.titre.slice(0, 3)}</span>
-                <span>
-                  <span className="nom">{l.nom}</span>
-                  <span className="detail">{nbMots(l.code)} mots</span>
-                </span>
-                <span className="fleche"><Fleche /></span>
+                <span className="badge" aria-hidden="true">{l.symbole}</span>
+                <span className="nom">{l.court}</span>
               </button>
             ))}
           </div>
+          <button type="button" className="primaire large bouton-reviser" onClick={() => setPageReviser(true)}>
+            <IconeCartes /> Réviser
+          </button>
         </>
       );
     }
@@ -203,7 +241,17 @@ export function App() {
           <button
             className="retour"
             aria-label="Retour"
-            onClick={() => (reglages ? setReglages(false) : lecon ? setLecon(null) : setLangue(null))}
+            onClick={() =>
+              reglages
+                ? setReglages(false)
+                : sessionReviser
+                  ? setSessionReviser(null)
+                  : pageReviser
+                    ? setPageReviser(false)
+                    : lecon
+                      ? setLecon(null)
+                      : setLangue(null)
+            }
           >
             <Fleche sens="gauche" />
           </button>
@@ -240,7 +288,6 @@ export function App() {
             lecons={lecons}
             langue={langueOutils}
             onLangue={setLangueOutils}
-            onLecon={ouvrirLecon}
             onSegment={(l, c) => tracker.commencerSegment(l, c)}
           />
         ) : onglet === 'dictionnaire' ? (
