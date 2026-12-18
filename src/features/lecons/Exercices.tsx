@@ -32,7 +32,9 @@ function melangerIndices(n: number, eviterIdentite: boolean): number[] {
 export function Qcm({ ex, langue, onRepondre }: { ex: Extract<Exercice, { type: 'qcm' }>; langue: Langue; onRepondre: Repondre }) {
   const [choix, setChoix] = useState<number | null>(null);
   const [texte, setTexte] = useState(false);
-  const ordre = useMemo(() => melangerIndices(ex.options.length, false), [ex]);
+  // dépend de valeurs stables (et non de l'objet `ex`, recréé à chaque affichage par les sessions de révision),
+  // sinon les choix se remélangent à chaque rafraîchissement de l'écran
+  const ordre = useMemo(() => melangerIndices(ex.options.length, false), [ex.id, ex.options.length]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const choisir = (n: number) => {
     if (choix !== null) return;
@@ -71,7 +73,7 @@ export function Qcm({ ex, langue, onRepondre }: { ex: Extract<Exercice, { type: 
 
 /* ---------- Remise en ordre ---------- */
 export function Ordre({ ex, langue, onRepondre }: { ex: Extract<Exercice, { type: 'ordre' }>; langue: Langue; onRepondre: Repondre }) {
-  const mots = useMemo(() => ex.phrase.cible.trim().split(/\s+/), [ex]);
+  const mots = useMemo(() => ex.phrase.cible.trim().split(/\s+/), [ex.phrase.cible]);
   const melange = useMemo(() => melangerIndices(mots.length, true), [mots]);
   const [choisis, setChoisis] = useState<number[]>([]);
   const [verifie, setVerifie] = useState<boolean | null>(null);
@@ -120,7 +122,7 @@ export function Ordre({ ex, langue, onRepondre }: { ex: Extract<Exercice, { type
 
 /* ---------- Association ---------- */
 function Association({ ex, onRepondre }: { ex: Extract<Exercice, { type: 'association' }>; onRepondre: Repondre }) {
-  const ordreDroite = useMemo(() => melangerIndices(ex.paires.length, true), [ex]);
+  const ordreDroite = useMemo(() => melangerIndices(ex.paires.length, true), [ex.id, ex.paires.length]); // eslint-disable-line react-hooks/exhaustive-deps
   const [selectionne, setSelectionne] = useState<number | null>(null);
   const [trouves, setTrouves] = useState<number[]>([]);
   const [erreurs, setErreurs] = useState(0);
