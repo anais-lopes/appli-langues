@@ -20,9 +20,12 @@ export const COUT = {
   carte: 18,
   qcm: 15,
   assemblage: { 1: 30, 2: 40, 3: 55 } as Record<Niveau, number>,
+  ecoute: { 1: 20, 2: 25, 3: 45, 4: 60 } as Record<Palier, number>,
 };
 
 export type Niveau = 1 | 2 | 3;
+/** Écoute : 1 = court (QCM), 2 = phrase (QCM), 3 = remettre les mots dans l'ordre, 4 = dictée. */
+export type Palier = 1 | 2 | 3 | 4;
 
 export interface PhraseEtudiee extends Phrase {
   id: string;
@@ -35,7 +38,16 @@ export interface PhraseEtudiee extends Phrase {
 export type Etape =
   | { genre: 'carte'; carte: Card }
   | { genre: 'assemblage'; phrase: PhraseEtudiee }
-  | { genre: 'qcm'; phrase: PhraseEtudiee; options: string[] };
+  | { genre: 'qcm'; phrase: PhraseEtudiee; options: string[] }
+  /** Écoute d'une phrase enregistrée ; `options` seulement aux paliers 1 et 2 (QCM). */
+  | { genre: 'ecoute'; phrase: PhraseEtudiee; niveau: Palier; options?: string[] };
+
+/** Une phrase convient à un palier d'écoute selon sa longueur (et si elle a un enregistrement). */
+export function convientEcoute(p: Pick<PhraseEtudiee, 'mots' | 'audio'>, niveau: Palier): boolean {
+  if (!p.audio) return false;
+  const n = p.mots.length;
+  return niveau === 1 ? n <= 4 : niveau === 2 ? n >= 5 && n <= 9 : niveau === 3 ? n >= 3 && n <= 9 : n >= 2 && n <= 7;
+}
 
 export const niveauDePhrase = (nbMots: number): Niveau => (nbMots <= 4 ? 1 : nbMots <= 7 ? 2 : 3);
 
@@ -69,15 +81,16 @@ export function phrasesEtudiables(lecons: readonly Lecon[], langue: Langue, item
  * Palier débloqué pour un type d'exercice (« assemblage », « qcm »…) : on monte d'un palier quand
  * les 12 dernières tentatives du palier courant (au moins 8) sont réussies à 75 % ou plus.
  */
-export function niveauDebloque(attempts: readonly Attempt[], type: string): Niveau {
-  let niveau: Niveau = 1;
-  for (const n of [1, 2] as const) {
+export function niveauDebloque(attempts: readonly Attempt[], type: string, max: 3 | 4 = 3): Palier {
+  let niveau: Palier = 1;
+  for (const n of [1, 2, 3] as const) {
+    if (n >= max) break;
     const recentes = attempts
       .filter((a) => a.type === `${type}-n${n}`)
       .sort((a, b) => b.date - a.date)
       .slice(0, 12);
     const reussies = recentes.filter((a) => a.correct).length;
-    if (recentes.length >= 8 && reussies / recentes.length >= 0.75) niveau = (n + 1) as Niveau;
+    if (recentes.length >= 8 && reussies / recentes.length >= 0.75) niveau = (n + 1) as Palier;
     else break;
   }
   return niveau;
@@ -98,7 +111,13 @@ interface Parametres {
 const active = (c: Card): boolean => !c.suspendue && !c.deletedAt;
 
 function coutEtape(e: Etape): number {
-  return e.genre === 'carte' ? COUT.carte : e.genre === 'qcm' ? COUT.qcm : COUT.assemblage[e.phrase.niveau];
+  return e.genre === 'carte'
+    ? COUT.carte
+    : e.genre === 'qcm'
+      ? COUT.qcm
+      : e.genre === 'ecoute'
+        ? COUT.ecoute[e.niveau]
+        : COUT.assemblage[e.phrase.niveau];
 }
 
 /** Distracteurs d'un QCM : les traductions de phrases de longueur proche, différentes de la bonne. */
@@ -126,10 +145,11 @@ export function construireSession({ minutes, now, cartes, phrases, attempts, has
   actives.forEach((c) => c.itemId && cartesParItem.set(c.itemId, [...(cartesParItem.get(c.itemId) ?? []), c]));
   const vues = new Map<string, number>();
   attempts.forEach((a) => vues.set(a.itemId, Math.max(vues.get(a.itemId) ?? 0, a.date)));
-  const maxAssemblage = niveauDebloque(attempts, 'assemblage');
-  const maxQcm = niveauDebloque(attempts, 'qcm');
+  const maxAssemblage = niveauDebloque(attempts, 'assemblage') as Niveau;
+  const maxQcm = niveauDebloque(attempts, 'qcm') as Niveau;
+  const maxEcoute = niveauDebloque(attempts, 'ecoute', 4);
 
-  const note = (p: PhraseEtudiee, niveauMax: Niveau): number => {
+  const note = (p: PhraseEtudiee, niveauMax: Niveau | null): number => {
     let s = hasard();
     for (const id of p.items) {
       for (const c of cartesParItem.get(id) ?? []) {
@@ -144,6 +164,16 @@ export function construireSession({ minutes, now, cartes, phrases, attempts, has
     return s;
   };
 
+  /** Palier d'écoute proposé : surtout le plus haut débloqué, parfois un palier plus facile pour consolider. */
+  const palierChoisi = (): Palier => {
+    if (maxEcoute === 1 || hasard() < 0.5) return maxEcoute;
+    return (1 + Math.floor(hasard() * (maxEcoute - 1))) as Palier;
+  };
+  const ecoutables = phrases
+    .filter((p) => p.audio)
+    .map((p) => ({ p, s: note(p, null) }))
+    .sort((a, b) => b.s - a.s);
+
   const assemblables = phrases
     .filter((p) => p.mots.length >= 3 && p.niveau <= maxAssemblage)
     .map((p) => ({ p, s: note(p, maxAssemblage) }))
@@ -157,13 +187,24 @@ export function construireSession({ minutes, now, cartes, phrases, attempts, has
   const utilisees = new Set<string>();
   let ia = 0;
   let iq = 0;
-  for (let k = 0; ia < assemblables.length || iq < comprehensibles.length; k++) {
-    const veutAssemblage = k % 2 === 0;
+  for (let k = 0; ia < assemblables.length || iq < comprehensibles.length || ecoutables.some((x) => !utilisees.has(x.p.id)); k++) {
+    const tour = k % 3; // écoute, assemblage, compréhension écrite : l'oral passe en premier
     const prendre = (liste: typeof assemblables, i: number) => {
       while (i < liste.length && utilisees.has(liste[i].p.id)) i++;
       return i;
     };
-    if (veutAssemblage) {
+    if (tour === 0) {
+      const niveau = palierChoisi();
+      for (const n of [niveau, ...[4, 3, 2, 1].filter((x) => x < niveau)] as Palier[]) {
+        const choix = ecoutables.find((x) => !utilisees.has(x.p.id) && convientEcoute(x.p, n));
+        if (!choix) continue;
+        const options = n <= 2 ? optionsQcm(choix.p, phrases, hasard) : undefined;
+        if (n <= 2 && !options) continue;
+        exercices.push({ genre: 'ecoute', phrase: choix.p, niveau: n, options: options ?? undefined });
+        utilisees.add(choix.p.id);
+        break;
+      }
+    } else if (tour === 1) {
       ia = prendre(assemblables, ia);
       if (ia < assemblables.length) {
         const p = assemblables[ia++].p;
