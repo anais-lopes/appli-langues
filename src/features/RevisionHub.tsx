@@ -10,7 +10,13 @@ import { creerCartesGrammaire, creerCartesManquantes } from '../srs/fsrs';
 import { choisirCartes, derniereLecon, resumerRevision, TAILLE_SESSION, type ModeRevision } from '../srs/session';
 import { ChoixLangue } from '../ui/ChoixLangue';
 import { Revision } from './Revision';
+import { SessionRevision } from './SessionRevision';
+import { DUREES_MINUTES } from '../revision/plan';
+import { estCarteGrammaire } from '../grammaire';
 import { Rappel } from './Rappel';
+
+/** Langues qui ont le nouvel écran « Réviser » (sessions chronométrées). */
+const LANGUES_SESSION: readonly Langue[] = ['kab'];
 
 export interface DemandeRevision {
   mode: ModeRevision;
@@ -39,6 +45,8 @@ export function RevisionHub({ packs, lecons, langue, onLangue, onLecon, onSegmen
   const [famille, setFamille] = useState<Famille>('vocab');
   const [session, setSession] = useState<DemandeRevision | null>(null);
   const [run, setRun] = useState(0);
+  const [minutes, setMinutes] = useState<number | null>(null);
+  const [avance, setAvance] = useState(false);
   const [donnees, setDonnees] = useState<{ langue: Langue; cartes: Card[]; progs: Map<string, Progress>; attempts: Attempt[] } | null>(null);
 
   const packsLangue = useMemo(() => packs.filter((p) => p.langue === langue), [packs, langue]);
@@ -46,7 +54,7 @@ export function RevisionHub({ packs, lecons, langue, onLangue, onLecon, onSegmen
 
   // (re)charge les cartes et la progression au retour sur l'écran de choix
   useEffect(() => {
-    if (session) return;
+    if (session || minutes !== null) return;
     let actif = true;
     void (async () => {
       const progs = await lireProgressions(db, langue);
@@ -64,12 +72,29 @@ export function RevisionHub({ packs, lecons, langue, onLangue, onLecon, onSegmen
     return () => {
       actif = false;
     };
-  }, [langue, session, packsLangue, leconsLangue]);
+  }, [langue, session, minutes, packsLangue, leconsLangue]);
 
   const lancer = (d: DemandeRevision) => {
     setRun((r) => r + 1);
     setSession({ ...d, famille: d.famille ?? famille });
   };
+
+  if (minutes !== null) {
+    return (
+      <>
+        <h2>Révisions</h2>
+        <SessionRevision
+          key={`${langue}-s${run}`}
+          langue={langue}
+          packs={packsLangue}
+          lecons={leconsLangue}
+          minutes={minutes}
+          onFini={() => setMinutes(null)}
+          onSegment={(c) => onSegment(langue, c)}
+        />
+      </>
+    );
+  }
 
   if (session) {
     return (
@@ -224,9 +249,72 @@ export function RevisionHub({ packs, lecons, langue, onLangue, onLecon, onSegmen
     );
   };
 
+  /** Nouvel accueil : choisir une durée, la session se compose toute seule. */
+  const accueil = () => {
+    if (!donnees || donnees.langue !== langue) return <p className="muted">Chargement…</p>;
+    const now = Date.now();
+    const ids = new Set(packsLangue.flatMap((p) => p.vocabulaire.map((v) => v.id)));
+    const suivies = donnees.cartes.filter((c) => !c.suspendue && !c.deletedAt && c.itemId && (ids.has(c.itemId) || estCarteGrammaire(c)));
+    const dues = suivies.filter((c) => c.fsrs.due <= now).length;
+    return (
+      <>
+        <section className="carte-ui du-jour">
+          <h3>Réviser</h3>
+          {suivies.length === 0 ? (
+            <p className="muted">Termine l'activité « Vocabulaire » d'une leçon pour que la révision puisse commencer.</p>
+          ) : (
+            <>
+              <p>Combien de temps as-tu ?</p>
+              <div className="durees">
+                {DUREES_MINUTES.map((m) => (
+                  <button
+                    key={m}
+                    type="button"
+                    className="primaire duree"
+                    onClick={() => {
+                      setRun((r) => r + 1);
+                      setMinutes(m);
+                    }}
+                  >
+                    {m} min
+                  </button>
+                ))}
+              </div>
+              <p className="muted">
+                {dues > 0 ? `${dues} carte(s) à revoir aujourd'hui. ` : 'Tu es à jour. '}
+                La session mélange cartes, phrases à assembler et phrases à comprendre.
+              </p>
+            </>
+          )}
+        </section>
+        <button type="button" className="carte-ui activite" onClick={() => setAvance(true)}>
+          <span className="ic ic-violet" aria-hidden="true">🗂️</span>
+          <span className="corps">
+            <span className="titre">Autres façons de réviser</span>
+            <span className="muted">Mots difficiles, dernière leçon, par thème, grammaire, plan</span>
+          </span>
+        </button>
+      </>
+    );
+  };
+
+  if (LANGUES_SESSION.includes(langue) && !avance) {
+    return (
+      <>
+        <h2>Révisions</h2>
+        <ChoixLangue langue={langue} onChange={onLangue} />
+        {accueil()}
+        <Rappel />
+      </>
+    );
+  }
+
   return (
     <>
       <h2>Révisions</h2>
+      {LANGUES_SESSION.includes(langue) && (
+        <button type="button" className="lien" onClick={() => setAvance(false)}>← Retour à « Réviser »</button>
+      )}
       <div className="segments" role="tablist">
         <button type="button" role="tab" aria-selected={famille === 'vocab'} className={famille === 'vocab' ? 'actif' : ''} onClick={() => setFamille('vocab')}>Vocabulaire</button>
         <button type="button" role="tab" aria-selected={famille === 'grammaire'} className={famille === 'grammaire' ? 'actif' : ''} onClick={() => setFamille('grammaire')}>Grammaire</button>
