@@ -59,32 +59,35 @@ export function localiser(phrase: string, cle: readonly string[]): { debut: numb
   return null;
 }
 
-interface Phrase {
+export interface Phrase {
   cible: string;
   fr: string;
+  /** Phrase normalisée (mots en minuscules séparés par des espaces) : sert d'identité. */
   clePhrase: string;
+  /** Enregistrement audio natif, s'il existe. */
+  audio?: string;
 }
 
 const MAX_MOTS = 12;
 const MAX_CONTEXTES = 4;
 
-function phrasesDesLecons(lecons: readonly Lecon[]): Phrase[] {
+export function phrasesDesLecons(lecons: readonly Lecon[]): Phrase[] {
   const vues = new Set<string>();
   const r: Phrase[] = [];
-  const ajouter = (cible: string, fr: string) => {
+  const ajouter = (cible: string, fr: string, audio?: string) => {
     const jetons = decouper(cible);
     if (jetons.length === 0 || jetons.length > MAX_MOTS) return;
     const clePhrase = jetons.map((j) => j.norm).join(' ');
     if (vues.has(clePhrase)) return;
     vues.add(clePhrase);
-    r.push({ cible, fr, clePhrase });
+    r.push({ cible, fr, clePhrase, audio });
   };
   // les phrases « naturelles » d'abord (dialogues, lectures, grammaire), puis les expressions
-  for (const l of lecons) for (const d of l.dialogue) ajouter(d.cible, d.fr);
+  for (const l of lecons) for (const d of l.dialogue) ajouter(d.cible, d.fr, d.audio);
   for (const l of lecons) for (const t of l.lecture?.texte ?? []) ajouter(t.cible, t.fr);
   for (const l of lecons) for (const g of l.grammaire) for (const x of g.exemples) ajouter(x.cible, x.fr);
   for (const l of lecons) for (const e of l.expressions) if (e.exemple) ajouter(e.exemple.cible, e.exemple.fr);
-  for (const l of lecons) for (const e of l.expressions) ajouter(e.cible, e.fr);
+  for (const l of lecons) for (const e of l.expressions) ajouter(e.cible, e.fr, e.audio);
   return r;
 }
 
