@@ -170,3 +170,7 @@ input.recherche.heure { width: auto; }
 .surbrillance { background: rgba(124, 92, 255, 0.25); color: inherit; border-radius: 6px; padding: 0 5px; }
 .trou { border-bottom: 3px solid var(--violet); letter-spacing: 3px; padding: 0 4px; }
 .flash .recto .fr-phrase { display: block; font-size: 17px; font-weight: 600; color: var(--muted); margin-bottom: 10px; }
+
+/* écran Réviser : boutons de durée */
+.durees { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 12px 0; }
+.durees .duree { padding: 18px 6px; font-size: 20px; font-weight: 800; border-radius: 16px; }
