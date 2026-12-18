@@ -1,6 +1,6 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
-import { registerSW } from 'virtual:pwa-register';
+import { demarrerMisesAJour } from './miseAJour';
 import { App } from './App';
 import { initialiserTheme } from './theme';
 import './styles.css';
@@ -10,7 +10,7 @@ import './theme.css';
 initialiserTheme();
 
 // Met à jour l'appli en arrière-plan ; tes données (IndexedDB) ne sont jamais touchées.
-registerSW({ immediate: true });
+demarrerMisesAJour();
 
 // Demande au navigateur de ne pas effacer la base en cas de manque de place.
 void navigator.storage?.persist?.();
