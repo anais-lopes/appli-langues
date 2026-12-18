@@ -166,7 +166,7 @@ export function Reglages() {
           </p>
         )}
       </section>
-      
+
       <section className="carte-ui" style={{ marginTop: 12 }}>
         <strong>Fichier de sauvegarde</strong>
         <p className="muted">
