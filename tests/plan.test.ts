@@ -5,6 +5,7 @@ import { leconSchema, type Lecon } from '../src/content/lecon';
 import type { Attempt } from '../src/db/schema';
 import { nouvelleCarte } from '../src/srs/fsrs';
 import {
+  convientEcoute,
   coutEtape,
   construireSession,
   entrelacer,
@@ -143,5 +144,71 @@ describe('construction de la session', () => {
     const r = entrelacer(c, x);
     expect(r).toHaveLength(9);
     expect(r.slice(0, 3).filter((e) => e.genre === 'qcm').length).toBeGreaterThanOrEqual(1);
+  });
+});
+
+describe('écoute progressive', () => {
+  const phrases = phrasesEtudiables(kab, 'kab', new Set(idsExpressions));
+  const dues = cartes(idsExpressions.slice(0, 80));
+  const ecoutes = (attempts: Attempt[], seed: number, minutes = 30) =>
+    construireSession({ minutes, now: NOW, cartes: dues, phrases, attempts, hasard: graine(seed) }).filter(
+      (x): x is Extract<Etape, { genre: 'ecoute' }> => x.genre === 'ecoute',
+    );
+  const reussis = (type: string, n = 10) => Array.from({ length: n }, (_, i) => tentative(type, true, NOW - i * 1000));
+
+  it('les phrases des leçons ont leur enregistrement', () => {
+    expect(phrases.filter((p) => p.audio).length).toBeGreaterThan(100);
+  });
+
+  it('une session contient des exercices d\'écoute, toujours avec un enregistrement', () => {
+    const e = ecoutes([], 4);
+    expect(e.length).toBeGreaterThan(2);
+    for (const x of e) expect(x.phrase.audio).toBeTruthy();
+  });
+
+  it('commence au palier 1 : phrases courtes, QCM à 4 options', () => {
+    for (const x of ecoutes([], 11)) {
+      expect(x.niveau).toBe(1);
+      expect(x.phrase.mots.length).toBeLessThanOrEqual(4);
+      expect(x.options).toHaveLength(4);
+      expect(x.options![0]).toBe(x.phrase.fr);
+    }
+  });
+
+  it('monte au palier 2 (phrases plus longues) puis 3 (ordre) puis 4 (dictée) quand les précédents sont réussis', () => {
+    const p1 = reussis('ecoute-n1');
+    const niv = (a: Attempt[]) => new Set(ecoutes(a, 21).map((x) => x.niveau));
+    expect(Math.max(...niv(p1))).toBe(2);
+    const p2 = [...p1, ...reussis('ecoute-n2')];
+    expect(Math.max(...niv(p2))).toBe(3);
+    const p3 = [...p2, ...reussis('ecoute-n3')];
+    expect(Math.max(...niv(p3))).toBe(4);
+  });
+
+  it('aux paliers 3 et 4, pas de QCM : la phrase est à reconstruire ou à écrire', () => {
+    const tout = [...reussis('ecoute-n1'), ...reussis('ecoute-n2'), ...reussis('ecoute-n3')];
+    const e = ecoutes(tout, 8).filter((x) => x.niveau >= 3);
+    expect(e.length).toBeGreaterThan(0);
+    for (const x of e) expect(x.options).toBeUndefined();
+  });
+
+  it('chaque palier reçoit des phrases de la bonne longueur', () => {
+    const tout = [...reussis('ecoute-n1'), ...reussis('ecoute-n2'), ...reussis('ecoute-n3')];
+    for (const x of ecoutes(tout, 31)) expect(convientEcoute(x.phrase, x.niveau)).toBe(true);
+  });
+
+  it('une phrase sans enregistrement ne convient à aucun palier', () => {
+    for (const n of [1, 2, 3, 4] as const) expect(convientEcoute({ mots: ['a', 'b', 'c'], audio: undefined }, n)).toBe(false);
+  });
+
+  it('palier 4 débloqué seulement après trois paliers réussis', () => {
+    expect(niveauDebloque([...reussis('ecoute-n1'), ...reussis('ecoute-n2')], 'ecoute', 4)).toBe(3);
+    expect(niveauDebloque([...reussis('ecoute-n1'), ...reussis('ecoute-n2'), ...reussis('ecoute-n3')], 'ecoute', 4)).toBe(4);
+  });
+
+  it('une même phrase n\'est jamais proposée deux fois dans une session', () => {
+    const e = construireSession({ minutes: 30, now: NOW, cartes: dues, phrases, attempts: [], hasard: graine(13) });
+    const ids = e.flatMap((x) => (x.genre === 'carte' ? [] : [x.phrase.id]));
+    expect(new Set(ids).size).toBe(ids.length);
   });
 });
